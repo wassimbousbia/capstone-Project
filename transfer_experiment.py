@@ -27,6 +27,7 @@ available at Vietnam's launch); "full" = all Turkey rows, as a sensitivity check
 Writes transfer_results.csv, transfer_results.txt and transfer_learning_curve.png.
 """
 
+import argparse
 import math
 from pathlib import Path
 
@@ -374,6 +375,11 @@ def chart(df):
 
 
 def main():
+    global N_DAYS
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--n", type=int, nargs="+", default=N_DAYS,
+                    help="Vietnam training days to test, e.g. --n 100")
+    N_DAYS = ap.parse_args().n
     df, tr, vn = run()
     df.to_csv(HERE / "transfer_results.csv", index=False)
     report(df, tr, vn)

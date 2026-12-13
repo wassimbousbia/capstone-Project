@@ -1,0 +1,9 @@
+2026-12-13 23:40:58,884 INFO Yield curve: 1613 weekdays to fetch
+2026-12-13 23:50:27,526 INFO   yc 100 / 1613 done (2021-02-23), 0 failed
+2026-12-13 23:58:48,957 INFO   yc 200 / 1613 done (2021-07-13), 0 failed
+2026-12-14 00:01:19,048 WARNING yc 2021-08-05: HTTPSConnectionPool(host='www.hnx.vn', port=443): Read timed out. (try 1)
+2026-12-14 00:08:13,716 INFO   yc 300 / 1613 done (2021-11-30), 0 failed
+2026-12-14 00:15:51,282 INFO   yc 400 / 1613 done (2022-04-19), 0 failed
+2026-12-14 00:23:08,146 INFO   yc 500 / 1613 done (2022-09-06), 0 failed
+2026-12-14 00:30:04,934 INFO   yc 600 / 1613 done (2023-01-24), 0 failed
+2026-12-14 00:37:14,182 INFO   yc 700 / 1613 done (2023-06-13), 0 failed

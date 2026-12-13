@@ -1,0 +1,9 @@
+2026-12-13 23:40:58,976 INFO HNX: 958 weekdays to fetch (2017-08-10 -> 2026-12-12)
+2026-12-13 23:47:36,137 WARNING 2023-07-07: HTTPSConnectionPool(host='www.hnx.vn', port=443): Read timed out. (read timeout=60) (try 1)
+2026-12-13 23:50:47,765 INFO   100 / 958 done (2023-08-29), 0 failed
+2026-12-13 23:57:45,718 INFO   200 / 958 done (2024-01-16), 0 failed
+2026-12-14 00:04:16,374 INFO   300 / 958 done (2024-06-04), 0 failed
+2026-12-14 00:11:40,315 INFO   400 / 958 done (2024-10-22), 0 failed
+2026-12-14 00:17:47,246 INFO   500 / 958 done (2025-03-11), 0 failed
+2026-12-14 00:24:20,139 INFO   600 / 958 done (2025-07-29), 0 failed
+2026-12-14 00:32:33,082 INFO   700 / 958 done (2025-12-16), 0 failed

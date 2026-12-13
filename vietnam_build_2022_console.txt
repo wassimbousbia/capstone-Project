@@ -1,0 +1,102 @@
+2026-12-14 00:39:21,781 INFO parsed 5408 rows, 1352 trading days, 55 empty days
+2026-12-14 00:39:39,085 INFO VN30 spot: 1340 days, 2017-08-24 -> 2022-12-30
+2026-12-14 00:40:00,604 INFO Yield curve: 1352 days, 2017-08-10 -> 2022-12-30
+Index futures: 5,408 rows, 2017-08-10 to 2022-12-30, 1,352 trading days
+  VN30: 5,408 rows, 69 contracts, from 2017-08-10
+Contract code formats: VN30Fyymm: 2017-08-10 to 2022-12-30
+
+Rows per year (VN30 / VN100), trading days:
+  2017:    404 /     0   101 days
+  2018:  1,000 /     0   250 days
+  2019:  1,000 /     0   250 days
+  2020:  1,008 /     0   252 days
+  2021:  1,000 /     0   250 days
+  2022:    996 /     0   249 days
+
+Weekdays in period: 1407; with data: 1352; empty table (holidays): 55; download failed: 0
+  holidays per year: 2017: 1, 2018: 11, 2019: 11, 2020: 10, 2021: 11, 2022: 11
+
+VN30 contracts per trading day: 4: 1352
+
+Missing values (VN30):
+  settlement_price        0
+  open_price              0
+  high                    0
+  low                     0
+  last_price            419
+  volume_contracts        0
+  open_interest           0
+  zero-volume rows: 0 of 5,408
+    contract rank 1: 1,352 rows, zero volume 0, median volume 125,106, median OI 22,712
+    contract rank 2: 1,352 rows, zero volume 0, median volume 620, median OI 676
+    contract rank 3: 1,352 rows, zero volume 0, median volume 96, median OI 339
+    contract rank 4: 1,352 rows, zero volume 0, median volume 84, median OI 177
+
+Price sanity (traded VN30 rows): low<=open,close<=high violated: 0
+  settlement outside ceiling/floor: 0
+  session volumes != total: 0
+  settlement != close on traded days: 482 of 5,408
+
+Multiplier (value / (volume x close)), yearly median: 2017: 99,907, 2018: 100,008, 2019: 99,988, 2020: 99,902, 2021: 99,969, 2022: 100,059
+  vwap outside [low, high]: 51 (with multiplier 100,000)
+Continuity: prev settlement == settlement - change: 5,130 of 5,339
+Continuity: prev settlement == close - change: 4,671 of 5,339
+  2017-11-08 VN30F1711: settle 857.0 change 10.0 prev settle 845.0
+  2017-11-08 VN30F1712: settle 860.0 change 9.6 prev settle 846.4
+  2017-11-08 VN30F1803: settle 871.9 change 18.9 prev settle 849.2
+  2017-11-08 VN30F1806: settle 863.1 change 10.7 prev settle 849.2
+  2018-12-20 VN30F1812: settle 877.0 change 788.55 prev settle 884.5
+  2018-12-20 VN30F1901: settle 882.0 change 793.78 prev settle 882.2
+  2018-12-20 VN30F1903: settle 877.7 change 789.64 prev settle 880.6
+  2018-12-20 VN30F1906: settle 883.4 change 795.39 prev settle 880.1
+  2018-12-21 VN30F1901: settle 879.5 change 791.3 prev settle 882.0
+  2018-12-21 VN30F1903: settle 880.0 change 792.23 prev settle 877.7
+
+Expiry: 65 expired VN30 contracts; last trading day == 3rd Thursday: 64
+  VN30F1802: last trading day 2018-02-13 vs rule 2018-02-15
+
+Futures days with a VN30 spot close: 1340 of 1352
+  without spot: 2017-08-10, 2017-08-11, 2017-08-14, 2017-08-15, 2017-08-16, 2017-08-17, 2017-08-18, 2017-08-21, 2017-08-22, 2017-08-23, 2018-01-23, 2018-01-24
+Final settlement vs VN30 close on expiry day (65 contracts): |diff| <= 0.05 (tick rounding): 32, median |diff| 0.05
+  2017-10-19 VN30F1710: settle 817.3 spot 817.39
+  2018-01-18 VN30F1801: settle 1048.5 spot 1048.56
+  2018-02-13 VN30F1802: settle 1054.0 spot 1054.09
+  2018-03-15 VN30F1803: settle 1110.2 spot 1110.26
+  2018-04-19 VN30F1804: settle 1066.0 spot 1066.09
+  2018-05-17 VN30F1805: settle 1007.0 spot 1007.09
+  2018-07-19 VN30F1807: settle 941.0 spot 941.09
+  2018-08-16 VN30F1808: settle 950.1 spot 950.18
+  2018-09-20 VN30F1809: settle 971.1 spot 971.18
+  2018-11-15 VN30F1811: settle 864.9 spot 864.98
+
+Front contract basis (settlement / spot - 1, %), no carry adjustment:
+  mean -0.282, median -0.163, std 0.921, |x| > 3%: 24
+  2017: mean   0.127  mean|x|  0.824  min   -1.80  max   5.73
+  2018: mean  -0.252  mean|x|  0.525  min   -2.01  max   2.14
+  2019: mean  -0.215  mean|x|  0.603  min   -2.05  max   2.13
+  2020: mean  -0.648  mean|x|  0.935  min   -6.17  max   1.23
+  2021: mean   0.044  mean|x|  0.365  min   -1.65  max   2.73
+  2022: mean  -0.484  mean|x|  0.604  min   -3.27  max   1.84
+  extreme 2020-04-01 VN30F2004: settle 590.0 spot 628.79 basis -6.17% dte 15
+  extreme 2017-11-22 VN30F1712: settle 975.0 spot 922.18 basis 5.73% dte 29
+  extreme 2020-04-03 VN30F2004: settle 613.9 spot 649.15 basis -5.43% dte 13
+  extreme 2020-04-23 VN30F2005: settle 678.9 spot 717.49 basis -5.38% dte 28
+  extreme 2020-03-31 VN30F2004: settle 578.7 spot 610.76 basis -5.25% dte 16
+  extreme 2017-11-21 VN30F1712: settle 958.0 spot 910.54 basis 5.21% dte 30
+  extreme 2020-04-21 VN30F2005: settle 670.1 spot 706.65 basis -5.17% dte 30
+  extreme 2020-03-30 VN30F2004: settle 583.0 spot 613.02 basis -4.90% dte 17
+
+Cross-source: HNX front close vs VNDirect VN30F1M close: 1351 days, equal (<=0.05): 1351, median |diff| 0.00
+
+Yield curve: 1,352 days, 2017-08-10 to 2022-12-30; futures days with a same-day curve: 1352 of 1352
+  missing on: 
+  3m: missing 0, min 0.258, max 4.911, largest 1-day move 0.988 pp
+  6m: missing 0, min 0.315, max 4.910, largest 1-day move 0.390 pp
+  9m: missing 0, min 0.356, max 4.909, largest 1-day move 0.586 pp
+  1y: missing 0, min 0.391, max 4.908, largest 1-day move 0.527 pp
+  3m zero rate by year (mean %): 2017: 3.53, 2018: 3.04, 2019: 2.74, 2020: 0.93, 2021: 0.44, 2022: 2.46
+  days with 3m above 1y (inverted short end): 184
+
+Model inputs (VN30): 5,408 rows, usable for training 5,296
+  not usable: no spot 48, no rate 0, expiry day 65, zero volume 0
+  risk-free rate (simple, %): median 2.04, min 0.26, max 4.86

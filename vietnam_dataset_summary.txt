@@ -1,16 +1,21 @@
-VN30 futures final dataset: 87 contract-days, 2018-03-01 to 2018-03-30, 22 trading days, 5 contracts
-Train-ready rows: 4  (outliers |mispricing| > 10%: 0)
-  finetune      87 /      4 /    22 days   2018-03-01 to 2018-03-30
-  test: none
+VN30 futures final dataset: 5,296 contract-days, 2017-08-24 to 2022-12-30, 1,340 trading days, 68 contracts
+Train-ready rows: 5,085  (outliers |mispricing| > 10%: 1)
+  finetune      99 /     19 /    25 days   2017-08-24 to 2017-09-28
+  test       5,197 /  5,066 / 1,315 days   2017-09-29 to 2022-12-30
 Front contract mispricing (% of fair value):
-  mean -0.141, median -0.202, std 0.521, mean |x| 0.448
+  mean -0.379, median -0.279, std 0.961, mean |x| 0.698
 Front contract mispricing by year (mean / mean |x| / days):
-  2018:  -0.141 /  0.448 /   22
+  2017:   0.003 /  0.876 /   91
+  2018:  -0.370 /  0.605 /  248
+  2019:  -0.342 /  0.689 /  250
+  2020:  -0.735 /  1.019 /  252
+  2021:   0.029 /  0.394 /  250
+  2022:  -0.611 /  0.713 /  249
 Mispricing by contract rank (mean / mean |x| / median days to expiry / median volume):
-  rank 1:  -0.141 /  0.448 /   20 /   19,002
-  rank 2:   0.396 /  0.464 /   49 /      430
-  rank 3:   0.821 /  0.825 /   98 /      118
-  rank 4:   2.183 /  2.183 /  188 /       97
-Day-to-day persistence (corr of mispricing with next day's, same contract): 0.880
-Rows per contract rank: 1: 22, 2: 22, 3: 22, 4: 21
-Rate source: HNX govt zero curve (interpolated): 87
+  rank 1:  -0.379 /  0.698 /   15 /  123,116
+  rank 2:  -0.597 /  1.007 /   45 /      554
+  rank 3:  -0.859 /  1.446 /  106 /       94
+  rank 4:  -1.167 /  1.981 /  196 /       84
+Day-to-day persistence (corr of mispricing with next day's, same contract): 0.907
+Rows per contract rank: 1: 1,340, 2: 1,340, 3: 1,340, 4: 1,276
+Rate source: HNX govt zero curve (interpolated): 5,296
