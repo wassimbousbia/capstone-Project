@@ -1,6 +1,6 @@
 Transfer test: Turkey BIST 30 futures -> Vietnam VN30 futures
 Turkey rows: 10,868 (2013-09-05 to 2026-11-12); pre-launch: 3,274
-Vietnam rows: 5,085 (2017-09-22 to 2022-12-29)
+Vietnam rows: 8,866 (2017-09-22 to 2026-12-10)
 Target: mispricing_change_next; features: mispricing_pct, mispricing_lag1, mispricing_lag5_mean, dte_years, rank_c, spot_ret_1d, spot_ret_5d, spot_vol_20d, rate_change_5d_pp, vol_rel_front, front_vol_surprise
 r2 = 1 - SSE / SSE(persistence): above 0 beats doing nothing. hit = direction of change right.
 p_pers / p_vn = Diebold-Mariano p-value vs persistence / vs VN-only with the same N days.
@@ -19,18 +19,18 @@ p_pers / p_vn = Diebold-Mariano p-value vs persistence / vs VN-only with the sam
   TR->VN ridge        full         100  0.7140  0.6297   0.095  0.580   0.116   0.000
   TR->VN MLP          full         100  0.6951  0.6184   0.142  0.606   0.001   0.000
 
-=== late window: 2019-01-17 to 2022-12-29, 3,813 contract-days
+=== late window: 2019-01-17 to 2026-12-10, 7,594 contract-days
   model               source         N    rmse   front      r2    hit  p_pers    p_vn
-  persistence         -              0  0.6469  0.6082   0.000  0.000     nan
-  VN only ridge       -            100  0.7521  0.6609  -0.352  0.528   0.000
-  VN only MLP         -            100  0.7920  0.7120  -0.499  0.490   0.000
-  TR zero-shot ridge  pre-launch     0  0.6176  0.5699   0.089  0.616   0.128
-  TR zero-shot MLP    pre-launch     0  0.6031  0.5458   0.131  0.625   0.001
-  TR->VN ridge        pre-launch   100  0.6802  0.5872  -0.106  0.593   0.072   0.000
-  TR->VN MLP          pre-launch   100  0.6720  0.5745  -0.079  0.584   0.084   0.000
-  TR zero-shot ridge  full           0  0.6015  0.5610   0.135  0.618   0.000
-  TR zero-shot MLP    full           0  0.6192  0.5714   0.084  0.604   0.000
-  TR->VN ridge        full         100  0.6677  0.5828  -0.065  0.570   0.072   0.000
-  TR->VN MLP          full         100  0.6243  0.5739   0.069  0.609   0.000   0.000
-  VN oracle ridge     -            350  0.6177  0.5657   0.088  0.590   0.003
-  VN oracle MLP       -            350  0.6650  0.6042  -0.057  0.569   0.132
+  persistence         -              0  0.5468  0.4840   0.000  0.000     nan
+  VN only ridge       -            100  0.6497  0.5367  -0.412  0.536   0.000
+  VN only MLP         -            100  0.6974  0.5945  -0.627  0.493   0.000
+  TR zero-shot ridge  pre-launch     0  0.5039  0.4459   0.151  0.640   0.001
+  TR zero-shot MLP    pre-launch     0  0.5003  0.4309   0.163  0.641   0.000
+  TR->VN ridge        pre-launch   100  0.5739  0.4707  -0.102  0.596   0.033   0.000
+  TR->VN MLP          pre-launch   100  0.5664  0.4588  -0.073  0.594   0.050   0.000
+  TR zero-shot ridge  full           0  0.5015  0.4437   0.159  0.642   0.000
+  TR zero-shot MLP    full           0  0.5187  0.4526   0.100  0.618   0.000
+  TR->VN ridge        full         100  0.5697  0.4674  -0.085  0.577   0.005   0.000
+  TR->VN MLP          full         100  0.5227  0.4547   0.086  0.611   0.000   0.000
+  VN oracle ridge     -            350  0.5220  0.4529   0.089  0.593   0.000
+  VN oracle MLP       -            350  0.5653  0.4910  -0.069  0.569   0.014

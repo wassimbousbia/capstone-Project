@@ -53,3 +53,27 @@
 2026-12-14 00:39:21,781 INFO parsed 5408 rows, 1352 trading days, 55 empty days
 2026-12-14 00:39:39,085 INFO VN30 spot: 1340 days, 2017-08-24 -> 2022-12-30
 2026-12-14 00:40:00,604 INFO Yield curve: 1352 days, 2017-08-10 -> 2022-12-30
+2026-12-14 00:41:23,546 INFO   800 / 958 done (2026-05-05), 0 failed
+2026-12-14 00:44:53,739 INFO   yc 800 / 1613 done (2023-10-31), 0 failed
+2026-12-14 00:49:25,652 INFO   900 / 958 done (2026-09-22), 0 failed
+2026-12-14 00:51:32,825 INFO   yc 900 / 1613 done (2024-03-19), 0 failed
+2026-12-14 00:54:04,647 INFO HNX download finished: 958 fetched, 0 failed
+2026-12-14 00:54:05,646 INFO Yield curve: 672 weekdays to fetch
+2026-12-14 00:59:45,742 INFO   yc 1000 / 1613 done (2024-08-06), 0 failed
+2026-12-14 01:03:26,228 INFO   yc 100 / 672 done (2024-10-02), 0 failed
+2026-12-14 01:06:53,521 INFO   yc 1100 / 1613 done (2024-12-24), 0 failed
+2026-12-14 01:10:54,846 INFO   yc 200 / 672 done (2025-02-19), 0 failed
+2026-12-14 01:13:59,677 INFO   yc 1200 / 1613 done (2025-05-13), 0 failed
+2026-12-14 01:18:06,163 INFO   yc 300 / 672 done (2025-07-09), 0 failed
+2026-12-14 01:21:45,665 INFO   yc 1300 / 1613 done (2025-09-30), 0 failed
+2026-12-14 01:26:44,665 INFO   yc 400 / 672 done (2025-11-26), 0 failed
+2026-12-14 01:29:04,280 INFO   yc 1400 / 1613 done (2026-02-17), 0 failed
+2026-12-14 01:34:08,367 INFO   yc 500 / 672 done (2026-04-15), 0 failed
+2026-12-14 01:36:03,724 INFO   yc 1500 / 1613 done (2026-07-07), 0 failed
+2026-12-14 01:41:37,312 INFO   yc 600 / 672 done (2026-09-02), 0 failed
+2026-12-14 01:43:14,139 INFO   yc 1600 / 1613 done (2026-11-24), 0 failed
+2026-12-14 01:44:22,545 INFO Yield curve download finished: 0 failed
+2026-12-14 01:47:51,266 INFO Yield curve download finished: 0 failed
+2026-12-14 01:48:07,009 INFO parsed 10500 rows, 2333 trading days, 104 empty days
+2026-12-14 01:48:34,217 INFO VN30 spot: 2321 days, 2017-08-24 -> 2026-12-11
+2026-12-14 01:49:21,435 INFO Yield curve: 2333 days, 2017-08-10 -> 2026-12-11

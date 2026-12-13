@@ -52,49 +52,50 @@ What this says:
 4. **Exception:** on liquid front-month contracts, GRU and LSTM have the lowest error of all models.
 5. **Open interest helps** (3.1% -> 5.0%), but Egypt does not publish it, so the transfer model can't use it.
 
-## 3. Vietnam data is ready (Aug 2017 - Dec 2022)
+## 3. Vietnam data is complete (Aug 2017 - Dec 2026)
 
 VN30 index futures (HNX), the stand-in for Egypt because it launched in 2017: we can pretend it only
 has its first N days of history and check on later years.
 
-- 5,296 contract-days, 1,340 trading days, 68 contracts. 0 download failures; risk-free rate
-  (HNX government zero curve) on every day.
-- Front-month mispricing: mean -0.38%, mean |x| 0.70%. Similar size to Turkey.
-- Day-to-day persistence 0.91 (Turkey: similar), so the same kind of problem.
-- 2023 - 2026 still downloading; will be added.
+- 9,171 contract-days (8,866 train-ready), 2,321 trading days, 115 contracts. 0 download failures;
+  risk-free rate (HNX government zero curve) on every day; prices match VNDirect on 2,332 of 2,332 days.
+- Front-month mispricing: mean -0.30%, mean |x| 0.54%. Similar size to Turkey.
+- Shrinks over time as the market matures: mean |x| 0.6-1.0% in 2018-2020, 0.25-0.40% in 2023-2026.
+- Day-to-day persistence about 0.9, as in Turkey, so the same kind of problem.
 
 ## 4. Transfer test: Turkey -> Vietnam with 100 days
 
 `transfer_results.txt`. Vietnam gets only its **first 100 trading days** (Aug 2017 - Jan 2018) as training data.
 Evaluated on days it never saw: **early** window Jan 2018 - Jan 2019 (963 contract-days) and
-**late** window Jan 2019 - Dec 2022 (3,813 contract-days). Turkey source "pre-launch" = only Turkish
+**late** window Jan 2019 - Dec 2026 (7,594 contract-days). Turkey source "pre-launch" = only Turkish
 data from before Vietnam's launch (what really existed then); this is the honest setup.
 
 | Model (pre-launch Turkey source) | Early: R² vs persistence | Early: direction | Late: R² vs persistence | Late: direction |
 |---|---|---|---|---|
 | Persistence (no change) | 0 | - | 0 | - |
-| Vietnam only, ridge (100 days) | **-15%** | 49% | **-35%** | 53% |
-| Vietnam only, MLP (100 days) | **-33%** | 52% | **-50%** | 49% |
-| **Turkey zero-shot, ridge** (no Vietnam data at all) | **+21%** (p=0.004) | **64%** | +9% (p=0.13) | 62% |
-| **Turkey zero-shot, MLP** | +18% (p=0.006) | 62% | **+13%** (p=0.001) | 63% |
-| Turkey -> Vietnam fine-tuned, ridge (100 days) | +9% | 58% | -11% | 59% |
-| Turkey -> Vietnam fine-tuned, MLP (100 days) | +11% | 61% | -8% | 58% |
+| Vietnam only, ridge (100 days) | **-15%** | 49% | **-41%** | 54% |
+| Vietnam only, MLP (100 days) | **-33%** | 52% | **-63%** | 49% |
+| **Turkey zero-shot, ridge** (no Vietnam data at all) | **+21%** (p=0.004) | **64%** | +15% (p=0.001) | **64%** |
+| **Turkey zero-shot, MLP** | +18% (p=0.006) | 62% | **+16%** (p<0.001) | **64%** |
+| Turkey -> Vietnam fine-tuned, ridge (100 days) | +9% | 58% | -10% | 60% |
+| Turkey -> Vietnam fine-tuned, MLP (100 days) | +11% | 61% | -7% | 59% |
 | Vietnam "oracle" ridge (350 Vietnam days, upper reference) | - | - | +9% | 59% |
 
 What this says:
 
 1. **100 days of the new market alone is worse than doing nothing.** Vietnam-only models lose to
-   "no change" by 15-50%: they memorise the first 100 days. This is exactly Egypt's situation.
+   "no change" by 15-63%: they memorise the first 100 days. This is exactly Egypt's situation.
 2. **A model trained only on Turkey works in Vietnam without seeing any Vietnamese data.** It beats
-   "no change" by 13-21% and gets the direction right 62-64% of the time, significantly. The
+   "no change" by 15-21% and gets the direction right 62-64% of the time, significantly, over
+   nine years (2018-2026), including the recent, calmer period. The
    mispricing dynamics (mean reversion, expiry convergence, liquidity) carry over between markets.
-3. **Turkey zero-shot even matches or beats a model trained on 350 Vietnamese days** (late window:
-   MLP +13% vs oracle ridge +9%).
+3. **Turkey zero-shot beats a model trained on 350 Vietnamese days** (late window: +15-16% vs
+   oracle ridge +9%, oracle MLP -7%).
 4. **Fine-tuning on the 100 days hurts compared to zero-shot** (but is still far better than Vietnam-only,
    p < 0.001 vs Vietnam-only in every case). The 100 days are too noisy to adjust the Turkish model
    safely; the current fine-tuning is too aggressive. Next step: gentler adaptation (stronger pull to
    the Turkish weights, adapt only the intercept / output layer, freeze recurrent layers for LSTM/GRU).
-5. Vietnam is more predictable than Turkey's 2024-26 test (R² 13-21% vs 3-5%): a young market has
+5. Vietnam is more predictable than Turkey's 2024-26 test (R² 15-21% vs 3-5%): a young market has
    more exploitable mean reversion. Relevant for Egypt, which is younger and thinner still.
 
 **Implication for Egypt:** don't train on Egypt's few weeks; apply the Turkish model (zero-shot or very
