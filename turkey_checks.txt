@@ -1,0 +1,59 @@
+BIST 30 futures: 11,605 rows, 2013-08-05 to 2026-11-13, 3,331 trading days, 83 contracts
+Single-stock futures: 335,549 rows, 63 underlyings, 5,296 contracts
+Rows per year (index / stock):
+  2013:     297 /     1,299
+  2014:     878 /     4,357
+  2015:     884 /     5,236
+  2016:     881 /    12,857
+  2017:     885 /    18,140
+  2018:     879 /    19,891
+  2019:     870 /    28,657
+  2020:     880 /    35,019
+  2021:     871 /    35,170
+  2022:     881 /    37,040
+  2023:     882 /    35,266
+  2024:     871 /    35,514
+  2025:     874 /    36,144
+  2026:     772 /    30,959
+Weekdays in period: 3618; with BIST 30 data: 3331; no bulletin (holidays): 136; missing/unexplained: 151
+  missing: 2013-01-02, 2013-01-03, 2013-01-04, 2013-01-07, 2013-01-08, 2013-01-09, 2013-01-10, 2013-01-11, 2013-01-14, 2013-01-15, 2013-01-16, 2013-01-17, 2013-01-18, 2013-01-21, 2013-01-22, 2013-01-23, 2013-01-24, 2013-01-25, 2013-01-28, 2013-01-29, 2013-01-30, 2013-01-31, 2013-02-01, 2013-02-04, 2013-02-05, 2013-02-06, 2013-02-07, 2013-02-08, 2013-02-11, 2013-02-12, 2013-02-13, 2013-02-14, 2013-02-15, 2013-02-18, 2013-02-19, 2013-02-20, 2013-02-21, 2013-02-22, 2013-02-25, 2013-02-26 ...
+Settlement continuity: 11,348 day pairs checked, 3 where prev_settlement != previous day's settlement
+  2020-07-27 F_XU0300820: prev_settlement 1355.25 vs previous settlement 135.525
+  2020-07-27 F_XU0301020: prev_settlement 1363.75 vs previous settlement 136.375
+  2020-07-27 F_XU0301220: prev_settlement 1376.5 vs previous settlement 137.65
+BIST 30 multiplier (value / (volume x vwap), monthly median):
+  2013-08 to 2020-07: 100
+  2020-08 to 2026-11: 10
+single-stock multiplier (value / (volume x vwap), monthly median):
+  2013-08 to 2026-11: 100
+Spot scale (futures price = Yahoo close x factor):
+  2013-01-02 to 2020-07-24: x0.1
+  2020-07-27 to 2026-11-13: x1
+Value check BIST 30: 11,453 rows with trades, 12 off by more than 10%
+  2020-07-27 F_XU0300820: value 2,134,863,915, vol 157374, vwap 1356.55, ratio 0.100
+  2020-07-27 F_XU0301020: value 18,010,252, vol 1319, vwap 1365.45, ratio 0.100
+  2020-07-27 F_XU0301220: value 3,314,600, vol 240, vwap 1381.08, ratio 0.100
+  2020-07-28 F_XU0300820: value 4,849,263,275, vol 364020, vwap 1332.14, ratio 0.100
+  2020-07-28 F_XU0301020: value 70,820,352, vol 5278, vwap 1341.8, ratio 0.100
+  2020-07-28 F_XU0301220: value 7,399,920, vol 545, vwap 1357.78, ratio 0.100
+  2020-07-29 F_XU0300820: value 5,328,130,910, vol 413314, vwap 1289.12, ratio 0.100
+  2020-07-29 F_XU0301020: value 81,637,710, vol 6286, vwap 1298.72, ratio 0.100
+  2020-07-29 F_XU0301220: value 8,976,905, vol 681, vwap 1318.19, ratio 0.100
+  2020-07-30 F_XU0300820: value 1,950,492,280, vol 154032, vwap 1266.29, ratio 0.100
+Value check single-stock: 307,170 rows with trades, 3376 off by more than 10%
+  2017-07-26 F_SISE0717N1: value 33,108, vol 67, vwap 4.49, ratio 1.101
+  2017-07-26 F_SISE0917N1: value 506, vol 1, vwap 4.6, ratio 1.100
+  2017-07-27 F_SISE1217N1: value 15,318, vol 30, vwap 4.64, ratio 1.100
+  2017-08-01 F_SISE0817N1: value 3,458, vol 7, vwap 4.49, ratio 1.100
+  2017-08-02 F_SISE0817N1: value 2,957, vol 6, vwap 4.48, ratio 1.100
+  2017-08-03 F_SISE0817N1: value 487, vol 1, vwap 4.43, ratio 1.100
+  2017-08-04 F_SISE1217N1: value 10,098, vol 20, vwap 4.59, ratio 1.100
+  2017-08-15 F_SISE1217N1: value 4,851, vol 10, vwap 4.41, ratio 1.100
+  2017-08-18 F_SISE0817N1: value 1,414, vol 3, vwap 4.28, ratio 1.101
+  2017-08-18 F_SISE1217N1: value 62,634, vol 130, vwap 4.38, ratio 1.100
+Futures days with a spot close: 3311 of 3331
+  without spot: 2020-12-25, 2021-01-22, 2021-02-15, 2021-02-17, 2021-04-02, 2021-05-05, 2021-05-11, 2021-05-20, 2021-05-25, 2021-05-31, 2021-07-05, 2022-12-26, 2023-02-09, 2023-02-10, 2023-02-13, 2023-02-14, 2023-12-25, 2024-02-19, 2024-12-25, 2025-12-25
+TLREF available from 2018-12-28; futures days with TLREF (same day): 1975 of 3331
+CBRT funding cost available from 2013-01-02
+Risk-free rate source per futures day: TLREF: 1975, CBRT funding cost (EVDS TP.APIFON4): 1356
+BIST 30 expiry source per contract: bulletin: 57, last trading day in data: 22, bulletin (later file): 4

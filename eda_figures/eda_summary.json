@@ -1,0 +1,282 @@
+{
+  "turkey": {
+    "rows": 11319,
+    "front_days": 3310,
+    "start": "2013-08-05",
+    "end": "2026-11-13",
+    "contracts": 83,
+    "outliers": 233,
+    "train_ready": 10868,
+    "front_zero_volume_pct": 0.0,
+    "front_median_volume": 207644.0,
+    "front_median_trades": 50451.5,
+    "near_expiry_share_pct": 6.3,
+    "by_regime": {
+      "2013-2021": {
+        "mean": -0.316,
+        "mean_abs": 0.46,
+        "std": 0.647,
+        "days": 2097
+      },
+      "2022-2023": {
+        "mean": 1.164,
+        "mean_abs": 1.342,
+        "std": 1.629,
+        "days": 498
+      },
+      "2024-2026": {
+        "mean": -0.979,
+        "mean_abs": 1.004,
+        "std": 0.781,
+        "days": 715
+      }
+    },
+    "mean_abs_by_dte": {
+      "0-5": 0.198,
+      "6-10": 0.228,
+      "11-20": 0.392,
+      "21-30": 0.574,
+      "31-45": 0.843,
+      "46-60": 1.126,
+      "61-90": 1.16
+    },
+    "ar1_phi": 0.927,
+    "half_life_days": 9.2,
+    "mean_abs_low_vs_high_liquidity": [
+      3.126,
+      0.943
+    ],
+    "corr_with_change_next": {
+      "mispricing_pct": -0.136,
+      "mispricing_next": 0.072,
+      "mispricing_lag5_mean": -0.059,
+      "spot_ret_1d": 0.049,
+      "spot_ret_5d": 0.044,
+      "rate_change_5d": 0.041
+    },
+    "monthly_mean": {
+      "1": -0.003,
+      "2": -0.247,
+      "3": -1.376,
+      "4": -0.193,
+      "5": -0.118,
+      "6": 0.072,
+      "7": -0.149,
+      "8": -0.017,
+      "9": -0.374,
+      "10": -0.1,
+      "11": -0.228,
+      "12": -0.055
+    }
+  },
+  "convergence": {
+    "raw %, all front-month days, |m| \u2265 0.25%": {
+      "events": 2049,
+      "share_by_h": {
+        "1": 17.7,
+        "2": 31.3,
+        "3": 41.2,
+        "4": 48.4,
+        "5": 54.4,
+        "6": 60.2,
+        "7": 65.0,
+        "8": 69.5,
+        "9": 72.9,
+        "10": 76.7
+      },
+      "median_days_to_halve": 5.0
+    },
+    "raw %, excluding last 10 days": {
+      "events": 1896,
+      "share_by_h": {
+        "1": 15.6,
+        "2": 28.5,
+        "3": 38.4,
+        "4": 45.6,
+        "5": 51.9,
+        "6": 57.9,
+        "7": 62.9,
+        "8": 67.7,
+        "9": 71.3,
+        "10": 75.3
+      },
+      "median_days_to_halve": 5.0
+    },
+    "annualised rate gap \u2265 3 pp, excl. last 10 days": {
+      "events": 1880,
+      "share_by_h": {
+        "1": 14.2,
+        "2": 24.8,
+        "3": 33.1,
+        "4": 39.7,
+        "5": 44.8,
+        "6": 48.6,
+        "7": 52.7,
+        "8": 56.4,
+        "9": 59.9,
+        "10": 63.1
+      },
+      "median_days_to_halve": 6.0
+    }
+  },
+  "implied_rate_by_year": {
+    "2013": {
+      "benchmark": 6.5,
+      "implied": 6.3
+    },
+    "2014": {
+      "benchmark": 8.9,
+      "implied": 6.1
+    },
+    "2015": {
+      "benchmark": 8.4,
+      "implied": 8.6
+    },
+    "2016": {
+      "benchmark": 8.4,
+      "implied": 7.1
+    },
+    "2017": {
+      "benchmark": 11.4,
+      "implied": 10.8
+    },
+    "2018": {
+      "benchmark": 17.6,
+      "implied": 15.5
+    },
+    "2019": {
+      "benchmark": 20.6,
+      "implied": 17.7
+    },
+    "2020": {
+      "benchmark": 10.8,
+      "implied": 3.6
+    },
+    "2021": {
+      "benchmark": 17.9,
+      "implied": 11.7
+    },
+    "2022": {
+      "benchmark": 13.2,
+      "implied": 28.2
+    },
+    "2023": {
+      "benchmark": 18.8,
+      "implied": 30.4
+    },
+    "2024": {
+      "benchmark": 49.0,
+      "implied": 36.7
+    },
+    "2025": {
+      "benchmark": 43.7,
+      "implied": 32.3
+    },
+    "2026": {
+      "benchmark": 38.6,
+      "implied": 26.8
+    }
+  },
+  "carry_share_priced": 0.7,
+  "baselines_test_rmse": {
+    "naive (tomorrow = today)": 0.5207,
+    "AR(1)": 0.5157,
+    "linear, all features": 0.5208
+  },
+  "baselines_rows": {
+    "train": 7533,
+    "test": 2378
+  },
+  "egypt": {
+    "days": 21,
+    "contracts": 6,
+    "start": "2026-10-19",
+    "end": "2026-11-29",
+    "rate_used_pct": 24.32,
+    "zero_trade_rows": 6,
+    "zero_trade_days": [
+      "2026-11-03"
+    ],
+    "trades_per_contract_day_values": [
+      0,
+      2
+    ],
+    "median_volume_by_contract": {
+      "COMIFDEC26": 24.0,
+      "COMIFMAR27": 22.0,
+      "EGX30FDEC26": 6.0,
+      "EGX30FMAR27": 6.0,
+      "TMGHFDEC26": 36.0,
+      "TMGHFMAR27": 34.0
+    },
+    "median_value_egp": 309889.0,
+    "rows_with_bid_or_ask": 0,
+    "open_equals_prev_settlement_pct": 100.0,
+    "spot_missing_rows": 20,
+    "dec_vs_mar_change_corr": 0.907,
+    "dec_vs_mar_median_abs_gap_pp": 0.01,
+    "mar_over_dec_spread_pct": {
+      "mean": 5.21,
+      "std": 0.835
+    },
+    "mispricing_by_contract": {
+      "COMIFDEC26": {
+        "mean": -0.08,
+        "std": 0.46
+      },
+      "COMIFMAR27": {
+        "mean": -0.38,
+        "std": 0.46
+      },
+      "EGX30FDEC26": {
+        "mean": -0.49,
+        "std": 0.64
+      },
+      "EGX30FMAR27": {
+        "mean": -2.02,
+        "std": 1.18
+      },
+      "TMGHFDEC26": {
+        "mean": 0.14,
+        "std": 1.13
+      },
+      "TMGHFMAR27": {
+        "mean": -0.16,
+        "std": 1.13
+      }
+    }
+  },
+  "liquidity_compare": {
+    "Turkey BIST30 first 12 months (Aug 2013-Jul 2014)": 144318.5,
+    "Turkey BIST30 2024-2026": 231149.0,
+    "Egypt EGX30 Dec-26": 6.0,
+    "Egypt COMI Dec-26": 24.0,
+    "Egypt TMGH Dec-26": 36.0
+  },
+  "similarity": {
+    "Turkey first 12m": {
+      "median_contracts_day": 144318.5,
+      "median_trades_day": 23102.5,
+      "mean_abs_mispricing": 0.39,
+      "mean_mispricing": -0.24,
+      "spot_vol_ann_pct": 26.6,
+      "rate_pct": 8.2
+    },
+    "Turkey 2024-26": {
+      "median_contracts_day": 231149.0,
+      "median_trades_day": 78448.0,
+      "mean_abs_mispricing": 1.0,
+      "mean_mispricing": -0.98,
+      "spot_vol_ann_pct": 25.0,
+      "rate_pct": 44.0
+    },
+    "Egypt EGX30 Dec-26 (21 days)": {
+      "median_contracts_day": 6.0,
+      "median_trades_day": 2.0,
+      "mean_abs_mispricing": 0.67,
+      "mean_mispricing": -0.49,
+      "spot_vol_ann_pct": 25.3,
+      "rate_pct": 24.3
+    }
+  }
+}

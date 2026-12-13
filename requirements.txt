@@ -1,0 +1,11 @@
+requests
+beautifulsoup4
+openpyxl
+tzdata
+yfinance
+# turkey_downloader.py
+pandas
+xlrd
+# optional - only if EGX's firewall blocks plain requests:
+# playwright   (then run: python -m playwright install chromium)
+truststore

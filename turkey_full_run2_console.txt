@@ -1,0 +1,818 @@
+=== run 2026-11-14 22:42: 2013-01-02 to 2026-11-14 ===
+saved viop_20250314.csv (400 KB)
+saved viop_20250317.csv (407 KB)
+saved viop_20250318.csv (410 KB)
+saved viop_20250319.csv (416 KB)
+saved viop_20250320.csv (432 KB)
+saved viop_20250321.csv (446 KB)
+saved viop_20250324.csv (491 KB)
+saved viop_20250325.csv (490 KB)
+saved viop_20250326.csv (489 KB)
+saved viop_20250327.csv (490 KB)
+saved viop_20250328.csv (489 KB)
+no bulletin 2025-03-31 (HTML page, status 404) - holiday?
+no bulletin 2025-04-01 (HTML page, status 404) - holiday?
+saved viop_20250402.csv (399 KB)
+saved viop_20250403.csv (410 KB)
+saved viop_20250404.csv (418 KB)
+saved viop_20250407.csv (424 KB)
+saved viop_20250408.csv (426 KB)
+saved viop_20250409.csv (428 KB)
+saved viop_20250410.csv (438 KB)
+saved viop_20250411.csv (441 KB)
+saved viop_20250414.csv (443 KB)
+saved viop_20250415.csv (444 KB)
+saved viop_20250416.csv (450 KB)
+saved viop_20250417.csv (456 KB)
+saved viop_20250418.csv (460 KB)
+saved viop_20250421.csv (465 KB)
+saved viop_20250422.csv (469 KB)
+no bulletin 2025-04-23 (HTML page, status 404) - holiday?
+saved viop_20250424.csv (474 KB)
+saved viop_20250425.csv (474 KB)
+saved viop_20250428.csv (475 KB)
+saved viop_20250429.csv (477 KB)
+saved viop_20250430.csv (481 KB)
+no bulletin 2025-05-01 (HTML page, status 404) - holiday?
+saved viop_20250502.csv (383 KB)
+saved viop_20250505.csv (392 KB)
+saved viop_20250506.csv (399 KB)
+saved viop_20250507.csv (407 KB)
+saved viop_20250508.csv (416 KB)
+saved viop_20250509.csv (421 KB)
+saved viop_20250512.csv (430 KB)
+saved viop_20250513.csv (449 KB)
+saved viop_20250514.csv (452 KB)
+saved viop_20250515.csv (455 KB)
+saved viop_20250516.csv (456 KB)
+no bulletin 2025-05-19 (HTML page, status 404) - holiday?
+saved viop_20250520.csv (460 KB)
+saved viop_20250521.csv (462 KB)
+saved viop_20250522.csv (464 KB)
+saved viop_20250523.csv (465 KB)
+saved viop_20250526.csv (468 KB)
+saved viop_20250527.csv (468 KB)
+saved viop_20250528.csv (471 KB)
+saved viop_20250529.csv (474 KB)
+saved viop_20250530.csv (474 KB)
+saved viop_20250602.csv (375 KB)
+saved viop_20250603.csv (387 KB)
+saved viop_20250604.csv (395 KB)
+saved viop_20250605.csv (395 KB)
+no bulletin 2025-06-06 (HTML page, status 404) - holiday?
+no bulletin 2025-06-09 (HTML page, status 404) - holiday?
+saved viop_20250610.csv (401 KB)
+saved viop_20250611.csv (407 KB)
+saved viop_20250612.csv (411 KB)
+saved viop_20250613.csv (413 KB)
+saved viop_20250616.csv (416 KB)
+saved viop_20250617.csv (419 KB)
+saved viop_20250618.csv (420 KB)
+saved viop_20250619.csv (427 KB)
+saved viop_20250620.csv (432 KB)
+saved viop_20250623.csv (435 KB)
+saved viop_20250624.csv (442 KB)
+saved viop_20250625.csv (439 KB)
+saved viop_20250626.csv (440 KB)
+saved viop_20250627.csv (444 KB)
+saved viop_20250630.csv (444 KB)
+saved viop_20250701.csv (365 KB)
+saved viop_20250702.csv (377 KB)
+saved viop_20250703.csv (386 KB)
+saved viop_20250704.csv (389 KB)
+saved viop_20250707.csv (393 KB)
+saved viop_20250708.csv (392 KB)
+saved viop_20250709.csv (393 KB)
+saved viop_20250710.csv (397 KB)
+saved viop_20250711.csv (401 KB)
+saved viop_20250714.csv (406 KB)
+no bulletin 2025-07-15 (HTML page, status 404) - holiday?
+saved viop_20250716.csv (409 KB)
+saved viop_20250717.csv (409 KB)
+saved viop_20250718.csv (408 KB)
+saved viop_20250721.csv (412 KB)
+saved viop_20250722.csv (417 KB)
+saved viop_20250723.csv (418 KB)
+saved viop_20250724.csv (421 KB)
+saved viop_20250725.csv (421 KB)
+saved viop_20250728.csv (425 KB)
+saved viop_20250729.csv (422 KB)
+saved viop_20250730.csv (426 KB)
+saved viop_20250731.csv (425 KB)
+saved viop_20250801.csv (345 KB)
+saved viop_20250804.csv (354 KB)
+saved viop_20250805.csv (355 KB)
+saved viop_20250806.csv (360 KB)
+saved viop_20250807.csv (364 KB)
+saved viop_20250808.csv (367 KB)
+saved viop_20250811.csv (368 KB)
+saved viop_20250812.csv (369 KB)
+saved viop_20250813.csv (372 KB)
+saved viop_20250814.csv (377 KB)
+saved viop_20250815.csv (378 KB)
+saved viop_20250818.csv (382 KB)
+saved viop_20250819.csv (386 KB)
+saved viop_20250820.csv (391 KB)
+saved viop_20250821.csv (396 KB)
+saved viop_20250822.csv (402 KB)
+saved viop_20250825.csv (405 KB)
+saved viop_20250826.csv (408 KB)
+saved viop_20250827.csv (412 KB)
+saved viop_20250828.csv (414 KB)
+saved viop_20250829.csv (411 KB)
+saved viop_20250901.csv (334 KB)
+saved viop_20250902.csv (344 KB)
+saved viop_20250903.csv (363 KB)
+saved viop_20250904.csv (381 KB)
+saved viop_20250905.csv (385 KB)
+saved viop_20250908.csv (391 KB)
+saved viop_20250909.csv (402 KB)
+saved viop_20250910.csv (405 KB)
+saved viop_20250911.csv (408 KB)
+saved viop_20250912.csv (409 KB)
+saved viop_20250915.csv (415 KB)
+saved viop_20250916.csv (412 KB)
+saved viop_20250917.csv (416 KB)
+saved viop_20250918.csv (418 KB)
+saved viop_20250919.csv (420 KB)
+saved viop_20250922.csv (425 KB)
+saved viop_20250923.csv (426 KB)
+saved viop_20250924.csv (425 KB)
+saved viop_20250925.csv (427 KB)
+saved viop_20250926.csv (431 KB)
+saved viop_20250929.csv (434 KB)
+saved viop_20250930.csv (432 KB)
+saved viop_20251001.csv (361 KB)
+saved viop_20251002.csv (370 KB)
+saved viop_20251003.csv (376 KB)
+saved viop_20251006.csv (383 KB)
+saved viop_20251007.csv (391 KB)
+saved viop_20251008.csv (396 KB)
+saved viop_20251009.csv (401 KB)
+saved viop_20251010.csv (404 KB)
+saved viop_20251013.csv (408 KB)
+saved viop_20251014.csv (417 KB)
+saved viop_20251015.csv (437 KB)
+saved viop_20251016.csv (441 KB)
+saved viop_20251017.csv (444 KB)
+saved viop_20251020.csv (453 KB)
+saved viop_20251021.csv (451 KB)
+saved viop_20251022.csv (453 KB)
+saved viop_20251023.csv (454 KB)
+saved viop_20251024.csv (464 KB)
+saved viop_20251027.csv (459 KB)
+saved viop_20251028.csv (454 KB)
+no bulletin 2025-10-29 (HTML page, status 404) - holiday?
+saved viop_20251030.csv (461 KB)
+saved viop_20251031.csv (456 KB)
+saved viop_20251103.csv (370 KB)
+saved viop_20251104.csv (378 KB)
+saved viop_20251105.csv (382 KB)
+saved viop_20251106.csv (384 KB)
+saved viop_20251107.csv (389 KB)
+saved viop_20251110.csv (393 KB)
+saved viop_20251111.csv (403 KB)
+saved viop_20251112.csv (410 KB)
+saved viop_20251113.csv (414 KB)
+saved viop_20251114.csv (416 KB)
+saved viop_20251117.csv (419 KB)
+saved viop_20251118.csv (417 KB)
+saved viop_20251119.csv (422 KB)
+saved viop_20251120.csv (423 KB)
+saved viop_20251121.csv (423 KB)
+saved viop_20251124.csv (425 KB)
+saved viop_20251125.csv (426 KB)
+saved viop_20251126.csv (430 KB)
+saved viop_20251127.csv (431 KB)
+saved viop_20251128.csv (434 KB)
+saved viop_20251201.csv (359 KB)
+saved viop_20251202.csv (369 KB)
+saved viop_20251203.csv (373 KB)
+saved viop_20251204.csv (379 KB)
+saved viop_20251205.csv (380 KB)
+saved viop_20251208.csv (386 KB)
+saved viop_20251209.csv (387 KB)
+saved viop_20251210.csv (391 KB)
+saved viop_20251211.csv (393 KB)
+saved viop_20251212.csv (394 KB)
+saved viop_20251215.csv (398 KB)
+saved viop_20251216.csv (400 KB)
+saved viop_20251217.csv (405 KB)
+saved viop_20251218.csv (405 KB)
+saved viop_20251219.csv (406 KB)
+saved viop_20251222.csv (409 KB)
+saved viop_20251223.csv (411 KB)
+saved viop_20251224.csv (413 KB)
+saved viop_20251225.csv (413 KB)
+saved viop_20251226.csv (417 KB)
+saved viop_20251229.csv (419 KB)
+saved viop_20251230.csv (423 KB)
+saved viop_20251231.csv (422 KB)
+no bulletin 2026-01-01 (HTML page, status 404) - holiday?
+saved viop_20260102.csv (345 KB)
+saved viop_20260105.csv (360 KB)
+saved viop_20260106.csv (369 KB)
+saved viop_20260107.csv (377 KB)
+saved viop_20260108.csv (380 KB)
+saved viop_20260109.csv (382 KB)
+saved viop_20260112.csv (386 KB)
+saved viop_20260113.csv (390 KB)
+saved viop_20260114.csv (395 KB)
+saved viop_20260115.csv (397 KB)
+saved viop_20260116.csv (403 KB)
+saved viop_20260119.csv (409 KB)
+saved viop_20260120.csv (411 KB)
+saved viop_20260121.csv (416 KB)
+saved viop_20260122.csv (421 KB)
+saved viop_20260123.csv (424 KB)
+saved viop_20260126.csv (429 KB)
+saved viop_20260127.csv (435 KB)
+saved viop_20260128.csv (438 KB)
+saved viop_20260129.csv (453 KB)
+saved viop_20260130.csv (468 KB)
+saved viop_20260202.csv (393 KB)
+saved viop_20260203.csv (400 KB)
+saved viop_20260204.csv (408 KB)
+saved viop_20260205.csv (415 KB)
+saved viop_20260206.csv (415 KB)
+saved viop_20260209.csv (420 KB)
+saved viop_20260210.csv (425 KB)
+saved viop_20260211.csv (427 KB)
+saved viop_20260212.csv (433 KB)
+saved viop_20260213.csv (447 KB)
+saved viop_20260216.csv (452 KB)
+saved viop_20260217.csv (458 KB)
+saved viop_20260218.csv (461 KB)
+saved viop_20260219.csv (465 KB)
+saved viop_20260220.csv (466 KB)
+saved viop_20260223.csv (468 KB)
+saved viop_20260224.csv (468 KB)
+saved viop_20260225.csv (470 KB)
+saved viop_20260226.csv (472 KB)
+saved viop_20260227.csv (471 KB)
+saved viop_20260302.csv (377 KB)
+saved viop_20260303.csv (397 KB)
+saved viop_20260304.csv (419 KB)
+saved viop_20260305.csv (426 KB)
+saved viop_20260306.csv (428 KB)
+saved viop_20260309.csv (446 KB)
+saved viop_20260310.csv (451 KB)
+saved viop_20260311.csv (455 KB)
+saved viop_20260312.csv (451 KB)
+saved viop_20260313.csv (456 KB)
+saved viop_20260316.csv (461 KB)
+saved viop_20260317.csv (466 KB)
+saved viop_20260318.csv (464 KB)
+saved viop_20260319.csv (462 KB)
+no bulletin 2026-03-20 (HTML page, status 404) - holiday?
+saved viop_20260323.csv (473 KB)
+saved viop_20260324.csv (470 KB)
+saved viop_20260325.csv (478 KB)
+saved viop_20260326.csv (482 KB)
+saved viop_20260327.csv (487 KB)
+saved viop_20260330.csv (493 KB)
+saved viop_20260331.csv (496 KB)
+saved viop_20260401.csv (402 KB)
+saved viop_20260402.csv (411 KB)
+saved viop_20260403.csv (411 KB)
+saved viop_20260406.csv (416 KB)
+saved viop_20260407.csv (420 KB)
+saved viop_20260408.csv (430 KB)
+saved viop_20260409.csv (434 KB)
+saved viop_20260410.csv (443 KB)
+saved viop_20260413.csv (451 KB)
+saved viop_20260414.csv (455 KB)
+saved viop_20260415.csv (453 KB)
+saved viop_20260416.csv (457 KB)
+saved viop_20260417.csv (463 KB)
+saved viop_20260420.csv (466 KB)
+saved viop_20260421.csv (467 KB)
+saved viop_20260422.csv (469 KB)
+no bulletin 2026-04-23 (HTML page, status 404) - holiday?
+saved viop_20260424.csv (470 KB)
+saved viop_20260427.csv (472 KB)
+saved viop_20260428.csv (472 KB)
+saved viop_20260429.csv (475 KB)
+saved viop_20260430.csv (474 KB)
+no bulletin 2026-05-01 (HTML page, status 404) - holiday?
+saved viop_20260504.csv (381 KB)
+saved viop_20260505.csv (395 KB)
+saved viop_20260506.csv (403 KB)
+saved viop_20260507.csv (409 KB)
+saved viop_20260508.csv (415 KB)
+saved viop_20260511.csv (422 KB)
+saved viop_20260512.csv (426 KB)
+saved viop_20260513.csv (428 KB)
+saved viop_20260514.csv (437 KB)
+saved viop_20260515.csv (440 KB)
+saved viop_20260518.csv (443 KB)
+no bulletin 2026-05-19 (HTML page, status 404) - holiday?
+saved viop_20260520.csv (453 KB)
+saved viop_20260521.csv (460 KB)
+saved viop_20260522.csv (499 KB)
+saved viop_20260525.csv (495 KB)
+saved viop_20260526.csv (392 KB)
+no bulletin 2026-05-27 (HTML page, status 404) - holiday?
+no bulletin 2026-05-28 (HTML page, status 404) - holiday?
+no bulletin 2026-05-29 (HTML page, status 404) - holiday?
+saved viop_20260601.csv (406 KB)
+saved viop_20260602.csv (410 KB)
+saved viop_20260603.csv (417 KB)
+saved viop_20260604.csv (420 KB)
+saved viop_20260605.csv (424 KB)
+saved viop_20260608.csv (425 KB)
+saved viop_20260609.csv (425 KB)
+saved viop_20260610.csv (427 KB)
+saved viop_20260611.csv (430 KB)
+saved viop_20260612.csv (437 KB)
+saved viop_20260615.csv (440 KB)
+saved viop_20260616.csv (443 KB)
+saved viop_20260617.csv (448 KB)
+saved viop_20260618.csv (451 KB)
+saved viop_20260619.csv (455 KB)
+saved viop_20260622.csv (458 KB)
+saved viop_20260623.csv (459 KB)
+saved viop_20260624.csv (462 KB)
+saved viop_20260625.csv (465 KB)
+saved viop_20260626.csv (468 KB)
+saved viop_20260629.csv (468 KB)
+saved viop_20260630.csv (465 KB)
+saved viop_20260701.csv (374 KB)
+saved viop_20260702.csv (384 KB)
+saved viop_20260703.csv (388 KB)
+saved viop_20260706.csv (394 KB)
+saved viop_20260707.csv (397 KB)
+saved viop_20260708.csv (406 KB)
+saved viop_20260709.csv (415 KB)
+saved viop_20260710.csv (420 KB)
+saved viop_20260713.csv (423 KB)
+saved viop_20260714.csv (424 KB)
+no bulletin 2026-07-15 (HTML page, status 404) - holiday?
+saved viop_20260716.csv (426 KB)
+saved viop_20260717.csv (431 KB)
+saved viop_20260720.csv (434 KB)
+saved viop_20260721.csv (439 KB)
+saved viop_20260722.csv (441 KB)
+saved viop_20260723.csv (445 KB)
+saved viop_20260724.csv (451 KB)
+saved viop_20260727.csv (459 KB)
+saved viop_20260728.csv (461 KB)
+saved viop_20260729.csv (464 KB)
+saved viop_20260730.csv (476 KB)
+saved viop_20260731.csv (483 KB)
+saved viop_20260803.csv (388 KB)
+saved viop_20260804.csv (399 KB)
+saved viop_20260805.csv (405 KB)
+saved viop_20260806.csv (404 KB)
+saved viop_20260807.csv (409 KB)
+saved viop_20260810.csv (413 KB)
+saved viop_20260811.csv (422 KB)
+saved viop_20260812.csv (427 KB)
+saved viop_20260813.csv (428 KB)
+saved viop_20260814.csv (429 KB)
+saved viop_20260817.csv (430 KB)
+saved viop_20260818.csv (436 KB)
+saved viop_20260819.csv (441 KB)
+saved viop_20260820.csv (445 KB)
+saved viop_20260821.csv (448 KB)
+saved viop_20260824.csv (452 KB)
+saved viop_20260825.csv (453 KB)
+saved viop_20260826.csv (455 KB)
+saved viop_20260827.csv (454 KB)
+saved viop_20260828.csv (459 KB)
+saved viop_20260831.csv (460 KB)
+saved viop_20260901.csv (377 KB)
+saved viop_20260902.csv (384 KB)
+saved viop_20260903.csv (389 KB)
+saved viop_20260904.csv (392 KB)
+saved viop_20260907.csv (398 KB)
+saved viop_20260908.csv (402 KB)
+saved viop_20260909.csv (415 KB)
+saved viop_20260910.csv (420 KB)
+saved viop_20260911.csv (421 KB)
+saved viop_20260914.csv (425 KB)
+saved viop_20260915.csv (428 KB)
+saved viop_20260916.csv (436 KB)
+saved viop_20260917.csv (453 KB)
+saved viop_20260918.csv (451 KB)
+saved viop_20260921.csv (456 KB)
+saved viop_20260922.csv (450 KB)
+saved viop_20260923.csv (451 KB)
+saved viop_20260924.csv (451 KB)
+saved viop_20260925.csv (451 KB)
+saved viop_20260928.csv (457 KB)
+saved viop_20260929.csv (456 KB)
+saved viop_20260930.csv (464 KB)
+saved viop_20261001.csv (378 KB)
+saved viop_20261002.csv (386 KB)
+saved viop_20261005.csv (389 KB)
+saved viop_20261006.csv (392 KB)
+saved viop_20261007.csv (394 KB)
+saved viop_20261008.csv (398 KB)
+saved viop_20261009.csv (399 KB)
+saved viop_20261012.csv (399 KB)
+saved viop_20261013.csv (401 KB)
+saved viop_20261014.csv (403 KB)
+saved viop_20261015.csv (407 KB)
+saved viop_20261016.csv (412 KB)
+saved viop_20261019.csv (423 KB)
+saved viop_20261020.csv (436 KB)
+saved viop_20261021.csv (436 KB)
+saved viop_20261022.csv (441 KB)
+saved viop_20261023.csv (459 KB)
+saved viop_20261026.csv (470 KB)
+saved viop_20261027.csv (476 KB)
+saved viop_20261028.csv (476 KB)
+no bulletin 2026-10-29 (HTML page, status 404) - holiday?
+saved viop_20261030.csv (481 KB)
+saved viop_20261102.csv (404 KB)
+saved viop_20261103.csv (417 KB)
+saved viop_20261104.csv (425 KB)
+saved viop_20261105.csv (432 KB)
+saved viop_20261106.csv (434 KB)
+saved viop_20261109.csv (440 KB)
+saved viop_20261110.csv (449 KB)
+saved viop_20261111.csv (452 KB)
+saved viop_20261112.csv (454 KB)
+saved viop_20261113.csv (454 KB)
+download done: 417 new, 3065 already on disk, 136 no-bulletin days, 0 failures
+tviop_01022013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_01022013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_01032013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_01032013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_01042013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_01042013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_01072013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_01072013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_01082013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_01082013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_02012013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_02012013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_02042013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_02042013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_02052013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_02052013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_02072013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_02072013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_02082013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_02082013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_03012013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_03012013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_03042013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_03042013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_03052013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_03052013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_03062013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_03062013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_03072013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_03072013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_04012013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_04012013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_04022013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_04022013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_04032013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_04032013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_04042013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_04042013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_04062013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_04062013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_04072013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_04072013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_05022013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_05022013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_05032013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_05032013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_05042013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_05042013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_05062013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_05062013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_05072013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_05072013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_06022013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_06022013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_06032013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_06032013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_06052013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_06052013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_06062013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_06062013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_07012013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_07012013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_07022013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_07022013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_07032013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_07032013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_07052013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_07052013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_07062013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_07062013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_08012013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_08012013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_08022013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_08022013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_08032013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_08032013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+parsed 250 / 3482 files
+tviop_08042013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_08042013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_08052013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_08052013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_08072013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_08072013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_09012013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_09012013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_09042013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_09042013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_09052013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_09052013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_09072013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_09072013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_10012013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_10012013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_10042013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_10042013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_10052013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_10052013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_10062013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_10062013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_10072013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_10072013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_11012013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_11012013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_11022013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_11022013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_11032013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_11032013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_11042013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_11042013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_11062013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_11062013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_11072013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_11072013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_12022013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_12022013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_12032013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_12032013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_12042013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_12042013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_12062013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_12062013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_12072013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_12072013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_13022013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_13022013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_13032013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_13032013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_13052013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_13052013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_13062013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_13062013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_14012013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_14012013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_14022013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_14022013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_14032013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_14032013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_14052013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_14052013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_14062013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_14062013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_15012013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_15012013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_15022013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_15022013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_15032013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_15032013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_15042013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_15042013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_15052013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_15052013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+parsed 500 / 3482 files
+tviop_15072013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_15072013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_16012013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_16012013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_16042013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_16042013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_16052013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_16052013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_16072013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_16072013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_17012013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_17012013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_17042013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_17042013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_17052013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_17052013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_17062013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_17062013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_17072013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_17072013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_18012013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_18012013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_18022013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_18022013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_18032013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_18032013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_18042013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_18042013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_18062013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_18062013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_18072013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_18072013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_19022013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_19022013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_19032013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_19032013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_19042013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_19042013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_19062013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_19062013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_19072013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_19072013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_20022013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_20022013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_20032013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_20032013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_20052013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_20052013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_20062013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_20062013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_21012013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_21012013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_21022013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_21022013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_21032013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_21032013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_21052013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_21052013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_21062013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_21062013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_22012013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_22012013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_22022013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_22022013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_22032013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_22032013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_22042013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_22042013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_22052013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_22052013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_22072013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_22072013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+parsed 750 / 3482 files
+tviop_23012013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_23012013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_23052013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_23052013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_23072013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_23072013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_24012013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_24012013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_24042013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_24042013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_24052013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_24052013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_24062013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_24062013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_24072013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_24072013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_25012013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_25012013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_25022013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_25022013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_25032013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_25032013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_25042013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_25042013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_25062013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_25062013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_25072013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_25072013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_26022013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_26022013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_26032013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_26032013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_26042013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_26042013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_26062013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_26062013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_26072013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_26072013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_27022013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_27022013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_27032013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_27032013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_27052013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_27052013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_27062013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_27062013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_28012013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_28012013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_28022013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_28022013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_28032013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_28032013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_28052013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_28052013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_28062013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_28062013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_29012013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_29012013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_29032013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_29032013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_29042013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_29042013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_29052013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_29052013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_29072013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_29072013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+parsed 1000 / 3482 files
+tviop_30012013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_30012013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_30042013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_30042013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_30052013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_30052013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_30072013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_30072013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_31012013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_31012013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_31052013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_31052013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_31072013.xls: sheet 'ENDEKS VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+tviop_31072013.xls: sheet 'PAY VADEL\u0130 \u0130\u015eLEM PAZARLARI' missing
+parsed 1250 / 3482 files
+parsed 1500 / 3482 files
+parsed 1750 / 3482 files
+parsed 2000 / 3482 files
+parsed 2250 / 3482 files
+parsed 2500 / 3482 files
+parsed 2750 / 3482 files
+parsed 3000 / 3482 files
+parsed 3250 / 3482 files
+wrote turkey_bist30_futures.csv and turkey_bist30_futures.xlsx (11605 rows)
+wrote turkey_stock_futures.csv and turkey_stock_futures.xlsx (335549 rows)
+wrote turkey_bist30_spot.csv and turkey_bist30_spot.xlsx (3462 rows)
+wrote turkey_model_inputs.csv and turkey_model_inputs.xlsx (11605 rows)
+
+===== CHECKS =====
+BIST 30 futures: 11,605 rows, 2013-08-05 to 2026-11-13, 3,331 trading days, 83 contracts
+Single-stock futures: 335,549 rows, 63 underlyings, 5,296 contracts
+Rows per year (index / stock):
+  2013:     297 /     1,299
+  2014:     878 /     4,357
+  2015:     884 /     5,236
+  2016:     881 /    12,857
+  2017:     885 /    18,140
+  2018:     879 /    19,891
+  2019:     870 /    28,657
+  2020:     880 /    35,019
+  2021:     871 /    35,170
+  2022:     881 /    37,040
+  2023:     882 /    35,266
+  2024:     871 /    35,514
+  2025:     874 /    36,144
+  2026:     772 /    30,959
+Weekdays in period: 3618; with BIST 30 data: 3331; no bulletin (holidays): 136; missing/unexplained: 151
+  missing: 2013-01-02, 2013-01-03, 2013-01-04, 2013-01-07, 2013-01-08, 2013-01-09, 2013-01-10, 2013-01-11, 2013-01-14, 2013-01-15, 2013-01-16, 2013-01-17, 2013-01-18, 2013-01-21, 2013-01-22, 2013-01-23, 2013-01-24, 2013-01-25, 2013-01-28, 2013-01-29, 2013-01-30, 2013-01-31, 2013-02-01, 2013-02-04, 2013-02-05, 2013-02-06, 2013-02-07, 2013-02-08, 2013-02-11, 2013-02-12, 2013-02-13, 2013-02-14, 2013-02-15, 2013-02-18, 2013-02-19, 2013-02-20, 2013-02-21, 2013-02-22, 2013-02-25, 2013-02-26 ...
+Settlement continuity: 11,348 day pairs checked, 3 where prev_settlement != previous day's settlement
+  2020-07-27 F_XU0300820: prev_settlement 1355.25 vs previous settlement 135.525
+  2020-07-27 F_XU0301020: prev_settlement 1363.75 vs previous settlement 136.375
+  2020-07-27 F_XU0301220: prev_settlement 1376.5 vs previous settlement 137.65
+BIST 30 multiplier (value / (volume x vwap), monthly median):
+  2013-08 to 2020-07: 100
+  2020-08 to 2026-11: 10
+single-stock multiplier (value / (volume x vwap), monthly median):
+  2013-08 to 2026-11: 100
+Spot scale (futures price = Yahoo close x factor):
+  2013-01-02 to 2020-07-24: x0.1
+  2020-07-27 to 2026-11-13: x1
+Value check BIST 30: 11,453 rows with trades, 12 off by more than 10%
+  2020-07-27 F_XU0300820: value 2,134,863,915, vol 157374, vwap 1356.55, ratio 0.100
+  2020-07-27 F_XU0301020: value 18,010,252, vol 1319, vwap 1365.45, ratio 0.100
+  2020-07-27 F_XU0301220: value 3,314,600, vol 240, vwap 1381.08, ratio 0.100
+  2020-07-28 F_XU0300820: value 4,849,263,275, vol 364020, vwap 1332.14, ratio 0.100
+  2020-07-28 F_XU0301020: value 70,820,352, vol 5278, vwap 1341.8, ratio 0.100
+  2020-07-28 F_XU0301220: value 7,399,920, vol 545, vwap 1357.78, ratio 0.100
+  2020-07-29 F_XU0300820: value 5,328,130,910, vol 413314, vwap 1289.12, ratio 0.100
+  2020-07-29 F_XU0301020: value 81,637,710, vol 6286, vwap 1298.72, ratio 0.100
+  2020-07-29 F_XU0301220: value 8,976,905, vol 681, vwap 1318.19, ratio 0.100
+  2020-07-30 F_XU0300820: value 1,950,492,280, vol 154032, vwap 1266.29, ratio 0.100
+Value check single-stock: 307,170 rows with trades, 3376 off by more than 10%
+  2017-07-26 F_SISE0717N1: value 33,108, vol 67, vwap 4.49, ratio 1.101
+  2017-07-26 F_SISE0917N1: value 506, vol 1, vwap 4.6, ratio 1.100
+  2017-07-27 F_SISE1217N1: value 15,318, vol 30, vwap 4.64, ratio 1.100
+  2017-08-01 F_SISE0817N1: value 3,458, vol 7, vwap 4.49, ratio 1.100
+  2017-08-02 F_SISE0817N1: value 2,957, vol 6, vwap 4.48, ratio 1.100
+  2017-08-03 F_SISE0817N1: value 487, vol 1, vwap 4.43, ratio 1.100
+  2017-08-04 F_SISE1217N1: value 10,098, vol 20, vwap 4.59, ratio 1.100
+  2017-08-15 F_SISE1217N1: value 4,851, vol 10, vwap 4.41, ratio 1.100
+  2017-08-18 F_SISE0817N1: value 1,414, vol 3, vwap 4.28, ratio 1.101
+  2017-08-18 F_SISE1217N1: value 62,634, vol 130, vwap 4.38, ratio 1.100
+Futures days with a spot close: 3311 of 3331
+  without spot: 2020-12-25, 2021-01-22, 2021-02-15, 2021-02-17, 2021-04-02, 2021-05-05, 2021-05-11, 2021-05-20, 2021-05-25, 2021-05-31, 2021-07-05, 2022-12-26, 2023-02-09, 2023-02-10, 2023-02-13, 2023-02-14, 2023-12-25, 2024-02-19, 2024-12-25, 2025-12-25
+TLREF available from 2018-12-28; futures days with TLREF (same day): 1975 of 3331
+CBRT funding cost available from 2013-01-02
+Risk-free rate source per futures day: TLREF: 1975, CBRT funding cost (EVDS TP.APIFON4): 1356
+BIST 30 expiry source per contract: bulletin: 57, last trading day in data: 22, bulletin (later file): 4

@@ -1,0 +1,6 @@
+date,symbol,close,open,high,low,change_pct,volume,value_egp,last_coupon_date,last_cash_dividend,dividend_yield_pct,source,captured_at
+2026-10-18,COMI,124.97,,,,,1613169,199767864,2026-04-09,6,4.8,EGX CompanyDetails.aspx,2026-10-19 20:19
+2026-10-19,EGX30,51098.83,50896.19,51346.52,49621.24,0.4,,,,,,EGX Indices.aspx,2026-10-19 20:19
+2026-10-26,COMI,120.1,,,,,10773098,1304303991,2026-04-09,6,5,EGX CompanyDetails.aspx,2026-10-27 18:25
+2026-10-26,TMGH,81.6,,,,,2602628,213250661,2026-05-21,0.3,0.37,EGX CompanyDetails.aspx,2026-10-27 16:44
+2026-10-27,EGX30,50104.83,48416.94,50104.83,48416.94,3.49,,,,,,EGX Indices.aspx,2026-10-27 18:25

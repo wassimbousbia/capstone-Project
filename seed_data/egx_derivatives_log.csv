@@ -1,0 +1,13 @@
+trade_date,weekday,capture_time_cairo,snapshot_type,group,contract_code,contract_name,underlying,expiry_month,initial_margin,open_price,prev_settlement,bid_qty,best_bid,ask_qty,best_ask,last_price,settlement_price,change_pct,value_egp,volume_contracts,trades,multiplier,flags
+2026-10-19,Monday,2026-10-19 20:19,end_of_day,Index Futures,EGX30FDEC26,EGX30 Index Futures - December 2026,EGX30,2026-12,5500,52984,52984,,,,,52736,52736,-0.47,316416,6,2,1,
+2026-10-19,Monday,2026-10-19 20:19,end_of_day,Index Futures,EGX30FMAR27,EGX30 Index Futures - March 2027,EGX30,2027-03,5900,55292,55292,,,,,55037,55037,-0.46,330222,6,2,1,
+2026-10-19,Monday,2026-10-19 20:19,end_of_day,Single Stock Futures,COMIFDEC26,Commercial International Bank Futures -December 2026,COMI,2026-12,1500,128.54,128.54,,,,,129.25,129.25,0.55,310200,24,2,100,
+2026-10-19,Monday,2026-10-19 20:19,end_of_day,Single Stock Futures,COMIFMAR27,Commercial International Bank Futures -March 2027,COMI,2027-03,1600,135.64,135.64,,,,,136.4,136.4,0.56,300080,22,2,100,
+2026-10-19,Monday,2026-10-19 20:19,end_of_day,Single Stock Futures,TMGHFDEC26,Talaat Moustafa Group Holding Futures - December 2026,TMGH,2026-12,1500,86.51,86.51,,,,,85.2,85.2,-1.51,306720,36,2,100,
+2026-10-19,Monday,2026-10-19 20:19,end_of_day,Single Stock Futures,TMGHFMAR27,Talaat Moustafa Group Holding Futures-March2027,TMGH,2027-03,1600,91.28,91.28,,,,,89.91,89.91,-1.5,305694,34,2,100,
+2026-10-27,Tuesday,2026-10-27 18:25,end_of_day,Index Futures,EGX30FDEC26,EGX30 Index Futures - December 2026,EGX30,2026-12,5500,50067,50067,,,,,50784,50784,1.43,304704,6,2,1,
+2026-10-27,Tuesday,2026-10-27 18:25,end_of_day,Index Futures,EGX30FMAR27,EGX30 Index Futures - March 2027,EGX30,2027-03,5900,52259,52259,,,,,53008,53008,1.43,318048,6,2,1,
+2026-10-27,Tuesday,2026-10-27 18:25,end_of_day,Single Stock Futures,COMIFDEC26,Commercial International Bank Futures -December 2026,COMI,2026-12,1500,124.88,124.88,,,,,126.11,126.11,0.98,302664,24,2,100,
+2026-10-27,Tuesday,2026-10-27 18:25,end_of_day,Single Stock Futures,COMIFMAR27,Commercial International Bank Futures -March 2027,COMI,2027-03,1600,131.82,131.82,,,,,133.12,133.12,0.99,319488,24,2,100,
+2026-10-27,Tuesday,2026-10-27 18:25,end_of_day,Single Stock Futures,TMGHFDEC26,Talaat Moustafa Group Holding Futures - December 2026,TMGH,2026-12,1500,84.42,84.42,,,,,85.1,85.1,0.81,306360,36,2,100,
+2026-10-27,Tuesday,2026-10-27 18:25,end_of_day,Single Stock Futures,TMGHFMAR27,Talaat Moustafa Group Holding Futures-March2027,TMGH,2027-03,1600,89.11,89.11,,,,,89.84,89.84,0.82,305456,34,2,100,

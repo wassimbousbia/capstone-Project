@@ -1,0 +1,68 @@
+Index futures: 88 rows, 2018-03-01 to 2018-03-30, 22 trading days
+  VN30: 88 rows, 5 contracts, from 2018-03-01
+Contract code formats: VN30Fyymm: 2018-03-01 to 2018-03-30
+
+Rows per year (VN30 / VN100), trading days:
+  2018:     88 /     0   22 days
+
+Weekdays in period: 22; with data: 22; empty table (holidays): 0; download failed: 0
+  holidays per year: 
+
+VN30 contracts per trading day: 4: 22
+
+Missing values (VN30):
+  settlement_price        0
+  open_price              0
+  high                    0
+  low                     0
+  last_price              0
+  volume_contracts        0
+  open_interest           0
+  zero-volume rows: 0 of 88
+    contract rank 1: 22 rows, zero volume 0, median volume 19,002, median OI 6,866
+    contract rank 2: 22 rows, zero volume 0, median volume 692, median OI 648
+    contract rank 3: 22 rows, zero volume 0, median volume 118, median OI 825
+    contract rank 4: 22 rows, zero volume 0, median volume 106, median OI 566
+
+Price sanity (traded VN30 rows): low<=open,close<=high violated: 0
+  settlement outside ceiling/floor: 0
+  session volumes != total: 0
+  settlement != close on traded days: 1 of 88
+
+Multiplier (value / (volume x close)), yearly median: 2018: 99,895
+  vwap outside [low, high]: 0 (with multiplier 100,000)
+Continuity: prev settlement == settlement - change: 83 of 83
+Continuity: prev settlement == close - change: 82 of 83
+
+Expiry: 1 expired VN30 contracts; last trading day == 3rd Thursday: 1
+
+Futures days with a VN30 spot close: 22 of 22
+Final settlement vs VN30 close on expiry day (1 contracts): |diff| <= 0.05 (tick rounding): 0, median |diff| 0.06
+  2018-03-15 VN30F1803: settle 1110.2 spot 1110.26
+
+Front contract basis (settlement / spot - 1, %), no carry adjustment:
+  mean -0.085, median -0.134, std 0.460, |x| > 3%: 0
+  2018: mean  -0.085  mean|x|  0.358  min   -0.68  max   1.23
+  extreme 2018-03-16 VN30F1804: settle 1126.6 spot 1112.93 basis 1.23% dte 34
+  extreme 2018-03-30 VN30F1804: settle 1145.2 spot 1153.08 basis -0.68% dte 20
+  extreme 2018-03-21 VN30F1804: settle 1139.9 spot 1147.26 basis -0.64% dte 29
+  extreme 2018-03-06 VN30F1803: settle 1110.0 spot 1103.31 basis 0.61% dte 9
+  extreme 2018-03-26 VN30F1804: settle 1140.0 spot 1146.73 basis -0.59% dte 24
+  extreme 2018-03-05 VN30F1803: settle 1075.5 spot 1080.83 basis -0.49% dte 10
+  extreme 2018-03-22 VN30F1804: settle 1139.0 spot 1144.58 basis -0.49% dte 28
+  extreme 2018-03-07 VN30F1803: settle 1087.0 spot 1092.17 basis -0.47% dte 8
+
+Cross-source: HNX front close vs VNDirect VN30F1M close: 22 days, equal (<=0.05): 22, median |diff| 0.00
+
+Yield curve: 22 days, 2018-03-01 to 2018-03-30; futures days with a same-day curve: 22 of 22
+  missing on: 
+  3m: missing 0, min 2.005, max 2.559, largest 1-day move 0.429 pp
+  6m: missing 0, min 2.073, max 2.734, largest 1-day move 0.357 pp
+  9m: missing 0, min 2.140, max 2.813, largest 1-day move 0.372 pp
+  1y: missing 0, min 2.207, max 2.811, largest 1-day move 0.346 pp
+  3m zero rate by year (mean %): 2018: 2.20
+  days with 3m above 1y (inverted short end): 1
+
+Model inputs (VN30): 88 rows, usable for training 87
+  not usable: no spot 0, no rate 0, expiry day 1, zero volume 0
+  risk-free rate (simple, %): median 2.16, min 1.99, max 2.73

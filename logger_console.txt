@@ -1,0 +1,1498 @@
+2026-11-01 18:00:24,097 INFO FUTURES: logged 6 contracts for 2026-11-01 (end_of_day). Dataset: 18 rows.
+2026-11-01 18:00:24,098 INFO   EGX30FDEC26    settle=49800.0    vol=8.0   trades=2.0 
+2026-11-01 18:00:24,098 INFO   EGX30FMAR27    settle=52000.0    vol=6.0   trades=2.0 
+2026-11-01 18:00:24,098 INFO   COMIFDEC26     settle=121.29     vol=26.0  trades=2.0 
+2026-11-01 18:00:24,098 INFO   TMGHFDEC26     settle=81.13      vol=38.0  trades=2.0 
+2026-11-01 18:00:24,099 INFO   COMIFMAR27     settle=128.08     vol=24.0  trades=2.0 
+2026-11-01 18:00:24,099 INFO   TMGHFMAR27     settle=85.66      vol=36.0  trades=2.0 
+
+A module that was compiled using NumPy 1.x cannot be run in
+NumPy 2.2.6 as it may crash. To support both 1.x and 2.x
+versions of NumPy, modules must be compiled with NumPy 2.0.
+Some module may need to rebuild instead e.g. with 'pybind11>=2.12'.
+
+If you are a user of the module, the easiest solution will be to
+downgrade to 'numpy<2' or try to upgrade the affected module.
+We expect that some modules will need time to support NumPy 2.
+
+Traceback (most recent call last):  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 578, in <module>
+    sys.exit(main())
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 510, in main
+    run_capture(args, out)
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 568, in run_capture
+    spot = fetch_spot(out, capture_time, stamp) + fetch_fx(capture_time)
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 404, in fetch_fx
+    import yfinance as yf
+  File "C:\Users\wassi\anaconda3\Lib\site-packages\yfinance\__init__.py", line 23, in <module>
+    from .search import Search
+  File "C:\Users\wassi\anaconda3\Lib\site-packages\yfinance\search.py", line 24, in <module>
+    from . import utils
+  File "C:\Users\wassi\anaconda3\Lib\site-packages\yfinance\utils.py", line 37, in <module>
+    import pandas as _pd
+  File "C:\Users\wassi\anaconda3\Lib\site-packages\pandas\__init__.py", line 49, in <module>
+    from pandas.core.api import (
+  File "C:\Users\wassi\anaconda3\Lib\site-packages\pandas\core\api.py", line 1, in <module>
+    from pandas._libs import (
+  File "C:\Users\wassi\anaconda3\Lib\site-packages\pandas\_libs\__init__.py", line 17, in <module>
+    import pandas._libs.pandas_datetime  # noqa: F401 # isort: skip # type: ignore[reportUnusedImport]
+Traceback (most recent call last):
+  File "C:\Users\wassi\anaconda3\Lib\site-packages\numpy\core\_multiarray_umath.py", line 44, in __getattr__
+    raise ImportError(msg)
+ImportError: 
+A module that was compiled using NumPy 1.x cannot be run in
+NumPy 2.2.6 as it may crash. To support both 1.x and 2.x
+versions of NumPy, modules must be compiled with NumPy 2.0.
+Some module may need to rebuild instead e.g. with 'pybind11>=2.12'.
+
+If you are a user of the module, the easiest solution will be to
+downgrade to 'numpy<2' or try to upgrade the affected module.
+We expect that some modules will need time to support NumPy 2.
+
+
+2026-11-01 18:00:35,950 INFO yfinance not installed - skipping USD/EGP (pip install yfinance to enable).
+2026-11-01 18:00:35,957 INFO SPOT: EGX30  2026-11-01 close=48744.01
+2026-11-01 18:00:35,958 INFO SPOT: COMI   2026-10-29 close=120.47
+2026-11-01 18:00:35,958 INFO SPOT: TMGH   2026-10-29 close=80.4
+2026-11-01 18:00:35,958 INFO SPOT/FX dataset: 8 rows.
+2026-11-01 18:00:36,641 INFO Excel updated: C:\Users\wassi\Documents\EGX_Derivatives_Logger\EGX_Derivatives_Daily_Log.xlsx
+^C2026-11-02 16:59:04,386 WARNING Chrome attempt 1 failed for https://www.egx.com.eg/en/Derivatives.aspx: Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.egx.com.eg/en/Derivatives.aspx
+2026-11-02 16:59:04,434 WARNING Chrome attempt 2 failed for https://www.egx.com.eg/en/Derivatives.aspx: Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.egx.com.eg/en/Derivatives.aspx
+2026-11-02 16:59:04,436 WARNING Real-Chrome fetch failed (Chrome could not load the real page: https://www.egx.com.eg/en/Derivatives.aspx). Trying a plain request...
+2026-11-02 16:59:04,461 WARNING Plain request failed for https://www.egx.com.eg/en/Derivatives.aspx (HTTPSConnectionPool(host='www.egx.com.eg', port=443): Max retries exceeded with url: /en/Derivatives.aspx (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x00000199A344E900>: Failed to resolve 'www.egx.com.eg' ([Errno 11001] getaddrinfo failed)"))). Trying a headless browser...
+2026-11-02 16:59:04,507 ERROR FAILED: It looks like you are using Playwright Sync API inside the asyncio loop.
+Please use the Async API instead.
+Traceback (most recent call last):
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 578, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 510, in main
+    run_capture(args, out)
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 545, in run_capture
+    html = fetch(DERIV_URL, GRID_ID)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 200, in fetch
+    return fetch_with_playwright(url, must_contain)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 120, in fetch_with_playwright
+    with sync_playwright() as p:
+  File "C:\Users\wassi\anaconda3\Lib\site-packages\playwright\sync_api\_context_manager.py", line 46, in __enter__
+    raise Error(
+playwright._impl._errors.Error: It looks like you are using Playwright Sync API inside the asyncio loop.
+Please use the Async API instead.
+2026-11-02 18:00:18,202 INFO FUTURES: logged 6 contracts for 2026-11-02 (end_of_day). Dataset: 24 rows.
+2026-11-02 18:00:18,204 INFO   EGX30FDEC26    settle=50206.0    vol=6.0   trades=2.0 
+2026-11-02 18:00:18,204 INFO   EGX30FMAR27    settle=52411.0    vol=6.0   trades=2.0 
+2026-11-02 18:00:18,204 INFO   COMIFDEC26     settle=125.27     vol=24.0  trades=2.0 
+2026-11-02 18:00:18,204 INFO   TMGHFDEC26     settle=81.53      vol=38.0  trades=2.0 
+2026-11-02 18:00:18,204 INFO   COMIFMAR27     settle=132.26     vol=24.0  trades=2.0 
+2026-11-02 18:00:18,205 INFO   TMGHFMAR27     settle=86.08      vol=36.0  trades=2.0 
+
+A module that was compiled using NumPy 1.x cannot be run in
+NumPy 2.2.6 as it may crash. To support both 1.x and 2.x
+versions of NumPy, modules must be compiled with NumPy 2.0.
+Some module may need to rebuild instead e.g. with 'pybind11>=2.12'.
+
+If you are a user of the module, the easiest solution will be to
+downgrade to 'numpy<2' or try to upgrade the affected module.
+We expect that some modules will need time to support NumPy 2.
+
+Traceback (most recent call last):  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 578, in <module>
+    sys.exit(main())
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 510, in main
+    run_capture(args, out)
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 568, in run_capture
+    spot = fetch_spot(out, capture_time, stamp) + fetch_fx(capture_time)
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 404, in fetch_fx
+    import yfinance as yf
+  File "C:\Users\wassi\anaconda3\Lib\site-packages\yfinance\__init__.py", line 23, in <module>
+    from .search import Search
+  File "C:\Users\wassi\anaconda3\Lib\site-packages\yfinance\search.py", line 24, in <module>
+    from . import utils
+  File "C:\Users\wassi\anaconda3\Lib\site-packages\yfinance\utils.py", line 37, in <module>
+    import pandas as _pd
+  File "C:\Users\wassi\anaconda3\Lib\site-packages\pandas\__init__.py", line 49, in <module>
+    from pandas.core.api import (
+  File "C:\Users\wassi\anaconda3\Lib\site-packages\pandas\core\api.py", line 1, in <module>
+    from pandas._libs import (
+  File "C:\Users\wassi\anaconda3\Lib\site-packages\pandas\_libs\__init__.py", line 17, in <module>
+    import pandas._libs.pandas_datetime  # noqa: F401 # isort: skip # type: ignore[reportUnusedImport]
+Traceback (most recent call last):
+  File "C:\Users\wassi\anaconda3\Lib\site-packages\numpy\core\_multiarray_umath.py", line 44, in __getattr__
+    raise ImportError(msg)
+ImportError: 
+A module that was compiled using NumPy 1.x cannot be run in
+NumPy 2.2.6 as it may crash. To support both 1.x and 2.x
+versions of NumPy, modules must be compiled with NumPy 2.0.
+Some module may need to rebuild instead e.g. with 'pybind11>=2.12'.
+
+If you are a user of the module, the easiest solution will be to
+downgrade to 'numpy<2' or try to upgrade the affected module.
+We expect that some modules will need time to support NumPy 2.
+
+
+2026-11-02 18:00:31,433 INFO yfinance not installed - skipping USD/EGP (pip install yfinance to enable).
+2026-11-02 18:00:31,450 INFO SPOT: EGX30  2026-11-02 close=48403.14
+2026-11-02 18:00:31,450 INFO SPOT: COMI   2026-11-01 close=118.0
+2026-11-02 18:00:31,451 INFO SPOT: TMGH   2026-11-01 close=79.5
+2026-11-02 18:00:31,451 INFO SPOT/FX dataset: 11 rows.
+2026-11-02 18:00:32,232 INFO Excel updated: C:\Users\wassi\Documents\EGX_Derivatives_Logger\EGX_Derivatives_Daily_Log.xlsx
+2026-11-03 12:28:25,846 WARNING Chrome attempt 1 failed for https://www.egx.com.eg/en/Derivatives.aspx: Page.wait_for_selector: Timeout 90000ms exceeded.
+2026-11-03 12:28:29,661 INFO FUTURES: logged 6 contracts for 2026-11-03 (intraday). Dataset: 30 rows.
+2026-11-03 12:28:29,661 INFO   EGX30FDEC26    settle=None       vol=0.0   trades=0.0 NO_TRADES;INTRADAY
+2026-11-03 12:28:29,662 INFO   EGX30FMAR27    settle=None       vol=0.0   trades=0.0 NO_TRADES;INTRADAY
+2026-11-03 12:28:29,662 INFO   COMIFDEC26     settle=None       vol=0.0   trades=0.0 NO_TRADES;INTRADAY
+2026-11-03 12:28:29,662 INFO   TMGHFDEC26     settle=None       vol=0.0   trades=0.0 NO_TRADES;INTRADAY
+2026-11-03 12:28:29,662 INFO   COMIFMAR27     settle=None       vol=0.0   trades=0.0 NO_TRADES;INTRADAY
+2026-11-03 12:28:29,662 INFO   TMGHFMAR27     settle=None       vol=0.0   trades=0.0 NO_TRADES;INTRADAY
+
+A module that was compiled using NumPy 1.x cannot be run in
+NumPy 2.2.6 as it may crash. To support both 1.x and 2.x
+versions of NumPy, modules must be compiled with NumPy 2.0.
+Some module may need to rebuild instead e.g. with 'pybind11>=2.12'.
+
+If you are a user of the module, the easiest solution will be to
+downgrade to 'numpy<2' or try to upgrade the affected module.
+We expect that some modules will need time to support NumPy 2.
+
+Traceback (most recent call last):  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 578, in <module>
+    sys.exit(main())
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 510, in main
+    run_capture(args, out)
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 568, in run_capture
+    spot = fetch_spot(out, capture_time, stamp) + fetch_fx(capture_time)
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 404, in fetch_fx
+    import yfinance as yf
+  File "C:\Users\wassi\anaconda3\Lib\site-packages\yfinance\__init__.py", line 23, in <module>
+    from .search import Search
+  File "C:\Users\wassi\anaconda3\Lib\site-packages\yfinance\search.py", line 24, in <module>
+    from . import utils
+  File "C:\Users\wassi\anaconda3\Lib\site-packages\yfinance\utils.py", line 37, in <module>
+    import pandas as _pd
+  File "C:\Users\wassi\anaconda3\Lib\site-packages\pandas\__init__.py", line 49, in <module>
+    from pandas.core.api import (
+  File "C:\Users\wassi\anaconda3\Lib\site-packages\pandas\core\api.py", line 1, in <module>
+    from pandas._libs import (
+  File "C:\Users\wassi\anaconda3\Lib\site-packages\pandas\_libs\__init__.py", line 17, in <module>
+    import pandas._libs.pandas_datetime  # noqa: F401 # isort: skip # type: ignore[reportUnusedImport]
+Traceback (most recent call last):
+  File "C:\Users\wassi\anaconda3\Lib\site-packages\numpy\core\_multiarray_umath.py", line 44, in __getattr__
+    raise ImportError(msg)
+ImportError: 
+A module that was compiled using NumPy 1.x cannot be run in
+NumPy 2.2.6 as it may crash. To support both 1.x and 2.x
+versions of NumPy, modules must be compiled with NumPy 2.0.
+Some module may need to rebuild instead e.g. with 'pybind11>=2.12'.
+
+If you are a user of the module, the easiest solution will be to
+downgrade to 'numpy<2' or try to upgrade the affected module.
+We expect that some modules will need time to support NumPy 2.
+
+
+2026-11-03 12:28:40,460 INFO yfinance not installed - skipping USD/EGP (pip install yfinance to enable).
+2026-11-03 12:28:40,474 INFO SPOT: EGX30  2026-11-03 close=48637.87
+2026-11-03 12:28:40,474 INFO SPOT: COMI   2026-11-02 close=121.4
+2026-11-03 12:28:40,475 INFO SPOT: TMGH   2026-11-02 close=78.0
+2026-11-03 12:28:40,475 INFO SPOT/FX dataset: 14 rows.
+2026-11-03 12:28:40,885 INFO Excel updated: C:\Users\wassi\Documents\EGX_Derivatives_Logger\EGX_Derivatives_Daily_Log.xlsx
+2026-11-03 16:00:21,407 INFO FUTURES: logged 6 contracts for 2026-11-03 (end_of_day). Dataset: 30 rows.
+2026-11-03 16:00:21,409 INFO   EGX30FDEC26    settle=50558.33   vol=0.0   trades=0.0 NO_TRADES
+2026-11-03 16:00:21,409 INFO   EGX30FMAR27    settle=53429.86   vol=0.0   trades=0.0 NO_TRADES
+2026-11-03 16:00:21,409 INFO   COMIFDEC26     settle=127.22     vol=0.0   trades=0.0 NO_TRADES
+2026-11-03 16:00:21,411 INFO   TMGHFDEC26     settle=82.22      vol=0.0   trades=0.0 NO_TRADES
+2026-11-03 16:00:21,411 INFO   COMIFMAR27     settle=135.53     vol=0.0   trades=0.0 NO_TRADES
+2026-11-03 16:00:21,411 INFO   TMGHFMAR27     settle=87.59      vol=0.0   trades=0.0 NO_TRADES
+
+A module that was compiled using NumPy 1.x cannot be run in
+NumPy 2.2.6 as it may crash. To support both 1.x and 2.x
+versions of NumPy, modules must be compiled with NumPy 2.0.
+Some module may need to rebuild instead e.g. with 'pybind11>=2.12'.
+
+If you are a user of the module, the easiest solution will be to
+downgrade to 'numpy<2' or try to upgrade the affected module.
+We expect that some modules will need time to support NumPy 2.
+
+Traceback (most recent call last):  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 578, in <module>
+    sys.exit(main())
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 510, in main
+    run_capture(args, out)
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 568, in run_capture
+    spot = fetch_spot(out, capture_time, stamp) + fetch_fx(capture_time)
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 404, in fetch_fx
+    import yfinance as yf
+  File "C:\Users\wassi\anaconda3\Lib\site-packages\yfinance\__init__.py", line 23, in <module>
+    from .search import Search
+  File "C:\Users\wassi\anaconda3\Lib\site-packages\yfinance\search.py", line 24, in <module>
+    from . import utils
+  File "C:\Users\wassi\anaconda3\Lib\site-packages\yfinance\utils.py", line 37, in <module>
+    import pandas as _pd
+  File "C:\Users\wassi\anaconda3\Lib\site-packages\pandas\__init__.py", line 49, in <module>
+    from pandas.core.api import (
+  File "C:\Users\wassi\anaconda3\Lib\site-packages\pandas\core\api.py", line 1, in <module>
+    from pandas._libs import (
+  File "C:\Users\wassi\anaconda3\Lib\site-packages\pandas\_libs\__init__.py", line 17, in <module>
+    import pandas._libs.pandas_datetime  # noqa: F401 # isort: skip # type: ignore[reportUnusedImport]
+Traceback (most recent call last):
+  File "C:\Users\wassi\anaconda3\Lib\site-packages\numpy\core\_multiarray_umath.py", line 44, in __getattr__
+    raise ImportError(msg)
+ImportError: 
+A module that was compiled using NumPy 1.x cannot be run in
+NumPy 2.2.6 as it may crash. To support both 1.x and 2.x
+versions of NumPy, modules must be compiled with NumPy 2.0.
+Some module may need to rebuild instead e.g. with 'pybind11>=2.12'.
+
+If you are a user of the module, the easiest solution will be to
+downgrade to 'numpy<2' or try to upgrade the affected module.
+We expect that some modules will need time to support NumPy 2.
+
+
+2026-11-03 16:00:32,717 INFO yfinance not installed - skipping USD/EGP (pip install yfinance to enable).
+2026-11-03 16:00:32,725 INFO SPOT: EGX30  2026-11-03 close=49255.66
+2026-11-03 16:00:32,725 INFO SPOT: COMI   2026-11-02 close=121.4
+2026-11-03 16:00:32,726 INFO SPOT: TMGH   2026-11-02 close=78.0
+2026-11-03 16:00:32,726 INFO SPOT/FX dataset: 14 rows.
+2026-11-03 16:00:33,616 INFO Excel updated: C:\Users\wassi\Documents\EGX_Derivatives_Logger\EGX_Derivatives_Daily_Log.xlsx
+2026-11-03 18:29:39,843 INFO FUTURES: logged 6 contracts for 2026-11-03 (end_of_day). Dataset: 30 rows.
+2026-11-03 18:29:39,844 INFO   EGX30FDEC26    settle=50558.33   vol=0.0   trades=0.0 NO_TRADES
+2026-11-03 18:29:39,844 INFO   EGX30FMAR27    settle=53429.86   vol=0.0   trades=0.0 NO_TRADES
+2026-11-03 18:29:39,844 INFO   COMIFDEC26     settle=127.22     vol=0.0   trades=0.0 NO_TRADES
+2026-11-03 18:29:39,844 INFO   TMGHFDEC26     settle=82.22      vol=0.0   trades=0.0 NO_TRADES
+2026-11-03 18:29:39,844 INFO   COMIFMAR27     settle=135.53     vol=0.0   trades=0.0 NO_TRADES
+2026-11-03 18:29:39,845 INFO   TMGHFMAR27     settle=87.59      vol=0.0   trades=0.0 NO_TRADES
+
+A module that was compiled using NumPy 1.x cannot be run in
+NumPy 2.2.6 as it may crash. To support both 1.x and 2.x
+versions of NumPy, modules must be compiled with NumPy 2.0.
+Some module may need to rebuild instead e.g. with 'pybind11>=2.12'.
+
+If you are a user of the module, the easiest solution will be to
+downgrade to 'numpy<2' or try to upgrade the affected module.
+We expect that some modules will need time to support NumPy 2.
+
+Traceback (most recent call last):  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 578, in <module>
+    sys.exit(main())
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 510, in main
+    run_capture(args, out)
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 568, in run_capture
+    spot = fetch_spot(out, capture_time, stamp) + fetch_fx(capture_time)
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 404, in fetch_fx
+    import yfinance as yf
+  File "C:\Users\wassi\anaconda3\Lib\site-packages\yfinance\__init__.py", line 23, in <module>
+    from .search import Search
+  File "C:\Users\wassi\anaconda3\Lib\site-packages\yfinance\search.py", line 24, in <module>
+    from . import utils
+  File "C:\Users\wassi\anaconda3\Lib\site-packages\yfinance\utils.py", line 37, in <module>
+    import pandas as _pd
+  File "C:\Users\wassi\anaconda3\Lib\site-packages\pandas\__init__.py", line 49, in <module>
+    from pandas.core.api import (
+  File "C:\Users\wassi\anaconda3\Lib\site-packages\pandas\core\api.py", line 1, in <module>
+    from pandas._libs import (
+  File "C:\Users\wassi\anaconda3\Lib\site-packages\pandas\_libs\__init__.py", line 17, in <module>
+    import pandas._libs.pandas_datetime  # noqa: F401 # isort: skip # type: ignore[reportUnusedImport]
+Traceback (most recent call last):
+  File "C:\Users\wassi\anaconda3\Lib\site-packages\numpy\core\_multiarray_umath.py", line 44, in __getattr__
+    raise ImportError(msg)
+ImportError: 
+A module that was compiled using NumPy 1.x cannot be run in
+NumPy 2.2.6 as it may crash. To support both 1.x and 2.x
+versions of NumPy, modules must be compiled with NumPy 2.0.
+Some module may need to rebuild instead e.g. with 'pybind11>=2.12'.
+
+If you are a user of the module, the easiest solution will be to
+downgrade to 'numpy<2' or try to upgrade the affected module.
+We expect that some modules will need time to support NumPy 2.
+
+
+2026-11-03 18:29:49,594 INFO yfinance not installed - skipping USD/EGP (pip install yfinance to enable).
+2026-11-03 18:29:49,602 INFO SPOT: EGX30  2026-11-03 close=49255.66
+2026-11-03 18:29:49,602 INFO SPOT: COMI   2026-11-02 close=121.4
+2026-11-03 18:29:49,602 INFO SPOT: TMGH   2026-11-02 close=78.0
+2026-11-03 18:29:49,602 INFO SPOT/FX dataset: 14 rows.
+2026-11-03 18:29:49,836 INFO Excel updated: C:\Users\wassi\Documents\EGX_Derivatives_Logger\EGX_Derivatives_Daily_Log.xlsx
+2026-11-03 21:05:14,644 WARNING Chrome attempt 1 failed for https://www.egx.com.eg/en/Derivatives.aspx: Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.egx.com.eg/en/Derivatives.aspx
+2026-11-03 21:05:14,696 WARNING Chrome attempt 2 failed for https://www.egx.com.eg/en/Derivatives.aspx: Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.egx.com.eg/en/Derivatives.aspx
+2026-11-03 21:05:14,696 WARNING Real-Chrome fetch failed (Chrome could not load the real page: https://www.egx.com.eg/en/Derivatives.aspx). Trying a plain request...
+2026-11-03 21:05:14,720 WARNING Plain request failed for https://www.egx.com.eg/en/Derivatives.aspx (HTTPSConnectionPool(host='www.egx.com.eg', port=443): Max retries exceeded with url: /en/Derivatives.aspx (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x00000279D2DCFE90>: Failed to resolve 'www.egx.com.eg' ([Errno 11001] getaddrinfo failed)"))). Trying a headless browser...
+2026-11-03 21:05:14,762 ERROR FAILED: It looks like you are using Playwright Sync API inside the asyncio loop.
+Please use the Async API instead.
+Traceback (most recent call last):
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 578, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 510, in main
+    run_capture(args, out)
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 545, in run_capture
+    html = fetch(DERIV_URL, GRID_ID)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 200, in fetch
+    return fetch_with_playwright(url, must_contain)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 120, in fetch_with_playwright
+    with sync_playwright() as p:
+  File "C:\Users\wassi\anaconda3\Lib\site-packages\playwright\sync_api\_context_manager.py", line 46, in __enter__
+    raise Error(
+playwright._impl._errors.Error: It looks like you are using Playwright Sync API inside the asyncio loop.
+Please use the Async API instead.
+2026-11-04 16:03:15,438 WARNING Chrome attempt 1 failed for https://www.egx.com.eg/en/Derivatives.aspx: Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.egx.com.eg/en/Derivatives.aspx
+2026-11-04 16:03:15,482 WARNING Chrome attempt 2 failed for https://www.egx.com.eg/en/Derivatives.aspx: Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.egx.com.eg/en/Derivatives.aspx
+2026-11-04 16:03:15,482 WARNING Real-Chrome fetch failed (Chrome could not load the real page: https://www.egx.com.eg/en/Derivatives.aspx). Trying a plain request...
+2026-11-04 16:03:15,499 WARNING Plain request failed for https://www.egx.com.eg/en/Derivatives.aspx (HTTPSConnectionPool(host='www.egx.com.eg', port=443): Max retries exceeded with url: /en/Derivatives.aspx (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000002047751AF30>: Failed to resolve 'www.egx.com.eg' ([Errno 11001] getaddrinfo failed)"))). Trying a headless browser...
+2026-11-04 16:03:15,535 ERROR FAILED: It looks like you are using Playwright Sync API inside the asyncio loop.
+Please use the Async API instead.
+Traceback (most recent call last):
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 578, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 510, in main
+    run_capture(args, out)
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 545, in run_capture
+    html = fetch(DERIV_URL, GRID_ID)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 200, in fetch
+    return fetch_with_playwright(url, must_contain)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 120, in fetch_with_playwright
+    with sync_playwright() as p:
+  File "C:\Users\wassi\anaconda3\Lib\site-packages\playwright\sync_api\_context_manager.py", line 46, in __enter__
+    raise Error(
+playwright._impl._errors.Error: It looks like you are using Playwright Sync API inside the asyncio loop.
+Please use the Async API instead.
+2026-11-04 18:24:00,601 WARNING Chrome attempt 1 failed for https://www.egx.com.eg/en/Derivatives.aspx: Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.egx.com.eg/en/Derivatives.aspx
+2026-11-04 18:24:00,683 WARNING Chrome attempt 2 failed for https://www.egx.com.eg/en/Derivatives.aspx: Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.egx.com.eg/en/Derivatives.aspx
+2026-11-04 18:24:00,683 WARNING Real-Chrome fetch failed (Chrome could not load the real page: https://www.egx.com.eg/en/Derivatives.aspx). Trying a plain request...
+2026-11-04 18:24:00,722 WARNING Plain request failed for https://www.egx.com.eg/en/Derivatives.aspx (HTTPSConnectionPool(host='www.egx.com.eg', port=443): Max retries exceeded with url: /en/Derivatives.aspx (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000002347F574080>: Failed to resolve 'www.egx.com.eg' ([Errno 11001] getaddrinfo failed)"))). Trying a headless browser...
+2026-11-04 18:24:00,822 ERROR FAILED: It looks like you are using Playwright Sync API inside the asyncio loop.
+Please use the Async API instead.
+Traceback (most recent call last):
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 578, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 510, in main
+    run_capture(args, out)
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 545, in run_capture
+    html = fetch(DERIV_URL, GRID_ID)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 200, in fetch
+    return fetch_with_playwright(url, must_contain)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 120, in fetch_with_playwright
+    with sync_playwright() as p:
+  File "C:\Users\wassi\anaconda3\Lib\site-packages\playwright\sync_api\_context_manager.py", line 46, in __enter__
+    raise Error(
+playwright._impl._errors.Error: It looks like you are using Playwright Sync API inside the asyncio loop.
+Please use the Async API instead.
+2026-11-04 22:56:56,319 WARNING Chrome attempt 1 failed for https://www.egx.com.eg/en/Derivatives.aspx: Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.egx.com.eg/en/Derivatives.aspx
+2026-11-04 22:56:56,378 WARNING Chrome attempt 2 failed for https://www.egx.com.eg/en/Derivatives.aspx: Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.egx.com.eg/en/Derivatives.aspx
+2026-11-04 22:56:56,378 WARNING Real-Chrome fetch failed (Chrome could not load the real page: https://www.egx.com.eg/en/Derivatives.aspx). Trying a plain request...
+2026-11-04 22:56:56,409 WARNING Plain request failed for https://www.egx.com.eg/en/Derivatives.aspx (HTTPSConnectionPool(host='www.egx.com.eg', port=443): Max retries exceeded with url: /en/Derivatives.aspx (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x0000016A35829D60>: Failed to resolve 'www.egx.com.eg' ([Errno 11001] getaddrinfo failed)"))). Trying a headless browser...
+2026-11-04 22:56:56,445 ERROR FAILED: It looks like you are using Playwright Sync API inside the asyncio loop.
+Please use the Async API instead.
+Traceback (most recent call last):
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 578, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 510, in main
+    run_capture(args, out)
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 545, in run_capture
+    html = fetch(DERIV_URL, GRID_ID)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 200, in fetch
+    return fetch_with_playwright(url, must_contain)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 120, in fetch_with_playwright
+    with sync_playwright() as p:
+  File "C:\Users\wassi\anaconda3\Lib\site-packages\playwright\sync_api\_context_manager.py", line 46, in __enter__
+    raise Error(
+playwright._impl._errors.Error: It looks like you are using Playwright Sync API inside the asyncio loop.
+Please use the Async API instead.
+2026-11-05 16:15:53,100 INFO FUTURES: logged 6 contracts for 2026-11-05 (end_of_day). Dataset: 36 rows.
+2026-11-05 16:15:53,101 INFO   EGX30FDEC26    settle=52506.0    vol=6.0   trades=2.0 
+2026-11-05 16:15:53,101 INFO   EGX30FMAR27    settle=54816.0    vol=6.0   trades=2.0 
+2026-11-05 16:15:53,101 INFO   COMIFDEC26     settle=131.8      vol=24.0  trades=2.0 
+2026-11-05 16:15:53,101 INFO   TMGHFDEC26     settle=86.06      vol=36.0  trades=2.0 
+2026-11-05 16:15:53,102 INFO   COMIFMAR27     settle=139.17     vol=22.0  trades=2.0 
+2026-11-05 16:15:53,102 INFO   TMGHFMAR27     settle=90.87      vol=34.0  trades=2.0 
+
+A module that was compiled using NumPy 1.x cannot be run in
+NumPy 2.2.6 as it may crash. To support both 1.x and 2.x
+versions of NumPy, modules must be compiled with NumPy 2.0.
+Some module may need to rebuild instead e.g. with 'pybind11>=2.12'.
+
+If you are a user of the module, the easiest solution will be to
+downgrade to 'numpy<2' or try to upgrade the affected module.
+We expect that some modules will need time to support NumPy 2.
+
+Traceback (most recent call last):  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 578, in <module>
+    sys.exit(main())
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 510, in main
+    run_capture(args, out)
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 568, in run_capture
+    spot = fetch_spot(out, capture_time, stamp) + fetch_fx(capture_time)
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 404, in fetch_fx
+    import yfinance as yf
+  File "C:\Users\wassi\anaconda3\Lib\site-packages\yfinance\__init__.py", line 23, in <module>
+    from .search import Search
+  File "C:\Users\wassi\anaconda3\Lib\site-packages\yfinance\search.py", line 24, in <module>
+    from . import utils
+  File "C:\Users\wassi\anaconda3\Lib\site-packages\yfinance\utils.py", line 37, in <module>
+    import pandas as _pd
+  File "C:\Users\wassi\anaconda3\Lib\site-packages\pandas\__init__.py", line 49, in <module>
+    from pandas.core.api import (
+  File "C:\Users\wassi\anaconda3\Lib\site-packages\pandas\core\api.py", line 1, in <module>
+    from pandas._libs import (
+  File "C:\Users\wassi\anaconda3\Lib\site-packages\pandas\_libs\__init__.py", line 17, in <module>
+    import pandas._libs.pandas_datetime  # noqa: F401 # isort: skip # type: ignore[reportUnusedImport]
+Traceback (most recent call last):
+  File "C:\Users\wassi\anaconda3\Lib\site-packages\numpy\core\_multiarray_umath.py", line 44, in __getattr__
+    raise ImportError(msg)
+ImportError: 
+A module that was compiled using NumPy 1.x cannot be run in
+NumPy 2.2.6 as it may crash. To support both 1.x and 2.x
+versions of NumPy, modules must be compiled with NumPy 2.0.
+Some module may need to rebuild instead e.g. with 'pybind11>=2.12'.
+
+If you are a user of the module, the easiest solution will be to
+downgrade to 'numpy<2' or try to upgrade the affected module.
+We expect that some modules will need time to support NumPy 2.
+
+
+2026-11-05 16:16:03,522 INFO yfinance not installed - skipping USD/EGP (pip install yfinance to enable).
+2026-11-05 16:16:03,528 INFO SPOT: EGX30  2026-11-05 close=51152.73
+2026-11-05 16:16:03,528 INFO SPOT: COMI   2026-11-04 close=126.51
+2026-11-05 16:16:03,528 INFO SPOT: TMGH   2026-11-04 close=81.08
+2026-11-05 16:16:03,528 INFO SPOT/FX dataset: 17 rows.
+2026-11-05 16:16:03,964 INFO Excel updated: C:\Users\wassi\Documents\EGX_Derivatives_Logger\EGX_Derivatives_Daily_Log.xlsx
+2026-11-05 18:00:30,355 WARNING Real-Chrome fetch failed (Connection.init: Connection closed while reading from the driver). Trying a plain request...
+2026-11-05 18:00:45,769 WARNING Plain request failed for https://www.egx.com.eg/en/Derivatives.aspx (Page fetched but expected content not found: https://www.egx.com.eg/en/Derivatives.aspx). Trying a headless browser...
+2026-11-05 18:02:25,970 ERROR FAILED: Page.wait_for_selector: Timeout 90000ms exceeded.
+Call log:
+  - waiting for locator("#ctl00_C_MarketDerivativesControl_GridView1") to be visible
+Traceback (most recent call last):
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 578, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 510, in main
+    run_capture(args, out)
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 545, in run_capture
+    html = fetch(DERIV_URL, GRID_ID)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 200, in fetch
+    return fetch_with_playwright(url, must_contain)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 124, in fetch_with_playwright
+    page.wait_for_selector(f"#{must_contain}", timeout=90_000)
+  File "C:\Users\wassi\anaconda3\Lib\site-packages\playwright\sync_api\_generated.py", line 21370, in wait_for_selector
+    self._sync(
+  File "C:\Users\wassi\anaconda3\Lib\site-packages\playwright\_impl\_sync_base.py", line 111, in _sync
+    return task.result()
+           ^^^^^^^^^^^^^
+  File "C:\Users\wassi\anaconda3\Lib\site-packages\playwright\_impl\_page.py", line 431, in wait_for_selector
+    return await self._main_frame.wait_for_selector(**locals_to_params(locals()))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wassi\anaconda3\Lib\site-packages\playwright\_impl\_frame.py", line 395, in wait_for_selector
+    await self._channel.send(
+  File "C:\Users\wassi\anaconda3\Lib\site-packages\playwright\_impl\_connection.py", line 78, in send
+    return await self._connection.wrap_api_call(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wassi\anaconda3\Lib\site-packages\playwright\_impl\_connection.py", line 636, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.TimeoutError: Page.wait_for_selector: Timeout 90000ms exceeded.
+Call log:
+  - waiting for locator("#ctl00_C_MarketDerivativesControl_GridView1") to be visible
+
+2026-11-05 21:00:14,548 ERROR FAILED: [WinError 5] Access is denied: 'C:\\Users\\wassi\\Documents\\EGX_Derivatives_Logger\\egx_derivatives_log.tmp' -> 'C:\\Users\\wassi\\Documents\\EGX_Derivatives_Logger\\egx_derivatives_log.csv'
+Traceback (most recent call last):
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 578, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 510, in main
+    run_capture(args, out)
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 558, in run_capture
+    write_csv(csv_path, all_rows, FIELDS)
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 463, in write_csv
+    tmp.replace(path)
+  File "C:\Users\wassi\anaconda3\Lib\pathlib.py", line 1376, in replace
+    os.replace(self, target)
+PermissionError: [WinError 5] Access is denied: 'C:\\Users\\wassi\\Documents\\EGX_Derivatives_Logger\\egx_derivatives_log.tmp' -> 'C:\\Users\\wassi\\Documents\\EGX_Derivatives_Logger\\egx_derivatives_log.csv'
+2026-11-08 16:05:39,029 WARNING Chrome attempt 1 failed for https://www.egx.com.eg/en/Derivatives.aspx: Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.egx.com.eg/en/Derivatives.aspx
+2026-11-08 16:05:39,087 WARNING Chrome attempt 2 failed for https://www.egx.com.eg/en/Derivatives.aspx: Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.egx.com.eg/en/Derivatives.aspx
+2026-11-08 16:05:39,088 WARNING Real-Chrome fetch failed (Chrome could not load the real page: https://www.egx.com.eg/en/Derivatives.aspx). Trying a plain request...
+2026-11-08 16:05:39,112 WARNING Plain request failed for https://www.egx.com.eg/en/Derivatives.aspx (HTTPSConnectionPool(host='www.egx.com.eg', port=443): Max retries exceeded with url: /en/Derivatives.aspx (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000002977F333200>: Failed to resolve 'www.egx.com.eg' ([Errno 11001] getaddrinfo failed)"))). Trying a headless browser...
+2026-11-08 16:05:39,164 ERROR FAILED: It looks like you are using Playwright Sync API inside the asyncio loop.
+Please use the Async API instead.
+Traceback (most recent call last):
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 578, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 510, in main
+    run_capture(args, out)
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 545, in run_capture
+    html = fetch(DERIV_URL, GRID_ID)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 200, in fetch
+    return fetch_with_playwright(url, must_contain)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 120, in fetch_with_playwright
+    with sync_playwright() as p:
+  File "C:\Users\wassi\anaconda3\Lib\site-packages\playwright\sync_api\_context_manager.py", line 46, in __enter__
+    raise Error(
+playwright._impl._errors.Error: It looks like you are using Playwright Sync API inside the asyncio loop.
+Please use the Async API instead.
+2026-11-08 18:00:18,087 INFO FUTURES: logged 6 contracts for 2026-11-08 (end_of_day). Dataset: 42 rows.
+2026-11-08 18:00:18,103 INFO   EGX30FDEC26    settle=51695.0    vol=6.0   trades=2.0 
+2026-11-08 18:00:18,103 INFO   EGX30FMAR27    settle=53973.0    vol=6.0   trades=2.0 
+2026-11-08 18:00:18,103 INFO   COMIFDEC26     settle=130.45     vol=24.0  trades=2.0 
+2026-11-08 18:00:18,104 INFO   TMGHFDEC26     settle=84.77      vol=36.0  trades=2.0 
+2026-11-08 18:00:18,104 INFO   COMIFMAR27     settle=137.75     vol=22.0  trades=2.0 
+2026-11-08 18:00:18,104 INFO   TMGHFMAR27     settle=89.51      vol=34.0  trades=2.0 
+2026-11-08 18:00:29,264 INFO NumExpr defaulting to 16 threads.
+2026-11-08 18:00:33,643 INFO SPOT: EGX30  2026-11-08 close=50812.07
+2026-11-08 18:00:33,643 INFO SPOT: COMI   2026-11-05 close=128.0
+2026-11-08 18:00:33,644 INFO SPOT: TMGH   2026-11-05 close=83.25
+2026-11-08 18:00:33,644 INFO SPOT/FX dataset: 44 rows.
+2026-11-08 18:00:34,331 INFO Excel updated: C:\Users\wassi\Documents\EGX_Derivatives_Logger\EGX_Derivatives_Daily_Log.xlsx
+2026-11-08 21:16:03,887 INFO FUTURES: logged 6 contracts for 2026-11-08 (end_of_day). Dataset: 42 rows.
+2026-11-08 21:16:03,889 INFO   EGX30FDEC26    settle=51695.0    vol=6.0   trades=2.0 
+2026-11-08 21:16:03,889 INFO   EGX30FMAR27    settle=53973.0    vol=6.0   trades=2.0 
+2026-11-08 21:16:03,889 INFO   COMIFDEC26     settle=130.45     vol=24.0  trades=2.0 
+2026-11-08 21:16:03,889 INFO   TMGHFDEC26     settle=84.77      vol=36.0  trades=2.0 
+2026-11-08 21:16:03,891 INFO   COMIFMAR27     settle=137.75     vol=22.0  trades=2.0 
+2026-11-08 21:16:03,891 INFO   TMGHFMAR27     settle=89.51      vol=34.0  trades=2.0 
+2026-11-08 21:16:17,429 INFO NumExpr defaulting to 16 threads.
+2026-11-08 21:16:21,986 INFO SPOT: EGX30  2026-11-08 close=50812.07
+2026-11-08 21:16:21,986 INFO SPOT: COMI   2026-11-05 close=128.0
+2026-11-08 21:16:21,986 INFO SPOT: TMGH   2026-11-05 close=83.25
+2026-11-08 21:16:21,986 INFO SPOT/FX dataset: 44 rows.
+2026-11-08 21:16:22,890 INFO Excel updated: C:\Users\wassi\Documents\EGX_Derivatives_Logger\EGX_Derivatives_Daily_Log.xlsx
+2026-11-09 16:00:21,694 INFO FUTURES: logged 6 contracts for 2026-11-09 (end_of_day). Dataset: 48 rows.
+2026-11-09 16:00:21,696 INFO   EGX30FDEC26    settle=51941.0    vol=6.0   trades=2.0 
+2026-11-09 16:00:21,696 INFO   EGX30FMAR27    settle=54230.0    vol=6.0   trades=2.0 
+2026-11-09 16:00:21,696 INFO   COMIFDEC26     settle=130.98     vol=24.0  trades=2.0 
+2026-11-09 16:00:21,698 INFO   TMGHFDEC26     settle=84.73      vol=36.0  trades=2.0 
+2026-11-09 16:00:21,698 INFO   COMIFMAR27     settle=138.32     vol=22.0  trades=2.0 
+2026-11-09 16:00:21,698 INFO   TMGHFMAR27     settle=89.47      vol=34.0  trades=2.0 
+2026-11-09 16:00:34,326 INFO NumExpr defaulting to 16 threads.
+2026-11-09 16:00:40,535 INFO SPOT: EGX30  2026-11-09 close=51414.93
+2026-11-09 16:00:40,536 INFO SPOT: COMI   2026-11-08 close=127.31
+2026-11-09 16:00:40,536 INFO SPOT: TMGH   2026-11-08 close=82.95
+2026-11-09 16:00:40,537 INFO SPOT/FX dataset: 48 rows.
+2026-11-09 16:00:41,565 INFO Excel updated: C:\Users\wassi\Documents\EGX_Derivatives_Logger\EGX_Derivatives_Daily_Log.xlsx
+2026-11-09 18:00:19,845 INFO FUTURES: logged 6 contracts for 2026-11-09 (end_of_day). Dataset: 48 rows.
+2026-11-09 18:00:19,846 INFO   EGX30FDEC26    settle=51941.0    vol=6.0   trades=2.0 
+2026-11-09 18:00:19,847 INFO   EGX30FMAR27    settle=54230.0    vol=6.0   trades=2.0 
+2026-11-09 18:00:19,847 INFO   COMIFDEC26     settle=130.98     vol=24.0  trades=2.0 
+2026-11-09 18:00:19,847 INFO   TMGHFDEC26     settle=84.73      vol=36.0  trades=2.0 
+2026-11-09 18:00:19,847 INFO   COMIFMAR27     settle=138.32     vol=22.0  trades=2.0 
+2026-11-09 18:00:19,847 INFO   TMGHFMAR27     settle=89.47      vol=34.0  trades=2.0 
+2026-11-09 18:00:32,850 INFO NumExpr defaulting to 16 threads.
+2026-11-09 18:00:38,834 INFO SPOT: EGX30  2026-11-09 close=51414.93
+2026-11-09 18:00:38,835 INFO SPOT: COMI   2026-11-08 close=127.31
+2026-11-09 18:00:38,835 INFO SPOT: TMGH   2026-11-08 close=82.95
+2026-11-09 18:00:38,835 INFO SPOT/FX dataset: 48 rows.
+2026-11-09 18:00:39,702 INFO Excel updated: C:\Users\wassi\Documents\EGX_Derivatives_Logger\EGX_Derivatives_Daily_Log.xlsx
+2026-11-09 21:29:12,416 INFO FUTURES: logged 6 contracts for 2026-11-09 (end_of_day). Dataset: 48 rows.
+2026-11-09 21:29:12,420 INFO   EGX30FDEC26    settle=51941.0    vol=6.0   trades=2.0 
+2026-11-09 21:29:12,420 INFO   EGX30FMAR27    settle=54230.0    vol=6.0   trades=2.0 
+2026-11-09 21:29:12,421 INFO   COMIFDEC26     settle=130.98     vol=24.0  trades=2.0 
+2026-11-09 21:29:12,421 INFO   TMGHFDEC26     settle=84.73      vol=36.0  trades=2.0 
+2026-11-09 21:29:12,421 INFO   COMIFMAR27     settle=138.32     vol=22.0  trades=2.0 
+2026-11-09 21:29:12,422 INFO   TMGHFMAR27     settle=89.47      vol=34.0  trades=2.0 
+2026-11-09 21:29:25,068 INFO NumExpr defaulting to 16 threads.
+2026-11-09 21:29:30,835 INFO SPOT: EGX30  2026-11-09 close=51414.93
+2026-11-09 21:29:30,836 INFO SPOT: COMI   2026-11-08 close=127.31
+2026-11-09 21:29:30,836 INFO SPOT: TMGH   2026-11-08 close=82.95
+2026-11-09 21:29:30,836 INFO SPOT/FX dataset: 48 rows.
+2026-11-09 21:29:32,046 INFO Excel updated: C:\Users\wassi\Documents\EGX_Derivatives_Logger\EGX_Derivatives_Daily_Log.xlsx
+2026-11-10 17:04:30,576 WARNING Chrome attempt 1 failed for https://www.egx.com.eg/en/Derivatives.aspx: Page.wait_for_selector: Timeout 90000ms exceeded.
+2026-11-10 17:04:30,668 WARNING Chrome attempt 2 failed for https://www.egx.com.eg/en/Derivatives.aspx: Page.goto: Target page, context or browser has been closed
+2026-11-10 17:04:30,668 WARNING Real-Chrome fetch failed (Chrome could not load the real page: https://www.egx.com.eg/en/Derivatives.aspx). Trying a plain request...
+2026-11-10 17:04:30,714 WARNING Plain request failed for https://www.egx.com.eg/en/Derivatives.aspx (HTTPSConnectionPool(host='www.egx.com.eg', port=443): Max retries exceeded with url: /en/Derivatives.aspx (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000001DBF8637A70>: Failed to resolve 'www.egx.com.eg' ([Errno 11001] getaddrinfo failed)"))). Trying a headless browser...
+2026-11-10 17:04:31,816 ERROR FAILED: It looks like you are using Playwright Sync API inside the asyncio loop.
+Please use the Async API instead.
+Traceback (most recent call last):
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 578, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 510, in main
+    run_capture(args, out)
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 545, in run_capture
+    html = fetch(DERIV_URL, GRID_ID)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 200, in fetch
+    return fetch_with_playwright(url, must_contain)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 120, in fetch_with_playwright
+    with sync_playwright() as p:
+  File "C:\Users\wassi\anaconda3\Lib\site-packages\playwright\sync_api\_context_manager.py", line 46, in __enter__
+    raise Error(
+playwright._impl._errors.Error: It looks like you are using Playwright Sync API inside the asyncio loop.
+Please use the Async API instead.
+2026-11-10 18:00:32,477 INFO FUTURES: logged 6 contracts for 2026-11-10 (end_of_day). Dataset: 54 rows.
+2026-11-10 18:00:32,479 INFO   EGX30FDEC26    settle=53238.0    vol=6.0   trades=2.0 
+2026-11-10 18:00:32,479 INFO   EGX30FMAR27    settle=55586.0    vol=6.0   trades=2.0 
+2026-11-10 18:00:32,479 INFO   COMIFDEC26     settle=133.66     vol=24.0  trades=2.0 
+2026-11-10 18:00:32,480 INFO   TMGHFDEC26     settle=87.42      vol=36.0  trades=2.0 
+2026-11-10 18:00:32,480 INFO   COMIFMAR27     settle=141.15     vol=22.0  trades=2.0 
+2026-11-10 18:00:32,480 INFO   TMGHFMAR27     settle=92.33      vol=34.0  trades=2.0 
+2026-11-10 18:00:45,805 INFO NumExpr defaulting to 16 threads.
+2026-11-10 18:00:51,333 INFO SPOT: EGX30  2026-11-10 close=52483.46
+2026-11-10 18:00:51,334 INFO SPOT: COMI   2026-11-09 close=128.05
+2026-11-10 18:00:51,334 INFO SPOT: TMGH   2026-11-09 close=83.5
+2026-11-10 18:00:51,334 INFO SPOT/FX dataset: 52 rows.
+2026-11-10 18:00:52,422 INFO Excel updated: C:\Users\wassi\Documents\EGX_Derivatives_Logger\EGX_Derivatives_Daily_Log.xlsx
+2026-11-10 21:00:20,167 INFO FUTURES: logged 6 contracts for 2026-11-10 (end_of_day). Dataset: 54 rows.
+2026-11-10 21:00:20,169 INFO   EGX30FDEC26    settle=53238.0    vol=6.0   trades=2.0 
+2026-11-10 21:00:20,170 INFO   EGX30FMAR27    settle=55586.0    vol=6.0   trades=2.0 
+2026-11-10 21:00:20,170 INFO   COMIFDEC26     settle=133.66     vol=24.0  trades=2.0 
+2026-11-10 21:00:20,170 INFO   TMGHFDEC26     settle=87.42      vol=36.0  trades=2.0 
+2026-11-10 21:00:20,170 INFO   COMIFMAR27     settle=141.15     vol=22.0  trades=2.0 
+2026-11-10 21:00:20,170 INFO   TMGHFMAR27     settle=92.33      vol=34.0  trades=2.0 
+2026-11-10 21:00:32,242 INFO NumExpr defaulting to 16 threads.
+2026-11-10 21:00:37,599 INFO SPOT: EGX30  2026-11-10 close=52483.46
+2026-11-10 21:00:37,600 INFO SPOT: COMI   2026-11-09 close=128.05
+2026-11-10 21:00:37,600 INFO SPOT: TMGH   2026-11-09 close=83.5
+2026-11-10 21:00:37,600 INFO SPOT/FX dataset: 52 rows.
+2026-11-10 21:00:38,521 INFO Excel updated: C:\Users\wassi\Documents\EGX_Derivatives_Logger\EGX_Derivatives_Daily_Log.xlsx
+2026-11-11 16:04:44,056 INFO FUTURES: logged 6 contracts for 2026-11-11 (end_of_day). Dataset: 60 rows.
+2026-11-11 16:04:44,057 INFO   EGX30FDEC26    settle=53022.0    vol=6.0   trades=2.0 
+2026-11-11 16:04:44,059 INFO   EGX30FMAR27    settle=53361.0    vol=6.0   trades=2.0 
+2026-11-11 16:04:44,059 INFO   COMIFDEC26     settle=132.1      vol=24.0  trades=2.0 
+2026-11-11 16:04:44,059 INFO   TMGHFDEC26     settle=86.07      vol=36.0  trades=2.0 
+2026-11-11 16:04:44,059 INFO   COMIFMAR27     settle=139.51     vol=22.0  trades=2.0 
+2026-11-11 16:04:44,060 INFO   TMGHFMAR27     settle=90.9       vol=34.0  trades=2.0 
+2026-11-11 16:04:57,085 INFO NumExpr defaulting to 16 threads.
+2026-11-11 16:05:03,678 INFO SPOT: EGX30  2026-11-11 close=52500.47
+2026-11-11 16:05:03,678 INFO SPOT: COMI   2026-11-10 close=131.0
+2026-11-11 16:05:03,678 INFO SPOT: TMGH   2026-11-10 close=86.0
+2026-11-11 16:05:03,679 INFO SPOT/FX dataset: 56 rows.
+2026-11-11 16:05:04,948 INFO Excel updated: C:\Users\wassi\Documents\EGX_Derivatives_Logger\EGX_Derivatives_Daily_Log.xlsx
+2026-11-11 18:00:16,771 INFO FUTURES: logged 6 contracts for 2026-11-11 (end_of_day). Dataset: 60 rows.
+2026-11-11 18:00:16,772 INFO   EGX30FDEC26    settle=53022.0    vol=6.0   trades=2.0 
+2026-11-11 18:00:16,772 INFO   EGX30FMAR27    settle=53361.0    vol=6.0   trades=2.0 
+2026-11-11 18:00:16,772 INFO   COMIFDEC26     settle=132.1      vol=24.0  trades=2.0 
+2026-11-11 18:00:16,773 INFO   TMGHFDEC26     settle=86.07      vol=36.0  trades=2.0 
+2026-11-11 18:00:16,773 INFO   COMIFMAR27     settle=139.51     vol=22.0  trades=2.0 
+2026-11-11 18:00:16,773 INFO   TMGHFMAR27     settle=90.9       vol=34.0  trades=2.0 
+2026-11-11 18:00:28,324 INFO NumExpr defaulting to 16 threads.
+2026-11-11 18:00:32,179 INFO SPOT: EGX30  2026-11-11 close=52500.47
+2026-11-11 18:00:32,180 INFO SPOT: COMI   2026-11-10 close=131.0
+2026-11-11 18:00:32,180 INFO SPOT: TMGH   2026-11-10 close=86.0
+2026-11-11 18:00:32,180 INFO SPOT/FX dataset: 56 rows.
+2026-11-11 18:00:32,866 INFO Excel updated: C:\Users\wassi\Documents\EGX_Derivatives_Logger\EGX_Derivatives_Daily_Log.xlsx
+2026-11-11 21:00:17,795 INFO FUTURES: logged 6 contracts for 2026-11-11 (end_of_day). Dataset: 60 rows.
+2026-11-11 21:00:17,797 INFO   EGX30FDEC26    settle=53022.0    vol=6.0   trades=2.0 
+2026-11-11 21:00:17,797 INFO   EGX30FMAR27    settle=53361.0    vol=6.0   trades=2.0 
+2026-11-11 21:00:17,797 INFO   COMIFDEC26     settle=132.1      vol=24.0  trades=2.0 
+2026-11-11 21:00:17,798 INFO   TMGHFDEC26     settle=86.07      vol=36.0  trades=2.0 
+2026-11-11 21:00:17,798 INFO   COMIFMAR27     settle=139.51     vol=22.0  trades=2.0 
+2026-11-11 21:00:17,798 INFO   TMGHFMAR27     settle=90.9       vol=34.0  trades=2.0 
+2026-11-11 21:00:29,712 INFO NumExpr defaulting to 16 threads.
+2026-11-11 21:00:35,301 INFO SPOT: EGX30  2026-11-11 close=52500.47
+2026-11-11 21:00:35,303 INFO SPOT: COMI   2026-11-10 close=131.0
+2026-11-11 21:00:35,303 INFO SPOT: TMGH   2026-11-10 close=86.0
+2026-11-11 21:00:35,303 INFO SPOT/FX dataset: 56 rows.
+2026-11-11 21:00:36,308 INFO Excel updated: C:\Users\wassi\Documents\EGX_Derivatives_Logger\EGX_Derivatives_Daily_Log.xlsx
+2026-11-12 16:00:19,936 INFO FUTURES: logged 6 contracts for 2026-11-12 (end_of_day). Dataset: 66 rows.
+2026-11-12 16:00:19,937 INFO   EGX30FDEC26    settle=52866.0    vol=6.0   trades=2.0 
+2026-11-12 16:00:19,938 INFO   EGX30FMAR27    settle=55200.0    vol=6.0   trades=2.0 
+2026-11-12 16:00:19,938 INFO   COMIFDEC26     settle=132.47     vol=24.0  trades=2.0 
+2026-11-12 16:00:19,938 INFO   TMGHFDEC26     settle=86.33      vol=36.0  trades=2.0 
+2026-11-12 16:00:19,938 INFO   COMIFMAR27     settle=139.91     vol=22.0  trades=2.0 
+2026-11-12 16:00:19,938 INFO   TMGHFMAR27     settle=91.17      vol=34.0  trades=2.0 
+2026-11-12 16:00:31,187 INFO NumExpr defaulting to 16 threads.
+2026-11-12 16:00:35,908 INFO SPOT: EGX30  2026-11-12 close=52023.37
+2026-11-12 16:00:35,909 INFO SPOT: COMI   2026-11-11 close=130.34
+2026-11-12 16:00:35,909 INFO SPOT: TMGH   2026-11-11 close=85.7
+2026-11-12 16:00:35,909 INFO SPOT/FX dataset: 60 rows.
+2026-11-12 16:00:36,806 INFO Excel updated: C:\Users\wassi\Documents\EGX_Derivatives_Logger\EGX_Derivatives_Daily_Log.xlsx
+2026-11-12 18:00:15,612 INFO FUTURES: logged 6 contracts for 2026-11-12 (end_of_day). Dataset: 66 rows.
+2026-11-12 18:00:15,613 INFO   EGX30FDEC26    settle=52866.0    vol=6.0   trades=2.0 
+2026-11-12 18:00:15,613 INFO   EGX30FMAR27    settle=55200.0    vol=6.0   trades=2.0 
+2026-11-12 18:00:15,613 INFO   COMIFDEC26     settle=132.47     vol=24.0  trades=2.0 
+2026-11-12 18:00:15,613 INFO   TMGHFDEC26     settle=86.33      vol=36.0  trades=2.0 
+2026-11-12 18:00:15,613 INFO   COMIFMAR27     settle=139.91     vol=22.0  trades=2.0 
+2026-11-12 18:00:15,613 INFO   TMGHFMAR27     settle=91.17      vol=34.0  trades=2.0 
+2026-11-12 18:00:27,303 INFO NumExpr defaulting to 16 threads.
+2026-11-12 18:00:31,482 INFO SPOT: EGX30  2026-11-12 close=52023.37
+2026-11-12 18:00:31,482 INFO SPOT: COMI   2026-11-11 close=130.34
+2026-11-12 18:00:31,483 INFO SPOT: TMGH   2026-11-11 close=85.7
+2026-11-12 18:00:31,483 INFO SPOT/FX dataset: 60 rows.
+2026-11-12 18:00:32,131 INFO Excel updated: C:\Users\wassi\Documents\EGX_Derivatives_Logger\EGX_Derivatives_Daily_Log.xlsx
+2026-11-13 17:50:39,440 INFO Outside market days/hours: the Derivatives page still shows Thursday's session, so futures data is filed under 2026-11-12.
+2026-11-13 17:50:48,107 WARNING Chrome attempt 1 failed for https://www.egx.com.eg/en/Derivatives.aspx: Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.egx.com.eg/en/Derivatives.aspx
+2026-11-13 17:50:48,162 WARNING Chrome attempt 2 failed for https://www.egx.com.eg/en/Derivatives.aspx: Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.egx.com.eg/en/Derivatives.aspx
+2026-11-13 17:50:48,162 WARNING Real-Chrome fetch failed (Chrome could not load the real page: https://www.egx.com.eg/en/Derivatives.aspx). Trying a plain request...
+2026-11-13 17:50:48,180 WARNING Plain request failed for https://www.egx.com.eg/en/Derivatives.aspx (HTTPSConnectionPool(host='www.egx.com.eg', port=443): Max retries exceeded with url: /en/Derivatives.aspx (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x0000025A70C33290>: Failed to resolve 'www.egx.com.eg' ([Errno 11001] getaddrinfo failed)"))). Trying a headless browser...
+2026-11-13 17:50:48,221 ERROR FAILED: It looks like you are using Playwright Sync API inside the asyncio loop.
+Please use the Async API instead.
+Traceback (most recent call last):
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 578, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 510, in main
+    run_capture(args, out)
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 545, in run_capture
+    html = fetch(DERIV_URL, GRID_ID)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 200, in fetch
+    return fetch_with_playwright(url, must_contain)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 120, in fetch_with_playwright
+    with sync_playwright() as p:
+  File "C:\Users\wassi\anaconda3\Lib\site-packages\playwright\sync_api\_context_manager.py", line 46, in __enter__
+    raise Error(
+playwright._impl._errors.Error: It looks like you are using Playwright Sync API inside the asyncio loop.
+Please use the Async API instead.
+2026-11-15 16:30:12,095 WARNING Chrome attempt 1 failed for https://www.egx.com.eg/en/Derivatives.aspx: Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.egx.com.eg/en/Derivatives.aspx
+2026-11-15 16:30:12,198 WARNING Chrome attempt 2 failed for https://www.egx.com.eg/en/Derivatives.aspx: Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.egx.com.eg/en/Derivatives.aspx
+2026-11-15 16:30:12,201 WARNING Real-Chrome fetch failed (Chrome could not load the real page: https://www.egx.com.eg/en/Derivatives.aspx). Trying a plain request...
+2026-11-15 16:30:12,290 WARNING Plain request failed for https://www.egx.com.eg/en/Derivatives.aspx (HTTPSConnectionPool(host='www.egx.com.eg', port=443): Max retries exceeded with url: /en/Derivatives.aspx (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000001FFA6E2F1A0>: Failed to resolve 'www.egx.com.eg' ([Errno 11001] getaddrinfo failed)"))). Trying a headless browser...
+2026-11-15 16:30:12,336 ERROR FAILED: It looks like you are using Playwright Sync API inside the asyncio loop.
+Please use the Async API instead.
+Traceback (most recent call last):
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 578, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 510, in main
+    run_capture(args, out)
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 545, in run_capture
+    html = fetch(DERIV_URL, GRID_ID)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 200, in fetch
+    return fetch_with_playwright(url, must_contain)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 120, in fetch_with_playwright
+    with sync_playwright() as p:
+  File "C:\Users\wassi\anaconda3\Lib\site-packages\playwright\sync_api\_context_manager.py", line 46, in __enter__
+    raise Error(
+playwright._impl._errors.Error: It looks like you are using Playwright Sync API inside the asyncio loop.
+Please use the Async API instead.
+2026-11-15 18:00:17,280 INFO FUTURES: logged 6 contracts for 2026-11-15 (end_of_day). Dataset: 72 rows.
+2026-11-15 18:00:17,282 INFO   EGX30FDEC26    settle=53048.0    vol=6.0   trades=2.0 
+2026-11-15 18:00:17,282 INFO   EGX30FMAR27    settle=55393.0    vol=6.0   trades=2.0 
+2026-11-15 18:00:17,283 INFO   COMIFDEC26     settle=131.26     vol=24.0  trades=2.0 
+2026-11-15 18:00:17,283 INFO   TMGHFDEC26     settle=85.93      vol=36.0  trades=2.0 
+2026-11-15 18:00:17,283 INFO   COMIFMAR27     settle=138.64     vol=22.0  trades=2.0 
+2026-11-15 18:00:17,283 INFO   TMGHFMAR27     settle=90.76      vol=34.0  trades=2.0 
+2026-11-15 18:00:28,688 INFO NumExpr defaulting to 16 threads.
+2026-11-15 18:00:32,719 INFO SPOT: EGX30  2026-11-15 close=52187.21
+2026-11-15 18:00:32,719 INFO SPOT: COMI   2026-11-12 close=128.75
+2026-11-15 18:00:32,719 INFO SPOT: TMGH   2026-11-12 close=83.95
+2026-11-15 18:00:32,720 INFO SPOT/FX dataset: 64 rows.
+2026-11-15 18:00:33,640 INFO Excel updated: C:\Users\wassi\Documents\EGX_Derivatives_Logger\EGX_Derivatives_Daily_Log.xlsx
+2026-11-15 21:00:24,545 INFO FUTURES: logged 6 contracts for 2026-11-15 (end_of_day). Dataset: 72 rows.
+2026-11-15 21:00:24,550 INFO   EGX30FDEC26    settle=53048.0    vol=6.0   trades=2.0 
+2026-11-15 21:00:24,550 INFO   EGX30FMAR27    settle=55393.0    vol=6.0   trades=2.0 
+2026-11-15 21:00:24,550 INFO   COMIFDEC26     settle=131.26     vol=24.0  trades=2.0 
+2026-11-15 21:00:24,551 INFO   TMGHFDEC26     settle=85.93      vol=36.0  trades=2.0 
+2026-11-15 21:00:24,551 INFO   COMIFMAR27     settle=138.64     vol=22.0  trades=2.0 
+2026-11-15 21:00:24,551 INFO   TMGHFMAR27     settle=90.76      vol=34.0  trades=2.0 
+2026-11-15 21:00:36,604 INFO NumExpr defaulting to 16 threads.
+2026-11-15 21:00:41,353 INFO SPOT: EGX30  2026-11-15 close=52187.21
+2026-11-15 21:00:41,353 INFO SPOT: COMI   2026-11-12 close=128.75
+2026-11-15 21:00:41,354 INFO SPOT: TMGH   2026-11-12 close=83.95
+2026-11-15 21:00:41,354 INFO SPOT/FX dataset: 65 rows.
+2026-11-15 21:00:42,568 INFO Excel updated: C:\Users\wassi\Documents\EGX_Derivatives_Logger\EGX_Derivatives_Daily_Log.xlsx
+2026-11-16 17:05:28,631 INFO FUTURES: logged 6 contracts for 2026-11-16 (end_of_day). Dataset: 78 rows.
+2026-11-16 17:05:28,635 INFO   EGX30FDEC26    settle=52875.0    vol=6.0   trades=2.0 
+2026-11-16 17:05:28,636 INFO   EGX30FMAR27    settle=55214.0    vol=6.0   trades=2.0 
+2026-11-16 17:05:28,636 INFO   COMIFDEC26     settle=130.69     vol=24.0  trades=2.0 
+2026-11-16 17:05:28,636 INFO   TMGHFDEC26     settle=85.55      vol=36.0  trades=2.0 
+2026-11-16 17:05:28,636 INFO   COMIFMAR27     settle=138.05     vol=22.0  trades=2.0 
+2026-11-16 17:05:28,636 INFO   TMGHFMAR27     settle=90.37      vol=34.0  trades=2.0 
+2026-11-16 17:05:41,609 INFO NumExpr defaulting to 16 threads.
+2026-11-16 17:05:46,484 INFO SPOT: EGX30  2026-11-16 close=52199.83
+2026-11-16 17:05:46,484 INFO SPOT: COMI   2026-11-15 close=128.51
+2026-11-16 17:05:46,484 INFO SPOT: TMGH   2026-11-15 close=84.45
+2026-11-16 17:05:46,485 INFO SPOT/FX dataset: 69 rows.
+2026-11-16 17:05:47,719 INFO Excel updated: C:\Users\wassi\Documents\EGX_Derivatives_Logger\EGX_Derivatives_Daily_Log.xlsx
+2026-11-16 18:00:17,031 INFO FUTURES: logged 6 contracts for 2026-11-16 (end_of_day). Dataset: 78 rows.
+2026-11-16 18:00:17,032 INFO   EGX30FDEC26    settle=52875.0    vol=6.0   trades=2.0 
+2026-11-16 18:00:17,033 INFO   EGX30FMAR27    settle=55214.0    vol=6.0   trades=2.0 
+2026-11-16 18:00:17,033 INFO   COMIFDEC26     settle=130.69     vol=24.0  trades=2.0 
+2026-11-16 18:00:17,033 INFO   TMGHFDEC26     settle=85.55      vol=36.0  trades=2.0 
+2026-11-16 18:00:17,033 INFO   COMIFMAR27     settle=138.05     vol=22.0  trades=2.0 
+2026-11-16 18:00:17,033 INFO   TMGHFMAR27     settle=90.37      vol=34.0  trades=2.0 
+2026-11-16 18:00:30,721 INFO NumExpr defaulting to 16 threads.
+2026-11-16 18:00:34,702 INFO SPOT: EGX30  2026-11-16 close=52199.83
+2026-11-16 18:00:34,703 INFO SPOT: COMI   2026-11-15 close=128.51
+2026-11-16 18:00:34,703 INFO SPOT: TMGH   2026-11-15 close=84.45
+2026-11-16 18:00:34,703 INFO SPOT/FX dataset: 69 rows.
+2026-11-16 18:00:35,576 INFO Excel updated: C:\Users\wassi\Documents\EGX_Derivatives_Logger\EGX_Derivatives_Daily_Log.xlsx
+2026-11-17 16:00:25,653 INFO FUTURES: logged 6 contracts for 2026-11-17 (end_of_day). Dataset: 84 rows.
+2026-11-17 16:00:25,658 INFO   EGX30FDEC26    settle=52463.0    vol=6.0   trades=2.0 
+2026-11-17 16:00:25,659 INFO   EGX30FMAR27    settle=54784.0    vol=6.0   trades=2.0 
+2026-11-17 16:00:25,659 INFO   COMIFDEC26     settle=130.5      vol=24.0  trades=2.0 
+2026-11-17 16:00:25,659 INFO   TMGHFDEC26     settle=84.32      vol=36.0  trades=2.0 
+2026-11-17 16:00:25,660 INFO   COMIFMAR27     settle=137.85     vol=22.0  trades=2.0 
+2026-11-17 16:00:25,660 INFO   TMGHFMAR27     settle=89.07      vol=34.0  trades=2.0 
+2026-11-17 16:00:37,955 INFO NumExpr defaulting to 16 threads.
+2026-11-17 16:00:45,354 INFO SPOT: EGX30  2026-11-17 close=51681.62
+2026-11-17 16:00:45,355 INFO SPOT: COMI   2026-11-16 close=128.82
+2026-11-17 16:00:45,355 INFO SPOT: TMGH   2026-11-16 close=83.88
+2026-11-17 16:00:45,356 INFO SPOT/FX dataset: 73 rows.
+2026-11-17 16:00:46,637 INFO Excel updated: C:\Users\wassi\Documents\EGX_Derivatives_Logger\EGX_Derivatives_Daily_Log.xlsx
+2026-11-17 21:00:20,186 INFO FUTURES: logged 6 contracts for 2026-11-17 (end_of_day). Dataset: 84 rows.
+2026-11-17 21:00:20,188 INFO   EGX30FDEC26    settle=52463.0    vol=6.0   trades=2.0 
+2026-11-17 21:00:20,188 INFO   EGX30FMAR27    settle=54784.0    vol=6.0   trades=2.0 
+2026-11-17 21:00:20,188 INFO   COMIFDEC26     settle=130.5      vol=24.0  trades=2.0 
+2026-11-17 21:00:20,188 INFO   TMGHFDEC26     settle=84.32      vol=36.0  trades=2.0 
+2026-11-17 21:00:20,188 INFO   COMIFMAR27     settle=137.85     vol=22.0  trades=2.0 
+2026-11-17 21:00:20,189 INFO   TMGHFMAR27     settle=89.07      vol=34.0  trades=2.0 
+2026-11-17 21:00:32,998 INFO NumExpr defaulting to 16 threads.
+2026-11-17 21:00:37,715 INFO SPOT: EGX30  2026-11-17 close=51681.62
+2026-11-17 21:00:37,716 INFO SPOT: COMI   2026-11-16 close=128.82
+2026-11-17 21:00:37,716 INFO SPOT: TMGH   2026-11-16 close=83.88
+2026-11-17 21:00:37,716 INFO SPOT/FX dataset: 73 rows.
+2026-11-17 21:00:38,481 INFO Excel updated: C:\Users\wassi\Documents\EGX_Derivatives_Logger\EGX_Derivatives_Daily_Log.xlsx
+2026-11-18 16:21:26,468 WARNING Chrome attempt 1 failed for https://www.egx.com.eg/en/Derivatives.aspx: Page.wait_for_selector: Target page, context or browser has been closed
+2026-11-18 16:21:26,586 WARNING Chrome attempt 2 failed for https://www.egx.com.eg/en/Derivatives.aspx: Page.goto: Target page, context or browser has been closed
+2026-11-18 16:21:26,588 WARNING Real-Chrome fetch failed (Chrome could not load the real page: https://www.egx.com.eg/en/Derivatives.aspx). Trying a plain request...
+^C2026-11-18 18:05:51,237 INFO FUTURES: logged 6 contracts for 2026-11-18 (end_of_day). Dataset: 90 rows.
+2026-11-18 18:05:51,239 INFO   EGX30FDEC26    settle=52212.0    vol=6.0   trades=2.0 
+2026-11-18 18:05:51,241 INFO   EGX30FMAR27    settle=54523.0    vol=6.0   trades=2.0 
+2026-11-18 18:05:51,241 INFO   COMIFDEC26     settle=130.33     vol=24.0  trades=2.0 
+2026-11-18 18:05:51,242 INFO   TMGHFDEC26     settle=83.94      vol=36.0  trades=2.0 
+2026-11-18 18:05:51,242 INFO   COMIFMAR27     settle=137.68     vol=22.0  trades=2.0 
+2026-11-18 18:05:51,242 INFO   TMGHFMAR27     settle=88.67      vol=34.0  trades=2.0 
+2026-11-18 18:06:03,960 INFO NumExpr defaulting to 16 threads.
+2026-11-18 18:06:11,784 INFO SPOT: EGX30  2026-11-18 close=51544.82
+2026-11-18 18:06:11,785 INFO SPOT: COMI   2026-11-17 close=128.22
+2026-11-18 18:06:11,785 INFO SPOT: TMGH   2026-11-17 close=82.38
+2026-11-18 18:06:11,785 INFO SPOT/FX dataset: 77 rows.
+2026-11-18 18:06:13,089 INFO Excel updated: C:\Users\wassi\Documents\EGX_Derivatives_Logger\EGX_Derivatives_Daily_Log.xlsx
+2026-11-18 21:04:47,650 INFO FUTURES: logged 6 contracts for 2026-11-18 (end_of_day). Dataset: 90 rows.
+2026-11-18 21:04:47,654 INFO   EGX30FDEC26    settle=52212.0    vol=6.0   trades=2.0 
+2026-11-18 21:04:47,655 INFO   EGX30FMAR27    settle=54523.0    vol=6.0   trades=2.0 
+2026-11-18 21:04:47,655 INFO   COMIFDEC26     settle=130.33     vol=24.0  trades=2.0 
+2026-11-18 21:04:47,655 INFO   TMGHFDEC26     settle=83.94      vol=36.0  trades=2.0 
+2026-11-18 21:04:47,655 INFO   COMIFMAR27     settle=137.68     vol=22.0  trades=2.0 
+2026-11-18 21:04:47,655 INFO   TMGHFMAR27     settle=88.67      vol=34.0  trades=2.0 
+2026-11-18 21:04:59,860 INFO NumExpr defaulting to 16 threads.
+2026-11-18 21:05:05,069 INFO SPOT: EGX30  2026-11-18 close=51544.82
+2026-11-18 21:05:05,069 INFO SPOT: COMI   2026-11-17 close=128.22
+2026-11-18 21:05:05,069 INFO SPOT: TMGH   2026-11-17 close=82.38
+2026-11-18 21:05:05,069 INFO SPOT/FX dataset: 77 rows.
+2026-11-18 21:05:06,224 INFO Excel updated: C:\Users\wassi\Documents\EGX_Derivatives_Logger\EGX_Derivatives_Daily_Log.xlsx
+2026-11-19 16:00:12,376 INFO FUTURES: logged 6 contracts for 2026-11-19 (end_of_day). Dataset: 96 rows.
+2026-11-19 16:00:12,377 INFO   EGX30FDEC26    settle=52181.0    vol=6.0   trades=2.0 
+2026-11-19 16:00:12,377 INFO   EGX30FMAR27    settle=54492.0    vol=6.0   trades=2.0 
+2026-11-19 16:00:12,377 INFO   COMIFDEC26     settle=128.61     vol=24.0  trades=2.0 
+2026-11-19 16:00:12,377 INFO   TMGHFDEC26     settle=83.95      vol=36.0  trades=2.0 
+2026-11-19 16:00:12,377 INFO   COMIFMAR27     settle=135.86     vol=24.0  trades=2.0 
+2026-11-19 16:00:12,377 INFO   TMGHFMAR27     settle=88.68      vol=34.0  trades=2.0 
+2026-11-19 16:00:23,547 INFO NumExpr defaulting to 16 threads.
+2026-11-19 16:00:27,051 INFO SPOT: EGX30  2026-11-19 close=51458.04
+2026-11-19 16:00:27,051 INFO SPOT: COMI   2026-11-18 close=128.0
+2026-11-19 16:00:27,051 INFO SPOT: TMGH   2026-11-18 close=82.5
+2026-11-19 16:00:27,052 INFO SPOT/FX dataset: 81 rows.
+2026-11-19 16:00:28,022 INFO Excel updated: C:\Users\wassi\Documents\EGX_Derivatives_Logger\EGX_Derivatives_Daily_Log.xlsx
+2026-11-19 20:48:20,855 WARNING Chrome attempt 1 failed for https://www.egx.com.eg/en/Derivatives.aspx: Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.egx.com.eg/en/Derivatives.aspx
+2026-11-19 20:48:20,913 WARNING Chrome attempt 2 failed for https://www.egx.com.eg/en/Derivatives.aspx: Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.egx.com.eg/en/Derivatives.aspx
+2026-11-19 20:48:20,913 WARNING Real-Chrome fetch failed (Chrome could not load the real page: https://www.egx.com.eg/en/Derivatives.aspx). Trying a plain request...
+2026-11-19 20:48:20,936 WARNING Plain request failed for https://www.egx.com.eg/en/Derivatives.aspx (HTTPSConnectionPool(host='www.egx.com.eg', port=443): Max retries exceeded with url: /en/Derivatives.aspx (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x00000188C2051D00>: Failed to resolve 'www.egx.com.eg' ([Errno 11001] getaddrinfo failed)"))). Trying a headless browser...
+2026-11-19 20:48:20,982 ERROR FAILED: It looks like you are using Playwright Sync API inside the asyncio loop.
+Please use the Async API instead.
+Traceback (most recent call last):
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 578, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 510, in main
+    run_capture(args, out)
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 545, in run_capture
+    html = fetch(DERIV_URL, GRID_ID)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 200, in fetch
+    return fetch_with_playwright(url, must_contain)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 120, in fetch_with_playwright
+    with sync_playwright() as p:
+  File "C:\Users\wassi\anaconda3\Lib\site-packages\playwright\sync_api\_context_manager.py", line 46, in __enter__
+    raise Error(
+playwright._impl._errors.Error: It looks like you are using Playwright Sync API inside the asyncio loop.
+Please use the Async API instead.
+2026-11-19 22:39:14,808 WARNING Chrome attempt 1 failed for https://www.egx.com.eg/en/Derivatives.aspx: Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.egx.com.eg/en/Derivatives.aspx
+2026-11-19 22:39:14,866 WARNING Chrome attempt 2 failed for https://www.egx.com.eg/en/Derivatives.aspx: Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.egx.com.eg/en/Derivatives.aspx
+2026-11-19 22:39:14,866 WARNING Real-Chrome fetch failed (Chrome could not load the real page: https://www.egx.com.eg/en/Derivatives.aspx). Trying a plain request...
+2026-11-19 22:39:14,883 WARNING Plain request failed for https://www.egx.com.eg/en/Derivatives.aspx (HTTPSConnectionPool(host='www.egx.com.eg', port=443): Max retries exceeded with url: /en/Derivatives.aspx (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000002717F7A8E00>: Failed to resolve 'www.egx.com.eg' ([Errno 11001] getaddrinfo failed)"))). Trying a headless browser...
+2026-11-19 22:39:14,913 ERROR FAILED: It looks like you are using Playwright Sync API inside the asyncio loop.
+Please use the Async API instead.
+Traceback (most recent call last):
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 578, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 510, in main
+    run_capture(args, out)
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 545, in run_capture
+    html = fetch(DERIV_URL, GRID_ID)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 200, in fetch
+    return fetch_with_playwright(url, must_contain)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 120, in fetch_with_playwright
+    with sync_playwright() as p:
+  File "C:\Users\wassi\anaconda3\Lib\site-packages\playwright\sync_api\_context_manager.py", line 46, in __enter__
+    raise Error(
+playwright._impl._errors.Error: It looks like you are using Playwright Sync API inside the asyncio loop.
+Please use the Async API instead.
+2026-11-22 16:07:08,034 WARNING Chrome attempt 1 failed for https://www.egx.com.eg/en/Derivatives.aspx: Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.egx.com.eg/en/Derivatives.aspx
+2026-11-22 16:07:08,098 WARNING Chrome attempt 2 failed for https://www.egx.com.eg/en/Derivatives.aspx: Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.egx.com.eg/en/Derivatives.aspx
+2026-11-22 16:07:08,099 WARNING Real-Chrome fetch failed (Chrome could not load the real page: https://www.egx.com.eg/en/Derivatives.aspx). Trying a plain request...
+2026-11-22 16:07:08,120 WARNING Plain request failed for https://www.egx.com.eg/en/Derivatives.aspx (HTTPSConnectionPool(host='www.egx.com.eg', port=443): Max retries exceeded with url: /en/Derivatives.aspx (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x0000029E050977D0>: Failed to resolve 'www.egx.com.eg' ([Errno 11001] getaddrinfo failed)"))). Trying a headless browser...
+2026-11-22 16:07:08,184 ERROR FAILED: It looks like you are using Playwright Sync API inside the asyncio loop.
+Please use the Async API instead.
+Traceback (most recent call last):
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 578, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 510, in main
+    run_capture(args, out)
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 545, in run_capture
+    html = fetch(DERIV_URL, GRID_ID)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 200, in fetch
+    return fetch_with_playwright(url, must_contain)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 120, in fetch_with_playwright
+    with sync_playwright() as p:
+  File "C:\Users\wassi\anaconda3\Lib\site-packages\playwright\sync_api\_context_manager.py", line 46, in __enter__
+    raise Error(
+playwright._impl._errors.Error: It looks like you are using Playwright Sync API inside the asyncio loop.
+Please use the Async API instead.
+2026-11-22 18:00:16,433 INFO FUTURES: logged 6 contracts for 2026-11-22 (end_of_day). Dataset: 102 rows.
+2026-11-22 18:00:16,434 INFO   EGX30FDEC26    settle=50892.0    vol=6.0   trades=2.0 
+2026-11-22 18:00:16,434 INFO   EGX30FMAR27    settle=53152.0    vol=6.0   trades=2.0 
+2026-11-22 18:00:16,434 INFO   COMIFDEC26     settle=127.5      vol=24.0  trades=2.0 
+2026-11-22 18:00:16,435 INFO   TMGHFDEC26     settle=81.2       vol=38.0  trades=2.0 
+2026-11-22 18:00:16,435 INFO   COMIFMAR27     settle=134.7      vol=24.0  trades=2.0 
+2026-11-22 18:00:16,435 INFO   TMGHFMAR27     settle=85.8       vol=36.0  trades=2.0 
+2026-11-22 18:00:27,235 INFO NumExpr defaulting to 16 threads.
+2026-11-22 18:00:31,041 INFO SPOT: EGX30  2026-11-22 close=49989.79
+2026-11-22 18:00:31,041 INFO SPOT: COMI   2026-11-19 close=127.5
+2026-11-22 18:00:31,042 INFO SPOT: TMGH   2026-11-19 close=82.55
+2026-11-22 18:00:31,042 INFO SPOT/FX dataset: 86 rows.
+2026-11-22 18:00:31,955 INFO Excel updated: C:\Users\wassi\Documents\EGX_Derivatives_Logger\EGX_Derivatives_Daily_Log.xlsx
+2026-11-22 21:00:20,953 INFO FUTURES: logged 6 contracts for 2026-11-22 (end_of_day). Dataset: 102 rows.
+2026-11-22 21:00:20,954 INFO   EGX30FDEC26    settle=50892.0    vol=6.0   trades=2.0 
+2026-11-22 21:00:20,954 INFO   EGX30FMAR27    settle=53152.0    vol=6.0   trades=2.0 
+2026-11-22 21:00:20,956 INFO   COMIFDEC26     settle=127.5      vol=24.0  trades=2.0 
+2026-11-22 21:00:20,956 INFO   TMGHFDEC26     settle=81.2       vol=38.0  trades=2.0 
+2026-11-22 21:00:20,956 INFO   COMIFMAR27     settle=134.7      vol=24.0  trades=2.0 
+2026-11-22 21:00:20,957 INFO   TMGHFMAR27     settle=85.8       vol=36.0  trades=2.0 
+2026-11-22 21:00:33,191 INFO NumExpr defaulting to 16 threads.
+2026-11-22 21:00:39,221 INFO SPOT: EGX30  2026-11-22 close=49989.79
+2026-11-22 21:00:39,222 INFO SPOT: COMI   2026-11-19 close=127.5
+2026-11-22 21:00:39,222 INFO SPOT: TMGH   2026-11-19 close=82.55
+2026-11-22 21:00:39,222 INFO SPOT/FX dataset: 86 rows.
+2026-11-22 21:00:40,543 INFO Excel updated: C:\Users\wassi\Documents\EGX_Derivatives_Logger\EGX_Derivatives_Daily_Log.xlsx
+2026-11-23 16:00:22,077 INFO FUTURES: logged 6 contracts for 2026-11-23 (end_of_day). Dataset: 108 rows.
+2026-11-23 16:00:22,078 INFO   EGX30FDEC26    settle=51227.0    vol=6.0   trades=2.0 
+2026-11-23 16:00:22,079 INFO   EGX30FMAR27    settle=53500.0    vol=6.0   trades=2.0 
+2026-11-23 16:00:22,079 INFO   COMIFDEC26     settle=128.33     vol=24.0  trades=2.0 
+2026-11-23 16:00:22,079 INFO   TMGHFDEC26     settle=80.95      vol=38.0  trades=2.0 
+2026-11-23 16:00:22,080 INFO   COMIFMAR27     settle=135.58     vol=24.0  trades=2.0 
+2026-11-23 16:00:22,080 INFO   TMGHFMAR27     settle=85.53      vol=36.0  trades=2.0 
+2026-11-23 16:00:33,646 INFO NumExpr defaulting to 16 threads.
+2026-11-23 16:00:39,052 INFO SPOT: EGX30  2026-11-23 close=50711.96
+2026-11-23 16:00:39,053 INFO SPOT: COMI   2026-11-22 close=125.01
+2026-11-23 16:00:39,053 INFO SPOT: TMGH   2026-11-22 close=79.0
+2026-11-23 16:00:39,053 INFO SPOT/FX dataset: 90 rows.
+2026-11-23 16:00:40,549 INFO Excel updated: C:\Users\wassi\Documents\EGX_Derivatives_Logger\EGX_Derivatives_Daily_Log.xlsx
+2026-11-23 21:00:17,639 WARNING Chrome attempt 1 failed for https://www.egx.com.eg/en/Derivatives.aspx: Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.egx.com.eg/en/Derivatives.aspx
+2026-11-23 21:00:17,695 WARNING Chrome attempt 2 failed for https://www.egx.com.eg/en/Derivatives.aspx: Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.egx.com.eg/en/Derivatives.aspx
+2026-11-23 21:00:17,695 WARNING Real-Chrome fetch failed (Chrome could not load the real page: https://www.egx.com.eg/en/Derivatives.aspx). Trying a plain request...
+2026-11-23 21:00:17,718 WARNING Plain request failed for https://www.egx.com.eg/en/Derivatives.aspx (HTTPSConnectionPool(host='www.egx.com.eg', port=443): Max retries exceeded with url: /en/Derivatives.aspx (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000002847F51A2A0>: Failed to resolve 'www.egx.com.eg' ([Errno 11001] getaddrinfo failed)"))). Trying a headless browser...
+2026-11-23 21:00:17,761 ERROR FAILED: It looks like you are using Playwright Sync API inside the asyncio loop.
+Please use the Async API instead.
+Traceback (most recent call last):
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 578, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 510, in main
+    run_capture(args, out)
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 545, in run_capture
+    html = fetch(DERIV_URL, GRID_ID)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 200, in fetch
+    return fetch_with_playwright(url, must_contain)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 120, in fetch_with_playwright
+    with sync_playwright() as p:
+  File "C:\Users\wassi\anaconda3\Lib\site-packages\playwright\sync_api\_context_manager.py", line 46, in __enter__
+    raise Error(
+playwright._impl._errors.Error: It looks like you are using Playwright Sync API inside the asyncio loop.
+Please use the Async API instead.
+2026-11-24 17:21:57,058 INFO FUTURES: logged 6 contracts for 2026-11-24 (end_of_day). Dataset: 114 rows.
+2026-11-24 17:21:57,060 INFO   EGX30FDEC26    settle=51925.0    vol=6.0   trades=2.0 
+2026-11-24 17:21:57,060 INFO   EGX30FMAR27    settle=54230.0    vol=6.0   trades=2.0 
+2026-11-24 17:21:57,060 INFO   COMIFDEC26     settle=129.07     vol=24.0  trades=2.0 
+2026-11-24 17:21:57,061 INFO   TMGHFDEC26     settle=81.55      vol=38.0  trades=2.0 
+2026-11-24 17:21:57,061 INFO   COMIFMAR27     settle=136.37     vol=22.0  trades=2.0 
+2026-11-24 17:21:57,061 INFO   TMGHFMAR27     settle=86.16      vol=36.0  trades=2.0 
+2026-11-24 17:22:09,801 INFO NumExpr defaulting to 16 threads.
+2026-11-24 17:22:15,003 INFO SPOT: EGX30  2026-11-24 close=50885.33
+2026-11-24 17:22:15,003 INFO SPOT: COMI   2026-11-23 close=126.5
+2026-11-24 17:22:15,003 INFO SPOT: TMGH   2026-11-23 close=79.5
+2026-11-24 17:22:15,004 INFO SPOT/FX dataset: 94 rows.
+2026-11-24 17:22:16,205 INFO Excel updated: C:\Users\wassi\Documents\EGX_Derivatives_Logger\EGX_Derivatives_Daily_Log.xlsx
+2026-11-24 18:00:22,827 INFO FUTURES: logged 6 contracts for 2026-11-24 (end_of_day). Dataset: 114 rows.
+2026-11-24 18:00:22,830 INFO   EGX30FDEC26    settle=51925.0    vol=6.0   trades=2.0 
+2026-11-24 18:00:22,830 INFO   EGX30FMAR27    settle=54230.0    vol=6.0   trades=2.0 
+2026-11-24 18:00:22,830 INFO   COMIFDEC26     settle=129.07     vol=24.0  trades=2.0 
+2026-11-24 18:00:22,830 INFO   TMGHFDEC26     settle=81.55      vol=38.0  trades=2.0 
+2026-11-24 18:00:22,830 INFO   COMIFMAR27     settle=136.37     vol=22.0  trades=2.0 
+2026-11-24 18:00:22,831 INFO   TMGHFMAR27     settle=86.16      vol=36.0  trades=2.0 
+2026-11-24 18:00:35,005 INFO NumExpr defaulting to 16 threads.
+2026-11-24 18:00:39,436 INFO SPOT: EGX30  2026-11-24 close=50885.33
+2026-11-24 18:00:39,436 INFO SPOT: COMI   2026-11-23 close=126.5
+2026-11-24 18:00:39,436 INFO SPOT: TMGH   2026-11-23 close=79.5
+2026-11-24 18:00:39,437 INFO SPOT/FX dataset: 94 rows.
+2026-11-24 18:00:40,843 INFO Excel updated: C:\Users\wassi\Documents\EGX_Derivatives_Logger\EGX_Derivatives_Daily_Log.xlsx
+2026-11-24 21:00:15,949 INFO FUTURES: logged 6 contracts for 2026-11-24 (end_of_day). Dataset: 114 rows.
+2026-11-24 21:00:15,951 INFO   EGX30FDEC26    settle=51925.0    vol=6.0   trades=2.0 
+2026-11-24 21:00:15,951 INFO   EGX30FMAR27    settle=54230.0    vol=6.0   trades=2.0 
+2026-11-24 21:00:15,951 INFO   COMIFDEC26     settle=129.07     vol=24.0  trades=2.0 
+2026-11-24 21:00:15,951 INFO   TMGHFDEC26     settle=81.55      vol=38.0  trades=2.0 
+2026-11-24 21:00:15,952 INFO   COMIFMAR27     settle=136.37     vol=22.0  trades=2.0 
+2026-11-24 21:00:15,952 INFO   TMGHFMAR27     settle=86.16      vol=36.0  trades=2.0 
+2026-11-24 21:00:28,167 INFO NumExpr defaulting to 16 threads.
+2026-11-24 21:00:32,193 INFO SPOT: EGX30  2026-11-24 close=50885.33
+2026-11-24 21:00:32,193 INFO SPOT: COMI   2026-11-23 close=126.5
+2026-11-24 21:00:32,193 INFO SPOT: TMGH   2026-11-23 close=79.5
+2026-11-24 21:00:32,193 INFO SPOT/FX dataset: 94 rows.
+2026-11-24 21:00:33,179 INFO Excel updated: C:\Users\wassi\Documents\EGX_Derivatives_Logger\EGX_Derivatives_Daily_Log.xlsx
+2026-11-25 16:04:26,306 WARNING Chrome attempt 1 failed for https://www.egx.com.eg/en/Derivatives.aspx: Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.egx.com.eg/en/Derivatives.aspx
+2026-11-25 16:04:26,338 WARNING Chrome attempt 2 failed for https://www.egx.com.eg/en/Derivatives.aspx: Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.egx.com.eg/en/Derivatives.aspx
+2026-11-25 16:04:26,338 WARNING Real-Chrome fetch failed (Chrome could not load the real page: https://www.egx.com.eg/en/Derivatives.aspx). Trying a plain request...
+2026-11-25 16:04:26,352 WARNING Plain request failed for https://www.egx.com.eg/en/Derivatives.aspx (HTTPSConnectionPool(host='www.egx.com.eg', port=443): Max retries exceeded with url: /en/Derivatives.aspx (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000001B77FB28DA0>: Failed to resolve 'www.egx.com.eg' ([Errno 11001] getaddrinfo failed)"))). Trying a headless browser...
+2026-11-25 16:04:26,377 ERROR FAILED: It looks like you are using Playwright Sync API inside the asyncio loop.
+Please use the Async API instead.
+Traceback (most recent call last):
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 578, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 510, in main
+    run_capture(args, out)
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 545, in run_capture
+    html = fetch(DERIV_URL, GRID_ID)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 200, in fetch
+    return fetch_with_playwright(url, must_contain)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 120, in fetch_with_playwright
+    with sync_playwright() as p:
+  File "C:\Users\wassi\anaconda3\Lib\site-packages\playwright\sync_api\_context_manager.py", line 46, in __enter__
+    raise Error(
+playwright._impl._errors.Error: It looks like you are using Playwright Sync API inside the asyncio loop.
+Please use the Async API instead.
+2026-11-25 18:00:16,981 INFO FUTURES: logged 6 contracts for 2026-11-25 (end_of_day). Dataset: 120 rows.
+2026-11-25 18:00:16,982 INFO   EGX30FDEC26    settle=51462.0    vol=6.0   trades=2.0 
+2026-11-25 18:00:16,982 INFO   EGX30FMAR27    settle=53747.0    vol=6.0   trades=2.0 
+2026-11-25 18:00:16,983 INFO   COMIFDEC26     settle=128.42     vol=24.0  trades=2.0 
+2026-11-25 18:00:16,983 INFO   TMGHFDEC26     settle=80.6       vol=38.0  trades=2.0 
+2026-11-25 18:00:16,983 INFO   COMIFMAR27     settle=135.68     vol=24.0  trades=2.0 
+2026-11-25 18:00:16,983 INFO   TMGHFMAR27     settle=85.16      vol=36.0  trades=2.0 
+2026-11-25 18:00:28,178 INFO NumExpr defaulting to 16 threads.
+2026-11-25 18:00:32,347 INFO SPOT: EGX30  2026-11-25 close=50538.66
+2026-11-25 18:00:32,348 INFO SPOT: COMI   2026-11-24 close=126.47
+2026-11-25 18:00:32,348 INFO SPOT: TMGH   2026-11-24 close=78.06
+2026-11-25 18:00:32,348 INFO SPOT/FX dataset: 98 rows.
+2026-11-25 18:00:33,340 INFO Excel updated: C:\Users\wassi\Documents\EGX_Derivatives_Logger\EGX_Derivatives_Daily_Log.xlsx
+2026-11-25 21:00:15,894 INFO FUTURES: logged 6 contracts for 2026-11-25 (end_of_day). Dataset: 120 rows.
+2026-11-25 21:00:15,895 INFO   EGX30FDEC26    settle=51462.0    vol=6.0   trades=2.0 
+2026-11-25 21:00:15,895 INFO   EGX30FMAR27    settle=53747.0    vol=6.0   trades=2.0 
+2026-11-25 21:00:15,896 INFO   COMIFDEC26     settle=128.42     vol=24.0  trades=2.0 
+2026-11-25 21:00:15,896 INFO   TMGHFDEC26     settle=80.6       vol=38.0  trades=2.0 
+2026-11-25 21:00:15,896 INFO   COMIFMAR27     settle=135.68     vol=24.0  trades=2.0 
+2026-11-25 21:00:15,896 INFO   TMGHFMAR27     settle=85.16      vol=36.0  trades=2.0 
+2026-11-25 21:00:27,931 INFO NumExpr defaulting to 16 threads.
+2026-11-25 21:00:32,128 INFO SPOT: EGX30  2026-11-25 close=50538.66
+2026-11-25 21:00:32,128 INFO SPOT: COMI   2026-11-24 close=126.47
+2026-11-25 21:00:32,129 INFO SPOT: TMGH   2026-11-24 close=78.06
+2026-11-25 21:00:32,129 INFO SPOT/FX dataset: 98 rows.
+2026-11-25 21:00:33,219 INFO Excel updated: C:\Users\wassi\Documents\EGX_Derivatives_Logger\EGX_Derivatives_Daily_Log.xlsx
+2026-11-26 16:07:09,594 WARNING Chrome attempt 1 failed for https://www.egx.com.eg/en/Derivatives.aspx: Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.egx.com.eg/en/Derivatives.aspx
+2026-11-26 16:07:09,671 WARNING Chrome attempt 2 failed for https://www.egx.com.eg/en/Derivatives.aspx: Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.egx.com.eg/en/Derivatives.aspx
+2026-11-26 16:07:09,671 WARNING Real-Chrome fetch failed (Chrome could not load the real page: https://www.egx.com.eg/en/Derivatives.aspx). Trying a plain request...
+2026-11-26 16:07:09,691 WARNING Plain request failed for https://www.egx.com.eg/en/Derivatives.aspx (HTTPSConnectionPool(host='www.egx.com.eg', port=443): Max retries exceeded with url: /en/Derivatives.aspx (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000001EFDD08BF80>: Failed to resolve 'www.egx.com.eg' ([Errno 11001] getaddrinfo failed)"))). Trying a headless browser...
+2026-11-26 16:07:09,741 ERROR FAILED: It looks like you are using Playwright Sync API inside the asyncio loop.
+Please use the Async API instead.
+Traceback (most recent call last):
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 578, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 510, in main
+    run_capture(args, out)
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 545, in run_capture
+    html = fetch(DERIV_URL, GRID_ID)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 200, in fetch
+    return fetch_with_playwright(url, must_contain)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 120, in fetch_with_playwright
+    with sync_playwright() as p:
+  File "C:\Users\wassi\anaconda3\Lib\site-packages\playwright\sync_api\_context_manager.py", line 46, in __enter__
+    raise Error(
+playwright._impl._errors.Error: It looks like you are using Playwright Sync API inside the asyncio loop.
+Please use the Async API instead.
+^C^C2026-11-29 16:00:22,638 INFO FUTURES: logged 6 contracts for 2026-11-29 (end_of_day). Dataset: 126 rows.
+2026-11-29 16:00:22,640 INFO   EGX30FDEC26    settle=51079.0    vol=6.0   trades=2.0 
+2026-11-29 16:00:22,640 INFO   EGX30FMAR27    settle=53352.0    vol=6.0   trades=2.0 
+2026-11-29 16:00:22,641 INFO   COMIFDEC26     settle=126.63     vol=24.0  trades=2.0 
+2026-11-29 16:00:22,641 INFO   TMGHFDEC26     settle=80.77      vol=38.0  trades=2.0 
+2026-11-29 16:00:22,641 INFO   COMIFMAR27     settle=133.81     vol=24.0  trades=2.0 
+2026-11-29 16:00:22,641 INFO   TMGHFMAR27     settle=85.35      vol=36.0  trades=2.0 
+2026-11-29 16:00:35,103 INFO NumExpr defaulting to 16 threads.
+2026-11-29 16:00:40,559 INFO SPOT: EGX30  2026-11-29 close=50747.0
+2026-11-29 16:00:40,559 INFO SPOT: COMI   2026-11-26 close=124.25
+2026-11-29 16:00:40,559 INFO SPOT: TMGH   2026-11-26 close=79.24
+2026-11-29 16:00:40,559 INFO SPOT/FX dataset: 103 rows.
+2026-11-29 16:00:42,391 INFO Excel updated: C:\Users\wassi\Documents\EGX_Derivatives_Logger\EGX_Derivatives_Daily_Log.xlsx
+2026-11-29 18:03:35,084 WARNING Chrome attempt 1 failed for https://www.egx.com.eg/en/Derivatives.aspx: Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.egx.com.eg/en/Derivatives.aspx
+2026-11-29 18:03:35,343 WARNING Chrome attempt 2 failed for https://www.egx.com.eg/en/Derivatives.aspx: Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.egx.com.eg/en/Derivatives.aspx
+2026-11-29 18:03:35,347 WARNING Real-Chrome fetch failed (Chrome could not load the real page: https://www.egx.com.eg/en/Derivatives.aspx). Trying a plain request...
+2026-11-29 18:03:35,545 WARNING Plain request failed for https://www.egx.com.eg/en/Derivatives.aspx (HTTPSConnectionPool(host='www.egx.com.eg', port=443): Max retries exceeded with url: /en/Derivatives.aspx (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000001CF6B925A60>: Failed to resolve 'www.egx.com.eg' ([Errno 11001] getaddrinfo failed)"))). Trying a headless browser...
+2026-11-29 18:03:35,880 ERROR FAILED: It looks like you are using Playwright Sync API inside the asyncio loop.
+Please use the Async API instead.
+Traceback (most recent call last):
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 578, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 510, in main
+    run_capture(args, out)
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 545, in run_capture
+    html = fetch(DERIV_URL, GRID_ID)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 200, in fetch
+    return fetch_with_playwright(url, must_contain)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 120, in fetch_with_playwright
+    with sync_playwright() as p:
+  File "C:\Users\wassi\anaconda3\Lib\site-packages\playwright\sync_api\_context_manager.py", line 46, in __enter__
+    raise Error(
+playwright._impl._errors.Error: It looks like you are using Playwright Sync API inside the asyncio loop.
+Please use the Async API instead.
+2026-11-29 22:24:42,116 WARNING Chrome attempt 1 failed for https://www.egx.com.eg/en/Derivatives.aspx: Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.egx.com.eg/en/Derivatives.aspx
+2026-11-29 22:24:42,143 WARNING Chrome attempt 2 failed for https://www.egx.com.eg/en/Derivatives.aspx: Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.egx.com.eg/en/Derivatives.aspx
+2026-11-29 22:24:42,143 WARNING Real-Chrome fetch failed (Chrome could not load the real page: https://www.egx.com.eg/en/Derivatives.aspx). Trying a plain request...
+2026-11-29 22:24:42,157 WARNING Plain request failed for https://www.egx.com.eg/en/Derivatives.aspx (HTTPSConnectionPool(host='www.egx.com.eg', port=443): Max retries exceeded with url: /en/Derivatives.aspx (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000001A8B3DAB950>: Failed to resolve 'www.egx.com.eg' ([Errno 11001] getaddrinfo failed)"))). Trying a headless browser...
+2026-11-29 22:24:42,181 ERROR FAILED: It looks like you are using Playwright Sync API inside the asyncio loop.
+Please use the Async API instead.
+Traceback (most recent call last):
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 578, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 510, in main
+    run_capture(args, out)
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 545, in run_capture
+    html = fetch(DERIV_URL, GRID_ID)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 200, in fetch
+    return fetch_with_playwright(url, must_contain)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 120, in fetch_with_playwright
+    with sync_playwright() as p:
+  File "C:\Users\wassi\anaconda3\Lib\site-packages\playwright\sync_api\_context_manager.py", line 46, in __enter__
+    raise Error(
+playwright._impl._errors.Error: It looks like you are using Playwright Sync API inside the asyncio loop.
+Please use the Async API instead.
+^C^C^C2026-12-01 16:00:15,142 WARNING Chrome attempt 1 failed for https://www.egx.com.eg/en/Derivatives.aspx: Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.egx.com.eg/en/Derivatives.aspx
+2026-12-01 16:00:15,219 WARNING Chrome attempt 2 failed for https://www.egx.com.eg/en/Derivatives.aspx: Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.egx.com.eg/en/Derivatives.aspx
+2026-12-01 16:00:15,220 WARNING Real-Chrome fetch failed (Chrome could not load the real page: https://www.egx.com.eg/en/Derivatives.aspx). Trying a plain request...
+2026-12-01 16:00:15,262 WARNING Plain request failed for https://www.egx.com.eg/en/Derivatives.aspx (HTTPSConnectionPool(host='www.egx.com.eg', port=443): Max retries exceeded with url: /en/Derivatives.aspx (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x0000020E2D4E14C0>: Failed to resolve 'www.egx.com.eg' ([Errno 11001] getaddrinfo failed)"))). Trying a headless browser...
+2026-12-01 16:00:15,302 ERROR FAILED: It looks like you are using Playwright Sync API inside the asyncio loop.
+Please use the Async API instead.
+Traceback (most recent call last):
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 578, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 510, in main
+    run_capture(args, out)
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 545, in run_capture
+    html = fetch(DERIV_URL, GRID_ID)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 200, in fetch
+    return fetch_with_playwright(url, must_contain)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 120, in fetch_with_playwright
+    with sync_playwright() as p:
+  File "C:\Users\wassi\anaconda3\Lib\site-packages\playwright\sync_api\_context_manager.py", line 46, in __enter__
+    raise Error(
+playwright._impl._errors.Error: It looks like you are using Playwright Sync API inside the asyncio loop.
+Please use the Async API instead.
+^C2026-12-01 21:00:53,276 INFO FUTURES: logged 6 contracts for 2026-12-01 (end_of_day). Dataset: 132 rows.
+2026-12-01 21:00:53,276 INFO   EGX30FDEC26    settle=51878.0    vol=6.0   trades=2.0 
+2026-12-01 21:00:53,276 INFO   EGX30FMAR27    settle=54190.0    vol=6.0   trades=2.0 
+2026-12-01 21:00:53,276 INFO   COMIFDEC26     settle=126.58     vol=24.0  trades=2.0 
+2026-12-01 21:00:53,276 INFO   TMGHFDEC26     settle=87.91      vol=0.0   trades=0.0 NO_TRADES
+2026-12-01 21:00:53,276 INFO   COMIFMAR27     settle=133.77     vol=24.0  trades=2.0 
+2026-12-01 21:00:53,276 INFO   TMGHFMAR27     settle=93.66      vol=0.0   trades=0.0 NO_TRADES
+2026-12-01 21:01:05,817 INFO NumExpr defaulting to 16 threads.
+2026-12-01 21:01:12,177 INFO SPOT: EGX30  2026-12-01 close=51439.54
+2026-12-01 21:01:12,177 INFO SPOT: COMI   2026-11-30 close=124.0
+2026-12-01 21:01:12,178 INFO SPOT: TMGH   2026-11-30 close=86.0
+2026-12-01 21:01:12,178 INFO SPOT/FX dataset: 108 rows.
+2026-12-01 21:01:14,168 INFO Excel updated: C:\Users\wassi\Documents\EGX_Derivatives_Logger\EGX_Derivatives_Daily_Log.xlsx
+2026-12-02 18:00:17,282 INFO FUTURES: logged 6 contracts for 2026-12-02 (end_of_day). Dataset: 138 rows.
+2026-12-02 18:00:17,283 INFO   EGX30FDEC26    settle=51834.0    vol=6.0   trades=2.0 
+2026-12-02 18:00:17,283 INFO   EGX30FMAR27    settle=54144.0    vol=6.0   trades=2.0 
+2026-12-02 18:00:17,283 INFO   COMIFDEC26     settle=126.92     vol=24.0  trades=2.0 
+2026-12-02 18:00:17,283 INFO   TMGHFDEC26     settle=86.96      vol=36.0  trades=2.0 
+2026-12-02 18:00:17,283 INFO   COMIFMAR27     settle=134.14     vol=24.0  trades=2.0 
+2026-12-02 18:00:17,284 INFO   TMGHFMAR27     settle=91.9       vol=34.0  trades=2.0 
+2026-12-02 18:00:28,252 INFO NumExpr defaulting to 16 threads.
+2026-12-02 18:00:32,925 INFO SPOT: EGX30  2026-12-02 close=51108.51
+2026-12-02 18:00:32,925 INFO SPOT: COMI   2026-12-01 close=125.9
+2026-12-02 18:00:32,926 INFO SPOT: TMGH   2026-12-01 close=87.0
+2026-12-02 18:00:32,926 INFO SPOT/FX dataset: 112 rows.
+2026-12-02 18:00:34,238 INFO Excel updated: C:\Users\wassi\Documents\EGX_Derivatives_Logger\EGX_Derivatives_Daily_Log.xlsx
+^C^C2026-12-04 12:21:42,837 INFO Outside market days/hours: the Derivatives page still shows Thursday's session, so futures data is filed under 2026-12-03.
+2026-12-04 12:21:46,833 WARNING Chrome attempt 1 failed for https://www.egx.com.eg/en/Derivatives.aspx: Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.egx.com.eg/en/Derivatives.aspx
+2026-12-04 12:21:46,864 WARNING Chrome attempt 2 failed for https://www.egx.com.eg/en/Derivatives.aspx: Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.egx.com.eg/en/Derivatives.aspx
+2026-12-04 12:21:46,864 WARNING Real-Chrome fetch failed (Chrome could not load the real page: https://www.egx.com.eg/en/Derivatives.aspx). Trying a plain request...
+2026-12-04 12:21:46,930 WARNING Plain request failed for https://www.egx.com.eg/en/Derivatives.aspx (HTTPSConnectionPool(host='www.egx.com.eg', port=443): Max retries exceeded with url: /en/Derivatives.aspx (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000002B33670D0A0>: Failed to resolve 'www.egx.com.eg' ([Errno 11001] getaddrinfo failed)"))). Trying a headless browser...
+2026-12-04 12:21:46,959 ERROR FAILED: It looks like you are using Playwright Sync API inside the asyncio loop.
+Please use the Async API instead.
+Traceback (most recent call last):
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 578, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 510, in main
+    run_capture(args, out)
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 545, in run_capture
+    html = fetch(DERIV_URL, GRID_ID)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 200, in fetch
+    return fetch_with_playwright(url, must_contain)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 120, in fetch_with_playwright
+    with sync_playwright() as p:
+  File "C:\Users\wassi\anaconda3\Lib\site-packages\playwright\sync_api\_context_manager.py", line 46, in __enter__
+    raise Error(
+playwright._impl._errors.Error: It looks like you are using Playwright Sync API inside the asyncio loop.
+Please use the Async API instead.
+2026-12-06 19:39:15,089 WARNING Chrome attempt 1 failed for https://www.egx.com.eg/en/Derivatives.aspx: Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.egx.com.eg/en/Derivatives.aspx
+2026-12-06 19:39:15,142 WARNING Chrome attempt 2 failed for https://www.egx.com.eg/en/Derivatives.aspx: Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.egx.com.eg/en/Derivatives.aspx
+2026-12-06 19:39:15,142 WARNING Real-Chrome fetch failed (Chrome could not load the real page: https://www.egx.com.eg/en/Derivatives.aspx). Trying a plain request...
+2026-12-06 19:39:15,179 WARNING Plain request failed for https://www.egx.com.eg/en/Derivatives.aspx (HTTPSConnectionPool(host='www.egx.com.eg', port=443): Max retries exceeded with url: /en/Derivatives.aspx (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x0000023CB9229700>: Failed to resolve 'www.egx.com.eg' ([Errno 11001] getaddrinfo failed)"))). Trying a headless browser...
+2026-12-06 19:39:15,383 ERROR FAILED: It looks like you are using Playwright Sync API inside the asyncio loop.
+Please use the Async API instead.
+Traceback (most recent call last):
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 578, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 510, in main
+    run_capture(args, out)
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 545, in run_capture
+    html = fetch(DERIV_URL, GRID_ID)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 200, in fetch
+    return fetch_with_playwright(url, must_contain)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 120, in fetch_with_playwright
+    with sync_playwright() as p:
+  File "C:\Users\wassi\anaconda3\Lib\site-packages\playwright\sync_api\_context_manager.py", line 46, in __enter__
+    raise Error(
+playwright._impl._errors.Error: It looks like you are using Playwright Sync API inside the asyncio loop.
+Please use the Async API instead.
+2026-12-06 21:25:58,331 WARNING Chrome attempt 1 failed for https://www.egx.com.eg/en/Derivatives.aspx: Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.egx.com.eg/en/Derivatives.aspx
+2026-12-06 21:25:58,367 WARNING Chrome attempt 2 failed for https://www.egx.com.eg/en/Derivatives.aspx: Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.egx.com.eg/en/Derivatives.aspx
+2026-12-06 21:25:58,367 WARNING Real-Chrome fetch failed (Chrome could not load the real page: https://www.egx.com.eg/en/Derivatives.aspx). Trying a plain request...
+2026-12-06 21:25:58,386 WARNING Plain request failed for https://www.egx.com.eg/en/Derivatives.aspx (HTTPSConnectionPool(host='www.egx.com.eg', port=443): Max retries exceeded with url: /en/Derivatives.aspx (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000002293B0C1FA0>: Failed to resolve 'www.egx.com.eg' ([Errno 11001] getaddrinfo failed)"))). Trying a headless browser...
+2026-12-06 21:25:58,442 ERROR FAILED: It looks like you are using Playwright Sync API inside the asyncio loop.
+Please use the Async API instead.
+Traceback (most recent call last):
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 578, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 510, in main
+    run_capture(args, out)
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 545, in run_capture
+    html = fetch(DERIV_URL, GRID_ID)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 200, in fetch
+    return fetch_with_playwright(url, must_contain)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 120, in fetch_with_playwright
+    with sync_playwright() as p:
+  File "C:\Users\wassi\anaconda3\Lib\site-packages\playwright\sync_api\_context_manager.py", line 46, in __enter__
+    raise Error(
+playwright._impl._errors.Error: It looks like you are using Playwright Sync API inside the asyncio loop.
+Please use the Async API instead.
+2026-12-07 16:00:22,116 INFO FUTURES: logged 6 contracts for 2026-12-07 (end_of_day). Dataset: 144 rows.
+2026-12-07 16:00:22,118 INFO   EGX30FDEC26    settle=51494.0    vol=6.0   trades=2.0 
+2026-12-07 16:00:22,118 INFO   EGX30FMAR27    settle=53795.0    vol=6.0   trades=2.0 
+2026-12-07 16:00:22,119 INFO   COMIFDEC26     settle=126.81     vol=24.0  trades=2.0 
+2026-12-07 16:00:22,119 INFO   TMGHFDEC26     settle=90.01      vol=34.0  trades=2.0 
+2026-12-07 16:00:22,119 INFO   COMIFMAR27     settle=134.04     vol=24.0  trades=2.0 
+2026-12-07 16:00:22,120 INFO   TMGHFMAR27     settle=95.15      vol=32.0  trades=2.0 
+2026-12-07 16:00:33,643 INFO NumExpr defaulting to 16 threads.
+2026-12-07 16:00:38,338 INFO SPOT: EGX30  2026-12-07 close=51325.31
+2026-12-07 16:00:38,338 INFO SPOT: COMI   2026-12-06 close=125.5
+2026-12-07 16:00:38,339 INFO SPOT: TMGH   2026-12-06 close=87.3
+2026-12-07 16:00:38,339 INFO SPOT/FX dataset: 118 rows.
+2026-12-07 16:00:39,953 INFO Excel updated: C:\Users\wassi\Documents\EGX_Derivatives_Logger\EGX_Derivatives_Daily_Log.xlsx
+2026-12-07 20:55:36,537 WARNING Chrome attempt 1 failed for https://www.egx.com.eg/en/Derivatives.aspx: Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.egx.com.eg/en/Derivatives.aspx
+2026-12-07 20:55:36,582 WARNING Chrome attempt 2 failed for https://www.egx.com.eg/en/Derivatives.aspx: Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.egx.com.eg/en/Derivatives.aspx
+2026-12-07 20:55:36,582 WARNING Real-Chrome fetch failed (Chrome could not load the real page: https://www.egx.com.eg/en/Derivatives.aspx). Trying a plain request...
+2026-12-07 20:55:36,598 WARNING Plain request failed for https://www.egx.com.eg/en/Derivatives.aspx (HTTPSConnectionPool(host='www.egx.com.eg', port=443): Max retries exceeded with url: /en/Derivatives.aspx (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x0000026DDA69F1A0>: Failed to resolve 'www.egx.com.eg' ([Errno 11001] getaddrinfo failed)"))). Trying a headless browser...
+2026-12-07 20:55:36,630 ERROR FAILED: It looks like you are using Playwright Sync API inside the asyncio loop.
+Please use the Async API instead.
+Traceback (most recent call last):
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 578, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 510, in main
+    run_capture(args, out)
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 545, in run_capture
+    html = fetch(DERIV_URL, GRID_ID)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 200, in fetch
+    return fetch_with_playwright(url, must_contain)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 120, in fetch_with_playwright
+    with sync_playwright() as p:
+  File "C:\Users\wassi\anaconda3\Lib\site-packages\playwright\sync_api\_context_manager.py", line 46, in __enter__
+    raise Error(
+playwright._impl._errors.Error: It looks like you are using Playwright Sync API inside the asyncio loop.
+Please use the Async API instead.
+2026-12-07 21:00:19,003 WARNING Chrome attempt 1 failed for https://www.egx.com.eg/en/Derivatives.aspx: Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.egx.com.eg/en/Derivatives.aspx
+2026-12-07 21:00:19,103 WARNING Chrome attempt 2 failed for https://www.egx.com.eg/en/Derivatives.aspx: Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.egx.com.eg/en/Derivatives.aspx
+2026-12-07 21:00:19,104 WARNING Real-Chrome fetch failed (Chrome could not load the real page: https://www.egx.com.eg/en/Derivatives.aspx). Trying a plain request...
+2026-12-07 21:00:19,126 WARNING Plain request failed for https://www.egx.com.eg/en/Derivatives.aspx (HTTPSConnectionPool(host='www.egx.com.eg', port=443): Max retries exceeded with url: /en/Derivatives.aspx (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x00000229E8C4D700>: Failed to resolve 'www.egx.com.eg' ([Errno 11001] getaddrinfo failed)"))). Trying a headless browser...
+2026-12-07 21:00:19,233 ERROR FAILED: It looks like you are using Playwright Sync API inside the asyncio loop.
+Please use the Async API instead.
+Traceback (most recent call last):
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 578, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 510, in main
+    run_capture(args, out)
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 545, in run_capture
+    html = fetch(DERIV_URL, GRID_ID)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 200, in fetch
+    return fetch_with_playwright(url, must_contain)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 120, in fetch_with_playwright
+    with sync_playwright() as p:
+  File "C:\Users\wassi\anaconda3\Lib\site-packages\playwright\sync_api\_context_manager.py", line 46, in __enter__
+    raise Error(
+playwright._impl._errors.Error: It looks like you are using Playwright Sync API inside the asyncio loop.
+Please use the Async API instead.
+2026-12-08 16:00:19,947 INFO FUTURES: logged 6 contracts for 2026-12-08 (end_of_day). Dataset: 150 rows.
+2026-12-08 16:00:19,962 INFO   EGX30FDEC26    settle=51366.0    vol=6.0   trades=2.0 
+2026-12-08 16:00:19,962 INFO   EGX30FMAR27    settle=53662.0    vol=6.0   trades=2.0 
+2026-12-08 16:00:19,962 INFO   COMIFDEC26     settle=126.63     vol=24.0  trades=2.0 
+2026-12-08 16:00:19,962 INFO   TMGHFDEC26     settle=90.95      vol=34.0  trades=2.0 
+2026-12-08 16:00:19,963 INFO   COMIFMAR27     settle=133.86     vol=24.0  trades=2.0 
+2026-12-08 16:00:19,963 INFO   TMGHFMAR27     settle=96.14      vol=32.0  trades=2.0 
+2026-12-08 16:00:32,009 INFO NumExpr defaulting to 16 threads.
+2026-12-08 16:00:36,469 INFO SPOT: EGX30  2026-12-08 close=51230.14
+2026-12-08 16:00:36,469 INFO SPOT: COMI   2026-12-07 close=126.89
+2026-12-08 16:00:36,469 INFO SPOT: TMGH   2026-12-07 close=89.89
+2026-12-08 16:00:36,470 INFO SPOT/FX dataset: 122 rows.
+2026-12-08 16:00:37,894 INFO Excel updated: C:\Users\wassi\Documents\EGX_Derivatives_Logger\EGX_Derivatives_Daily_Log.xlsx
+2026-12-08 18:00:15,170 INFO FUTURES: logged 6 contracts for 2026-12-08 (end_of_day). Dataset: 150 rows.
+2026-12-08 18:00:15,172 INFO   EGX30FDEC26    settle=51366.0    vol=6.0   trades=2.0 
+2026-12-08 18:00:15,172 INFO   EGX30FMAR27    settle=53662.0    vol=6.0   trades=2.0 
+2026-12-08 18:00:15,172 INFO   COMIFDEC26     settle=126.63     vol=24.0  trades=2.0 
+2026-12-08 18:00:15,173 INFO   TMGHFDEC26     settle=90.95      vol=34.0  trades=2.0 
+2026-12-08 18:00:15,173 INFO   COMIFMAR27     settle=133.86     vol=24.0  trades=2.0 
+2026-12-08 18:00:15,173 INFO   TMGHFMAR27     settle=96.14      vol=32.0  trades=2.0 
+2026-12-08 18:00:27,754 INFO NumExpr defaulting to 16 threads.
+2026-12-08 18:00:31,960 INFO SPOT: EGX30  2026-12-08 close=51230.14
+2026-12-08 18:00:31,961 INFO SPOT: COMI   2026-12-07 close=126.89
+2026-12-08 18:00:31,961 INFO SPOT: TMGH   2026-12-07 close=89.89
+2026-12-08 18:00:31,961 INFO SPOT/FX dataset: 122 rows.
+2026-12-08 18:00:33,281 INFO Excel updated: C:\Users\wassi\Documents\EGX_Derivatives_Logger\EGX_Derivatives_Daily_Log.xlsx
+2026-12-08 21:00:21,906 INFO FUTURES: logged 6 contracts for 2026-12-08 (end_of_day). Dataset: 150 rows.
+2026-12-08 21:00:21,930 INFO   EGX30FDEC26    settle=51366.0    vol=6.0   trades=2.0 
+2026-12-08 21:00:21,932 INFO   EGX30FMAR27    settle=53662.0    vol=6.0   trades=2.0 
+2026-12-08 21:00:21,932 INFO   COMIFDEC26     settle=126.63     vol=24.0  trades=2.0 
+2026-12-08 21:00:21,932 INFO   TMGHFDEC26     settle=90.95      vol=34.0  trades=2.0 
+2026-12-08 21:00:21,932 INFO   COMIFMAR27     settle=133.86     vol=24.0  trades=2.0 
+2026-12-08 21:00:21,933 INFO   TMGHFMAR27     settle=96.14      vol=32.0  trades=2.0 
+2026-12-08 21:00:34,703 INFO NumExpr defaulting to 16 threads.
+2026-12-08 21:00:39,229 INFO SPOT: EGX30  2026-12-08 close=51230.14
+2026-12-08 21:00:39,231 INFO SPOT: COMI   2026-12-07 close=126.89
+2026-12-08 21:00:39,231 INFO SPOT: TMGH   2026-12-07 close=89.89
+2026-12-08 21:00:39,231 INFO SPOT/FX dataset: 122 rows.
+2026-12-08 21:00:40,771 INFO Excel updated: C:\Users\wassi\Documents\EGX_Derivatives_Logger\EGX_Derivatives_Daily_Log.xlsx
+^C^C2026-12-09 21:00:18,129 INFO FUTURES: logged 6 contracts for 2026-12-09 (end_of_day). Dataset: 156 rows.
+2026-12-09 21:00:18,131 INFO   EGX30FDEC26    settle=51066.0    vol=6.0   trades=2.0 
+2026-12-09 21:00:18,131 INFO   EGX30FMAR27    settle=53350.0    vol=6.0   trades=2.0 
+2026-12-09 21:00:18,131 INFO   COMIFDEC26     settle=125.95     vol=24.0  trades=2.0 
+2026-12-09 21:00:18,132 INFO   TMGHFDEC26     settle=88.78      vol=34.0  trades=2.0 
+2026-12-09 21:00:18,132 INFO   COMIFMAR27     settle=133.14     vol=24.0  trades=2.0 
+2026-12-09 21:00:18,132 INFO   TMGHFMAR27     settle=93.85      vol=32.0  trades=2.0 
+2026-12-09 21:00:29,409 INFO NumExpr defaulting to 16 threads.
+2026-12-09 21:00:33,972 INFO SPOT: EGX30  2026-12-09 close=50947.51
+2026-12-09 21:00:33,972 INFO SPOT: COMI   2026-12-08 close=126.11
+2026-12-09 21:00:33,972 INFO SPOT: TMGH   2026-12-08 close=90.7
+2026-12-09 21:00:33,972 INFO SPOT/FX dataset: 126 rows.
+2026-12-09 21:00:35,150 INFO Excel updated: C:\Users\wassi\Documents\EGX_Derivatives_Logger\EGX_Derivatives_Daily_Log.xlsx
+2026-12-10 16:00:24,444 INFO FUTURES: logged 6 contracts for 2026-12-10 (end_of_day). Dataset: 162 rows.
+2026-12-10 16:00:24,447 INFO   EGX30FDEC26    settle=51172.0    vol=6.0   trades=2.0 
+2026-12-10 16:00:24,447 INFO   EGX30FMAR27    settle=53462.0    vol=6.0   trades=2.0 
+2026-12-10 16:00:24,447 INFO   COMIFDEC26     settle=126.62     vol=24.0  trades=2.0 
+2026-12-10 16:00:24,447 INFO   TMGHFDEC26     settle=88.58      vol=34.0  trades=2.0 
+2026-12-10 16:00:24,447 INFO   COMIFMAR27     settle=133.86     vol=24.0  trades=2.0 
+2026-12-10 16:00:24,448 INFO   TMGHFMAR27     settle=93.64      vol=34.0  trades=2.0 
+2026-12-10 16:00:36,533 INFO NumExpr defaulting to 16 threads.
+2026-12-10 16:00:40,831 INFO SPOT: EGX30  2026-12-10 close=50725.17
+2026-12-10 16:00:40,832 INFO SPOT: COMI   2026-12-09 close=125.97
+2026-12-10 16:00:40,832 INFO SPOT: TMGH   2026-12-09 close=88.3
+2026-12-10 16:00:40,832 INFO SPOT/FX dataset: 130 rows.
+2026-12-10 16:00:42,031 INFO Excel updated: C:\Users\wassi\Documents\EGX_Derivatives_Logger\EGX_Derivatives_Daily_Log.xlsx
+2026-12-11 17:19:37,508 INFO Outside market days/hours: the Derivatives page still shows Thursday's session, so futures data is filed under 2026-12-10.
+2026-12-11 17:19:48,184 WARNING Chrome attempt 1 failed for https://www.egx.com.eg/en/Derivatives.aspx: Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.egx.com.eg/en/Derivatives.aspx
+2026-12-11 17:19:48,261 WARNING Chrome attempt 2 failed for https://www.egx.com.eg/en/Derivatives.aspx: Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.egx.com.eg/en/Derivatives.aspx
+2026-12-11 17:19:48,261 WARNING Real-Chrome fetch failed (Chrome could not load the real page: https://www.egx.com.eg/en/Derivatives.aspx). Trying a plain request...
+2026-12-11 17:19:48,278 WARNING Plain request failed for https://www.egx.com.eg/en/Derivatives.aspx (HTTPSConnectionPool(host='www.egx.com.eg', port=443): Max retries exceeded with url: /en/Derivatives.aspx (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x00000187E9565C10>: Failed to resolve 'www.egx.com.eg' ([Errno 11001] getaddrinfo failed)"))). Trying a headless browser...
+2026-12-11 17:19:48,315 ERROR FAILED: It looks like you are using Playwright Sync API inside the asyncio loop.
+Please use the Async API instead.
+Traceback (most recent call last):
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 578, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 510, in main
+    run_capture(args, out)
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 545, in run_capture
+    html = fetch(DERIV_URL, GRID_ID)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 200, in fetch
+    return fetch_with_playwright(url, must_contain)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\wassi\Documents\EGX_Derivatives_Logger\egx_derivatives_logger.py", line 120, in fetch_with_playwright
+    with sync_playwright() as p:
+  File "C:\Users\wassi\anaconda3\Lib\site-packages\playwright\sync_api\_context_manager.py", line 46, in __enter__
+    raise Error(
+playwright._impl._errors.Error: It looks like you are using Playwright Sync API inside the asyncio loop.
+Please use the Async API instead.
+2026-12-13 17:54:52,569 INFO FUTURES: logged 6 contracts for 2026-12-13 (end_of_day). Dataset: 168 rows.
+2026-12-13 17:54:52,570 INFO   EGX30FDEC26    settle=50328.0    vol=6.0   trades=2.0 
+2026-12-13 17:54:52,571 INFO   EGX30FMAR27    settle=52583.0    vol=6.0   trades=2.0 
+2026-12-13 17:54:52,571 INFO   COMIFDEC26     settle=125.13     vol=24.0  trades=2.0 
+2026-12-13 17:54:52,571 INFO   TMGHFDEC26     settle=86.77      vol=36.0  trades=2.0 
+2026-12-13 17:54:52,571 INFO   COMIFMAR27     settle=132.29     vol=24.0  trades=2.0 
+2026-12-13 17:54:52,571 INFO   TMGHFMAR27     settle=91.74      vol=34.0  trades=2.0 
+2026-12-13 17:55:04,846 INFO NumExpr defaulting to 16 threads.
+2026-12-13 17:55:09,829 INFO SPOT: EGX30  2026-12-13 close=50116.52
+2026-12-13 17:55:09,830 INFO SPOT: COMI   2026-12-10 close=125.5
+2026-12-13 17:55:09,830 INFO SPOT: TMGH   2026-12-10 close=87.65
+2026-12-13 17:55:09,831 INFO SPOT/FX dataset: 134 rows.
+2026-12-13 17:55:11,672 INFO Excel updated: C:\Users\wassi\Documents\EGX_Derivatives_Logger\EGX_Derivatives_Daily_Log.xlsx
+2026-12-13 18:00:17,911 INFO FUTURES: logged 6 contracts for 2026-12-13 (end_of_day). Dataset: 168 rows.
+2026-12-13 18:00:17,912 INFO   EGX30FDEC26    settle=50328.0    vol=6.0   trades=2.0 
+2026-12-13 18:00:17,913 INFO   EGX30FMAR27    settle=52583.0    vol=6.0   trades=2.0 
+2026-12-13 18:00:17,913 INFO   COMIFDEC26     settle=125.13     vol=24.0  trades=2.0 
+2026-12-13 18:00:17,913 INFO   TMGHFDEC26     settle=86.77      vol=36.0  trades=2.0 
+2026-12-13 18:00:17,914 INFO   COMIFMAR27     settle=132.29     vol=24.0  trades=2.0 
+2026-12-13 18:00:17,914 INFO   TMGHFMAR27     settle=91.74      vol=34.0  trades=2.0 
+2026-12-13 18:00:30,205 INFO NumExpr defaulting to 16 threads.
+2026-12-13 18:00:34,459 INFO SPOT: EGX30  2026-12-13 close=50116.52
+2026-12-13 18:00:34,460 INFO SPOT: COMI   2026-12-10 close=125.5
+2026-12-13 18:00:34,461 INFO SPOT: TMGH   2026-12-10 close=87.65
+2026-12-13 18:00:34,461 INFO SPOT/FX dataset: 134 rows.
+2026-12-13 18:00:36,000 INFO Excel updated: C:\Users\wassi\Documents\EGX_Derivatives_Logger\EGX_Derivatives_Daily_Log.xlsx
+^C

@@ -1,0 +1,34 @@
+Turkey models: BIST 30 index futures, next-day change in mispricing
+  train       7,755 contract-days  2013-09-05 to 2022-12-30
+  validation    663 contract-days  2023-01-02 to 2023-12-29
+  test        2,450 contract-days  2024-01-02 to 2026-11-12
+Target: mispricing_change_next (percentage points); persistence predicts 0.
+LSTM / GRU: last 20 days of the contract, 32 hidden units, 5-seed ensemble.
+r2 = 1 - SSE / SSE(persistence): above 0 beats doing nothing. hit = direction of change right
+(days with |change| > 0.01 pp). p_pers = Diebold-Mariano p-value vs persistence.
+
+=== validation
+  model        features            rmse     mae   front      r2    hit  p_pers
+  persistence  -                 0.8157  0.5759  0.6273   0.000  0.000
+  AR(1)        mispricing_pct    0.8134  0.5747  0.6123   0.006  0.553   0.312
+  ridge        shared            0.8055  0.5761  0.6133   0.025  0.511   0.160
+  MLP          shared            0.7762  0.5514  0.5907   0.094  0.623   0.018
+  ridge        + OI              0.8048  0.5781  0.6034   0.027  0.563   0.750
+  MLP          + OI              0.7727  0.5453  0.5822   0.103  0.624   0.003
+  LSTM         shared            0.7750  0.5548  0.5826   0.097  0.577   0.023
+  GRU          shared            0.7838  0.5612  0.5840   0.077  0.571   0.038
+  LSTM         + OI              0.7751  0.5555  0.5800   0.097  0.591   0.024
+  GRU          + OI              0.7845  0.5624  0.5823   0.075  0.582   0.020
+
+=== test
+  model        features            rmse     mae   front      r2    hit  p_pers
+  persistence  -                 0.5314  0.3758  0.3606   0.000  0.000
+  AR(1)        mispricing_pct    0.5265  0.3707  0.3541   0.019  0.564   0.010
+  ridge        shared            0.5231  0.3689  0.3558   0.031  0.558   0.002
+  MLP          shared            0.5312  0.3734  0.3469   0.001  0.574   0.978
+  ridge        + OI              0.5181  0.3631  0.3432   0.050  0.593   0.006
+  MLP          + OI              0.5301  0.3705  0.3487   0.005  0.581   0.757
+  LSTM         shared            0.5333  0.3749  0.3434  -0.007  0.572   0.683
+  GRU          shared            0.5306  0.3719  0.3417   0.003  0.582   0.954
+  LSTM         + OI              0.5301  0.3726  0.3417   0.005  0.579   0.948
+  GRU          + OI              0.5299  0.3721  0.3434   0.006  0.569   0.936

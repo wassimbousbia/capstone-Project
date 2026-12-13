@@ -1,0 +1,13 @@
+# secrets and browser session (cookies) - never commit
+turkey_evds_key.txt
+chrome_profile/
+
+# raw downloads: too large for GitHub (turkey_raw ~1.8 GB); rebuild with the downloaders
+turkey_raw/
+vietnam_raw/
+
+# backups and caches
+*.bak
+__pycache__/
+.ipynb_checkpoints/
+~$*
